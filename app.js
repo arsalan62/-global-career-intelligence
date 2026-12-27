@@ -68,7 +68,8 @@ function chatgptHandoff(v,action,custom=''){
   apply:'Help me prepare an application for this exact vacancy. Assess eligibility and gaps, then prepare the CV, cover letter and likely application answers. Do not submit anything. I must review and explicitly approve the exact final application before submission.',
   custom:custom
  };
- const prompt=(tasks[action]||custom)+'\n\nVACANCY DETAILS:\n'+JSON.stringify(v,null,2)+'\n\nUse my original master CV, not a previous tailored version. If it is unavailable in this chat, ask me to attach it. Never submit an application without my explicit approval.';
+ const baseline=d.baseline_cv?.extracted_text?'\n\nORIGINAL BASELINE CV (private local copy):\n'+d.baseline_cv.extracted_text:'';
+ const prompt=(tasks[action]||custom)+baseline+'\n\nVACANCY DETAILS:\n'+JSON.stringify(v,null,2)+'\n\nUse my original master CV, not a previous tailored version. If it is unavailable in this chat, ask me to attach it. Never submit an application without my explicit approval.';
  window.open('https://chatgpt.com/?q='+encodeURIComponent(prompt),'_blank','noopener');
 }
 
