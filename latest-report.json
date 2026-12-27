@@ -1,8 +1,97 @@
 {
-  "report_date": null,
-  "generated_at": null,
-  "vacancies": [],
-  "visa": [],
+  "report_date": "2026-12-27",
+  "generated_at": "2026-12-27T11:42:18.902Z",
+  "report_type": "verified-vacancy-feed",
+  "vacancies": [
+    {
+      "id": "GL-NAK-20643-20261227",
+      "title": "Process Consultant for the Tax Agency",
+      "employer": "Government of Greenland (Naalakkersuisut)",
+      "country": "Greenland",
+      "location": "Nuuk",
+      "url": "https://hireme.gl/en/jobs/20643-proceskonsulent-til-skattestyrelsen",
+      "summary": "Map workflows, translate business needs into system requirements, document rules and data quality, facilitate workshops, and support training/process adoption for a new tax system.",
+      "match_score": 78,
+      "status": "Open",
+      "checked_at": "2026-12-27",
+      "deadline": "2027-01-09",
+      "visa_status": "Job-linked Greenland work/residence permit likely required; employer sponsorship/permit support not confirmed in listing.",
+      "eligibility": "Relevant experience in workflow mapping, process improvement, stakeholder workshops and IT/business translation. Tax expertise is an advantage, not a requirement. Greenlandic language is an advantage.",
+      "gaps": "Need to evidence formal process mapping, requirements/acceptance criteria and supplier-facing work; no tax domain experience recorded. No staff housing.",
+      "cv_id": null
+    },
+    {
+      "id": "GL-VG-OPS-20261227",
+      "title": "Administration & Operations Manager",
+      "employer": "Visit Greenland",
+      "country": "Greenland",
+      "location": "Nuuk",
+      "url": "https://suliffissat.gl/en/jobs/8486e3ce-b4ea-4906-b314-27cc51f8638c",
+      "summary": "Lead daily administration, process and digital improvement, board support, policy and compliance, cross-functional projects and organisational development.",
+      "match_score": 73,
+      "status": "Open",
+      "checked_at": "2026-12-27",
+      "deadline": "2026-12-30",
+      "visa_status": "Greenland work/residence permit required for foreign nationals; listing does not confirm employer permit sponsorship.",
+      "eligibility": "Relevant higher education and administration/operations/project experience. Listing requests fluent Greenlandic, Danish and English and understanding of Greenlandic conditions.",
+      "gaps": "Major language and local-context gap: user has English and Urdu, not Greenlandic/Danish. Strong transfer in governance, process improvement, stakeholder and operations leadership, but language requirement may be decisive.",
+      "cv_id": null
+    },
+    {
+      "id": "UK-SOPRA-GRC-20261227",
+      "title": "Governance, Risk & Compliance Manager",
+      "employer": "Sopra Steria",
+      "country": "United Kingdom",
+      "location": "Hemel Hempstead, Hertfordshire",
+      "url": "https://tarve.co.uk/jobs/governance-risk-and-compliance-manager-sopra-steria-71c2a7f2",
+      "summary": "Cybersecurity governance, risk and compliance management in aerospace, defence and security. Salary reported at £87,805; apply by 4 January 2027.",
+      "match_score": 76,
+      "status": "Open",
+      "checked_at": "2026-12-27",
+      "deadline": "2027-01-04",
+      "visa_status": "Potential Skilled Worker sponsorship: employer is reported as a licensed sponsor, but role-specific Certificate of Sponsorship and occupation-code eligibility are not confirmed by the listing.",
+      "eligibility": "Relevant GRC and security governance experience; assess role-specific cyber/defence requirements before applying.",
+      "gaps": "User has technology/operational risk, controls and audit remediation, but dedicated cyber security GRC and defence-sector experience may be required. Verify job on Sopra Steria official careers before sharing personal documents.",
+      "cv_id": null
+    },
+    {
+      "id": "CA-NX-OPS-20261227",
+      "title": "Operations Manager",
+      "employer": "Nippon Express Canada Ltd.",
+      "country": "Canada",
+      "location": "Lachine / Montreal, Quebec",
+      "url": "https://jobs.dayforcehcm.com/en-US/neca1983/CANDIDATEPORTAL/jobs/352",
+      "summary": "Manage branch administration and daily operations, compliance requirements, action plans, service and operational performance. Advertised salary CAD 80,000–95,000; expiry 1 February 2027.",
+      "match_score": 68,
+      "status": "Open",
+      "checked_at": "2026-12-27",
+      "deadline": "2027-02-01",
+      "visa_status": "Work authorisation required; no employer sponsorship commitment identified in the posting. Canadian Express Entry/PNP eligibility is separate and must be assessed.",
+      "eligibility": "Business degree or equivalent experience; operations leadership, organisation, planning and regulatory compliance.",
+      "gaps": "Potentially transferable branch/regional operations and compliance leadership. Logistics/freight-forwarding sector experience is not established; employer sponsorship unconfirmed.",
+      "cv_id": null
+    }
+  ],
+  "visa": [
+    {
+      "country": "Greenland",
+      "route": "Work and residence permit for employment",
+      "assessment": "A non-Nordic foreign national generally needs a Greenland-specific permit. A job offer does not itself confer permission to work; the employer and role must support a permit application. Confirm current rules and employer assistance with SIRI before relying on a role.",
+      "source": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Work/Greenland"
+    },
+    {
+      "country": "United Kingdom",
+      "route": "Skilled Worker",
+      "assessment": "Requires an approved sponsor, eligible occupation code, salary threshold/going rate and a Certificate of Sponsorship. Employer sponsor status alone does not prove this specific vacancy will sponsor.",
+      "source": "https://www.gov.uk/skilled-worker-visa"
+    },
+    {
+      "country": "Canada",
+      "route": "Express Entry / Provincial Nominee Program",
+      "assessment": "Independent skilled migration may be possible if all eligibility, language, education and points requirements are met. Employer-specific work permits require an appropriate employer-supported route; no sponsorship promise is stated for the listed role.",
+      "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada.html"
+    }
+  ],
   "cvs": [],
-  "notice": "This public feed intentionally excludes all personal CV data. Publish verified vacancies and visa assessments here for one-tap import."
+  "notice": "This public feed intentionally excludes all personal CVs and tailored CVs. Import merges vacancies and visa assessments; private baseline CV remains local to the user's device. This is a partial verified feed, not the full daily research report."
 }
