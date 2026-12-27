@@ -12,3 +12,5 @@
 @media(max-width:560px){.dashboard-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.dash-grid{grid-template-columns:1fr}}
 
 .mark-applied-btn{background:#d9f0e2!important;color:#102b1b!important;font-weight:800!important;border:1px solid #72b58a!important;padding:10px 14px!important}
+
+.header-row{display:flex;align-items:center;justify-content:space-between;gap:12px}.install-app{background:#e4edf5;color:#173f5c;font-weight:700;white-space:nowrap;border:1px solid #c4d5e3}.install-app.install-ready{background:#fff;color:#10243a}.apply-link{display:inline-block}
