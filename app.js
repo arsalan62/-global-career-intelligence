@@ -53,7 +53,6 @@ function chromeApplyHref(raw){
    ';action=android.intent.action.VIEW;category=android.intent.category.BROWSABLE;package=com.android.chrome'+
    ';S.browser_fallback_url='+encodeURIComponent(u.href)+';end';
  }catch(e){return raw}
- }catch(e){return raw}
 }
 function rejectVacancy(v){
  v.status='Rejected';
