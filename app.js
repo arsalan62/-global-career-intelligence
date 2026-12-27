@@ -19,7 +19,13 @@ function sameVacancy(a,v){
 }
 function vacancyKey(v){return normMatch(v.id||v.url||v.title||'')}
 function isAppliedVacancy(v){
- return String(v.status||'').trim().toLowerCase()==='applied'||d.applications.some(a=>sameVacancy(a,v));
+ if(!v)return false;
+ if(String(v.status||'').trim().toLowerCase()==='applied')return true;
+ return d.applications.some(a=>{
+  if(sameVacancy(a,v))return true;
+  const at=normMatch(a.title),vt=normMatch(v.title),ae=normMatch(a.employer),ve=normMatch(v.employer);
+  return !!at&&at===vt&&(!ae||!ve||ae===ve);
+ });
 }
 function appFor(v){return d.applications.find(a=>sameVacancy(a,v))}
 function cvFor(v){return d.cvs.find(c=>sameVacancy(c,v)||String(c.cv_id||'')===String(v.cv_id||''))}
