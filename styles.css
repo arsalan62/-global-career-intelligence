@@ -10,3 +10,5 @@
 .dash-track{height:9px;background:#e8eef3;border-radius:8px;overflow:hidden}
 .dash-track span{display:block;height:100%;background:#397da8;border-radius:8px}
 @media(max-width:560px){.dashboard-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.dash-grid{grid-template-columns:1fr}}
+
+.mark-applied-btn{background:#d9f0e2!important;color:#102b1b!important;font-weight:800!important;border:1px solid #72b58a!important;padding:10px 14px!important}
