@@ -6,8 +6,8 @@ function save(){localStorage.setItem('gci_data',JSON.stringify(d));render()}
 function esc(x=''){return String(x??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
 function show(id){document.querySelectorAll('.view').forEach(x=>x.hidden=x.id!==id)}
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>show(b.dataset.tab));
-function normMatch(x){return String(x||'').normalize('NFKC').toLowerCase().replace(/https?:\\/\\//g,'').replace(/[?#].*$/,'').replace(/\\/$/,'').replace(/[^a-z0-9]+/g,' ').trim()}
-function normUrl(x){try{const u=new URL(String(x||''));return (u.hostname+u.pathname).toLowerCase().replace(/\\/$/,'')}catch(e){return normMatch(x)}}
+function normMatch(x){return String(x||'').normalize('NFKC').toLowerCase().replace(/https?:\/\//g,'').replace(/[?#].*$/,'').replace(/\/$/,'').replace(/[^a-z0-9]+/g,' ').trim()}
+function normUrl(x){try{const u=new URL(String(x||''));return (u.hostname+u.pathname).toLowerCase().replace(/\/$/,'')}catch(e){return normMatch(x)}}
 function sameVacancy(a,v){
  if(!a||!v)return false;
  const aid=normMatch(a.vacancy_id||a.id),vid=normMatch(v.id);
