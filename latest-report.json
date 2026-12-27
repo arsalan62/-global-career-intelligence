@@ -1,97 +1,293 @@
 {
   "report_date": "2026-12-27",
-  "generated_at": "2026-12-27T11:42:18.902Z",
-  "report_type": "verified-vacancy-feed",
+  "generated_at": "2026-12-27T08:35:00+05:00",
+  "timezone": "Asia/Karachi",
   "vacancies": [
     {
-      "id": "GL-NAK-20643-20261227",
-      "title": "Process Consultant for the Tax Agency",
-      "employer": "Government of Greenland (Naalakkersuisut)",
-      "country": "Greenland",
-      "location": "Nuuk",
-      "url": "https://hireme.gl/en/jobs/20643-proceskonsulent-til-skattestyrelsen",
-      "summary": "Map workflows, translate business needs into system requirements, document rules and data quality, facilitate workshops, and support training/process adoption for a new tax system.",
-      "match_score": 78,
-      "status": "Open",
-      "checked_at": "2026-12-27",
-      "deadline": "2027-01-09",
-      "visa_status": "Job-linked Greenland work/residence permit likely required; employer sponsorship/permit support not confirmed in listing.",
-      "eligibility": "Relevant experience in workflow mapping, process improvement, stakeholder workshops and IT/business translation. Tax expertise is an advantage, not a requirement. Greenlandic language is an advantage.",
-      "gaps": "Need to evidence formal process mapping, requirements/acceptance criteria and supplier-facing work; no tax domain experience recorded. No staff housing.",
-      "cv_id": null
+      "id": "GCI-20261227-KMBL-ORA",
+      "title": "Operational Risk Analyst",
+      "employer": "Khushhali Microfinance Bank",
+      "country": "Pakistan",
+      "location": "Islamabad",
+      "url": "https://jobs.accelerec.com/jobs/4a999fa8-72fa-4c80-8795-f81fef1b65c6",
+      "summary": "Operational-risk strategy, policies, RCSA support, loss database, KRIs, risk tools and committee reporting.",
+      "match_score": 94,
+      "match_level": "Strong",
+      "status": "New",
+      "checked_at": "2026-12-27T08:35:00+05:00",
+      "deadline": "2027-01-13",
+      "visa_status": "Not applicable – domestic role",
+      "eligibility": "Islamabad-based; banking and risk governance experience relevant.",
+      "gaps": [
+        "Direct ownership of RCSA workshops and Basel/SBP loss database is not explicit in baseline CV."
+      ],
+      "cv_id": "GCI-CV-KMBL-ORA"
     },
     {
-      "id": "GL-VG-OPS-20261227",
+      "id": "GCI-20261227-KMBL-OPP",
+      "title": "Officer – Policy & Procedure",
+      "employer": "Khushhali Microfinance Bank",
+      "country": "Pakistan",
+      "location": "Islamabad",
+      "url": "https://jobs.accelerec.com/jobs/2c62ff79-9779-4350-bb89-570394c7df4e",
+      "summary": "Maintain authorised-signatory records, coordinate branch/HR updates, track operations audit responses and maintain compliance records.",
+      "match_score": 89,
+      "match_level": "Strong",
+      "status": "New",
+      "checked_at": "2026-12-27T08:35:00+05:00",
+      "deadline": "2027-01-16",
+      "visa_status": "Not applicable – domestic role",
+      "eligibility": "Posting lists no specific qualification requirement.",
+      "gaps": [
+        "Direct ownership of authorised-signatory book administration is not evidenced."
+      ],
+      "cv_id": "GCI-CV-KMBL-OPP"
+    },
+    {
+      "id": "GCI-20261227-UNOPS-ADMIN",
+      "title": "Administration Officer",
+      "employer": "UNOPS",
+      "country": "Pakistan",
+      "location": "Islamabad",
+      "url": "https://jobs.un.org.pk/jobs/detail/jid/2025476",
+      "summary": "Lead office administration, facilities, security support, administrative budgets, assets, travel/fleet, vendor services and administrative staff.",
+      "match_score": 84,
+      "match_level": "Strong / moderate",
+      "status": "New",
+      "checked_at": "2026-12-27T08:35:00+05:00",
+      "deadline": "2026-12-27",
+      "visa_status": "Not applicable – domestic duty station",
+      "eligibility": "Bachelor's degree plus relevant experience; listing says English and Urdu; closing date is today, 27 December.",
+      "gaps": [
+        "Specific facilities, fleet, premises and security administration may be required; apply immediately only if portal remains open."
+      ],
+      "cv_id": "GCI-CV-UNOPS-ADMIN"
+    },
+    {
+      "id": "GCI-20261227-TD-CGO",
+      "title": "Manager, Compliance Governance & Operations",
+      "employer": "TD Bank",
+      "country": "Canada",
+      "location": "Toronto, Ontario",
+      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Manager--Compliance-Governance---Operations--5664-_R_1519166",
+      "summary": "Compliance and financial-crimes governance, regulatory oversight, risk-based initiatives and senior stakeholder coordination. Full-time; advertised CAD 96,900–136,800.",
+      "match_score": 82,
+      "match_level": "Strong / moderate",
+      "status": "New",
+      "checked_at": "2026-12-27T08:35:00+05:00",
+      "deadline": "2026-12-31",
+      "visa_status": "Unclear/unverified – no role-specific sponsorship evidence found",
+      "eligibility": "Requires Canadian work authorisation unless TD confirms sponsorship; verify role's AML/financial-crime requirements.",
+      "gaps": [
+        "Specific AML/financial-crime operations and Canadian regulatory expertise may be material."
+      ],
+      "cv_id": "GCI-CV-TD-CGO"
+    },
+    {
+      "id": "GCI-20261227-ADP-RCPM",
+      "title": "Risk and Compliance Program Manager",
+      "employer": "ADP Canada",
+      "country": "Canada",
+      "location": "Etobicoke, Ontario",
+      "url": "https://jobs.adp.com/en/jobs/6013162910272026/risk-and-compliance-program-manager-gestionnaire-de-programme-risque-et-conformite/",
+      "summary": "Lead enterprise risk/compliance programmes, regulatory change, governance committees, executive reporting, KRIs and cross-functional transformation.",
+      "match_score": 86,
+      "match_level": "Strong",
+      "status": "New",
+      "checked_at": "2026-12-27T08:35:00+05:00",
+      "deadline": null,
+      "visa_status": "Unclear/unverified – sponsorship not stated",
+      "eligibility": "8+ years in enterprise risk, compliance, governance or regulatory transformation; Canadian work authorisation may be required.",
+      "gaps": [
+        "Canadian regulatory framework and formal enterprise-wide compliance programme ownership need validation."
+      ],
+      "cv_id": "GCI-CV-ADP-RCPM"
+    },
+    {
+      "id": "GCI-20261227-COLLINSON-GCM",
+      "title": "Group Compliance Manager",
+      "employer": "Collinson Group",
+      "country": "United Kingdom",
+      "location": "London, England",
+      "url": "https://www.collinsongroup.com/en-GB/careers/jobs/group-compliance-manager-jr000613",
+      "summary": "Group compliance framework, risk assessment, monitoring and assurance, regulatory change, governance reporting, training and remediation.",
+      "match_score": 86,
+      "match_level": "Strong",
+      "status": "New",
+      "checked_at": "2026-12-27T08:35:00+05:00",
+      "deadline": null,
+      "visa_status": "Unclear/unverified – role does not state sponsorship",
+      "eligibility": "UK Skilled Worker may be possible only if employer confirms sponsorship, eligible occupation and salary/CoS conditions.",
+      "gaps": [
+        "UK-specific compliance rules, Three Lines Model and financial-crime/ethics programme exposure should be evidenced only where true."
+      ],
+      "cv_id": "GCI-CV-COLLINSON-GCM"
+    },
+    {
+      "id": "GCI-20261227-DFTO-CM",
+      "title": "Compliance Manager",
+      "employer": "Department for Transport Operator (DFTO)",
+      "country": "United Kingdom",
+      "location": "London Waterloo, Leeds or Birmingham",
+      "url": "https://railindustry.careers/jobs/compliance-manager/b4869518-d6e3-4237-89fb-76b18c906efa",
+      "summary": "Compliance framework, monitoring, policy development, operational compliance advice and assurance. Fixed-term to March 2028; salary £50,527–£56,142 plus 10% employer pension.",
+      "match_score": 79,
+      "match_level": "Moderate / strong",
+      "status": "New",
+      "checked_at": "2026-12-27T08:35:00+05:00",
+      "deadline": "2027-01-05",
+      "visa_status": "Existing work authorisation required unless employer confirms sponsorship",
+      "eligibility": "Degree or equivalent experience; regulated-industry compliance, audit or governance experience relevant.",
+      "gaps": [
+        "UK rail regulation and work authorisation are not established."
+      ],
+      "cv_id": "GCI-CV-DFTO-CM"
+    },
+    {
+      "id": "GCI-20261227-GREENLAND-VG",
       "title": "Administration & Operations Manager",
       "employer": "Visit Greenland",
       "country": "Greenland",
       "location": "Nuuk",
       "url": "https://suliffissat.gl/en/jobs/8486e3ce-b4ea-4906-b314-27cc51f8638c",
-      "summary": "Lead daily administration, process and digital improvement, board support, policy and compliance, cross-functional projects and organisational development.",
+      "summary": "Lead administrative operations, process and digital improvements, board support, policies/compliance, resource use and cross-functional projects.",
       "match_score": 73,
-      "status": "Open",
-      "checked_at": "2026-12-27",
+      "match_level": "Moderate / stretch",
+      "status": "New",
+      "checked_at": "2026-12-27T08:35:00+05:00",
       "deadline": "2026-12-30",
-      "visa_status": "Greenland work/residence permit required for foreign nationals; listing does not confirm employer permit sponsorship.",
-      "eligibility": "Relevant higher education and administration/operations/project experience. Listing requests fluent Greenlandic, Danish and English and understanding of Greenlandic conditions.",
-      "gaps": "Major language and local-context gap: user has English and Urdu, not Greenlandic/Danish. Strong transfer in governance, process improvement, stakeholder and operations leadership, but language requirement may be decisive.",
+      "visa_status": "Job-linked Greenland residence/work permit required; sponsorship commitment not stated",
+      "eligibility": "Relevant higher education and administration/operations/project experience; Danish-language advert and Greenlandic context are important considerations.",
+      "gaps": [
+        "Tourism-sector and Greenland public-policy experience; Danish/Greenlandic language not evidenced; no housing provided."
+      ],
+      "cv_id": "GCI-CV-VG-OPS"
+    },
+    {
+      "id": "GCI-20261227-GREENLAND-PISIFFIK",
+      "title": "Operations Coordinator",
+      "employer": "Pisiffik A/S",
+      "country": "Greenland",
+      "location": "Nuuk",
+      "url": "https://hireme.gl/en/jobs/20805-driftskoordinator-til-pisiffik-i-nuuk",
+      "summary": "Coordinate operating standards and KPIs across 20+ stores, inventory/cash controls, budgets, approvals and store-manager support.",
+      "match_score": 67,
+      "match_level": "Moderate / stretch",
+      "status": "New",
+      "checked_at": "2026-12-27T08:35:00+05:00",
+      "deadline": "2027-01-31",
+      "visa_status": "Job-linked Greenland residence/work permit required; sponsorship not stated",
+      "eligibility": "Retail operations experience preferred; regular driver's licence and Danish language required.",
+      "gaps": [
+        "Danish fluency and driver's licence are not evidenced; direct store operations experience gap."
+      ],
       "cv_id": null
     },
     {
-      "id": "UK-SOPRA-GRC-20261227",
-      "title": "Governance, Risk & Compliance Manager",
-      "employer": "Sopra Steria",
-      "country": "United Kingdom",
-      "location": "Hemel Hempstead, Hertfordshire",
-      "url": "https://tarve.co.uk/jobs/governance-risk-and-compliance-manager-sopra-steria-71c2a7f2",
-      "summary": "Cybersecurity governance, risk and compliance management in aerospace, defence and security. Salary reported at £87,805; apply by 4 January 2027.",
+      "id": "GCI-20261227-GREENLAND-AASIAAT",
+      "title": "Operations Manager – Aasiaat Regional Hospital",
+      "employer": "Greenland Health Service",
+      "country": "Greenland",
+      "location": "Aasiaat",
+      "url": "https://hireme.gl/en/jobs/20841-driftsleder-med-projektledelseserfaring-soges-til-aasiaat-regionssygehus",
+      "summary": "Daily operations, staff leadership, planning and follow-up, facilities-related project coordination and operational support. Housing and relocation expenses described under applicable rules.",
+      "match_score": 61,
+      "match_level": "Stretch",
+      "status": "New",
+      "checked_at": "2026-12-27T08:35:00+05:00",
+      "deadline": "2027-01-20",
+      "visa_status": "Job-linked Greenland residence/work permit required; employment conditional on valid permit",
+      "eligibility": "Management/project experience required, but advert also seeks craft or kitchen-related background; local applicants first, external applications opened around 24 December.",
+      "gaps": [
+        "Craft/kitchen background and hospital facilities/technical operations are material gaps."
+      ],
+      "cv_id": null
+    },
+    {
+      "id": "GCI-20261227-GREENLAND-STENO",
+      "title": "Administrative Officer – Finance, HR & Management Support",
+      "employer": "Steno Diabetes Center Greenland / Greenland Health Service",
+      "country": "Greenland",
+      "location": "Nuuk",
+      "url": "https://hireme.gl/en/jobs/20894-inuunerissaavik-steno-diabetes-center-kalaallit-nunaat-soger-en-administrativ-medarbejder",
+      "summary": "Management support, financial planning/budget follow-up/reporting, board materials, HR administration, meetings and organisational development.",
       "match_score": 76,
-      "status": "Open",
-      "checked_at": "2026-12-27",
-      "deadline": "2027-01-04",
-      "visa_status": "Potential Skilled Worker sponsorship: employer is reported as a licensed sponsor, but role-specific Certificate of Sponsorship and occupation-code eligibility are not confirmed by the listing.",
-      "eligibility": "Relevant GRC and security governance experience; assess role-specific cyber/defence requirements before applying.",
-      "gaps": "User has technology/operational risk, controls and audit remediation, but dedicated cyber security GRC and defence-sector experience may be required. Verify job on Sopra Steria official careers before sharing personal documents.",
-      "cv_id": null
+      "match_level": "Moderate",
+      "status": "New",
+      "checked_at": "2026-12-27T08:35:00+05:00",
+      "deadline": "2027-01-15",
+      "visa_status": "Job-linked Greenland residence/work permit required; sponsorship not stated",
+      "eligibility": "Local applicants first; external applications expected from about 28 December. Administrative, finance and HR experience relevant.",
+      "gaps": [
+        "Greenland health-sector context and local-language capability are not evidenced."
+      ],
+      "cv_id": "GCI-CV-SDCG-ADMIN"
     },
     {
-      "id": "CA-NX-OPS-20261227",
-      "title": "Operations Manager",
-      "employer": "Nippon Express Canada Ltd.",
-      "country": "Canada",
-      "location": "Lachine / Montreal, Quebec",
-      "url": "https://jobs.dayforcehcm.com/en-US/neca1983/CANDIDATEPORTAL/jobs/352",
-      "summary": "Manage branch administration and daily operations, compliance requirements, action plans, service and operational performance. Advertised salary CAD 80,000–95,000; expiry 1 February 2027.",
-      "match_score": 68,
-      "status": "Open",
-      "checked_at": "2026-12-27",
-      "deadline": "2027-02-01",
-      "visa_status": "Work authorisation required; no employer sponsorship commitment identified in the posting. Canadian Express Entry/PNP eligibility is separate and must be assessed.",
-      "eligibility": "Business degree or equivalent experience; operations leadership, organisation, planning and regulatory compliance.",
-      "gaps": "Potentially transferable branch/regional operations and compliance leadership. Logistics/freight-forwarding sector experience is not established; employer sponsorship unconfirmed.",
+      "id": "GCI-20261227-GREENLAND-AIRPORT-SEC",
+      "title": "Administrative Consultant – Airport Security",
+      "employer": "Greenland Airports A/S",
+      "country": "Greenland",
+      "location": "Nuuk",
+      "url": "https://suliffissat.gl/en/jobs/ede054a2-ab4e-4b3d-b742-4436a01316ef",
+      "summary": "Administrative support for security compliance, authority requirements, quality assurance, operational development and training coordination.",
+      "match_score": 65,
+      "match_level": "Moderate / stretch",
+      "status": "New",
+      "checked_at": "2026-12-27T08:35:00+05:00",
+      "deadline": "2027-01-14",
+      "visa_status": "Job-linked Greenland residence/work permit required; sponsorship not stated",
+      "eligibility": "Administrative capability and interest in regulation/security; check Danish/Greenlandic language expectations in full advert.",
+      "gaps": [
+        "Airport-security regulatory knowledge and local language not evidenced."
+      ],
       "cv_id": null
     }
   ],
   "visa": [
     {
-      "country": "Greenland",
-      "route": "Work and residence permit for employment",
-      "assessment": "A non-Nordic foreign national generally needs a Greenland-specific permit. A job offer does not itself confer permission to work; the employer and role must support a permit application. Confirm current rules and employer assistance with SIRI before relying on a role.",
-      "source": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Work/Greenland"
-    },
-    {
-      "country": "United Kingdom",
-      "route": "Skilled Worker",
-      "assessment": "Requires an approved sponsor, eligible occupation code, salary threshold/going rate and a Certificate of Sponsorship. Employer sponsor status alone does not prove this specific vacancy will sponsor.",
-      "source": "https://www.gov.uk/skilled-worker-visa"
+      "country": "Canada",
+      "pathway": "Express Entry – Federal Skilled Worker / Provincial Nominee Program",
+      "type": "Independent skilled migration; not job-linked",
+      "assessment": "IELTS General Training scores are strong, but age 37 reduces CRS points. Need ECA, skilled work classification, proof of funds and current CRS/PNP criteria; no PR guarantee."
     },
     {
       "country": "Canada",
-      "route": "Express Entry / Provincial Nominee Program",
-      "assessment": "Independent skilled migration may be possible if all eligibility, language, education and points requirements are met. Employer-specific work permits require an appropriate employer-supported route; no sponsorship promise is stated for the listed role.",
-      "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada.html"
+      "pathway": "Employer-specific work permit / LMIA-supported offer",
+      "type": "Job-linked",
+      "assessment": "None of the listed employers has confirmed sponsorship for these specific vacancies. Obtain written confirmation before investing in an application."
+    },
+    {
+      "country": "United Kingdom",
+      "pathway": "Skilled Worker",
+      "type": "Job-linked",
+      "assessment": "Requires licensed sponsor, eligible occupation code, applicable salary threshold and Certificate of Sponsorship. Neither Collinson nor DFTO sponsorship is confirmed in the posting."
+    },
+    {
+      "country": "Greenland",
+      "pathway": "Greenland residence and work permit",
+      "type": "Job-linked",
+      "assessment": "Non-Nordic applicants generally need a permit based on a concrete job offer; employer must support the process. Local-applicant priority and language requirements can materially limit these roles."
+    },
+    {
+      "country": "Australia",
+      "pathway": "Skilled Independent 189 / State Nominated 190 / Regional 491; employer-sponsored 482/186",
+      "type": "Independent and job-linked",
+      "assessment": "IELTS is favourable, but age 37, occupation-list fit, skills assessment, points and employer sponsorship must be checked for the nominated occupation. No role-specific Australian vacancy verified in this run."
+    },
+    {
+      "country": "New Zealand",
+      "pathway": "Accredited Employer Work Visa / Skilled Migrant Category",
+      "type": "Job-linked and residence pathway",
+      "assessment": "An accredited employer and qualifying job/pay conditions are needed for AEWV; residence requires separate current criteria. No role-specific NZ vacancy verified in this run."
+    },
+    {
+      "country": "Pakistan",
+      "pathway": "Domestic employment",
+      "type": "Not applicable",
+      "assessment": "No immigration permission required for Islamabad/Pakistan vacancies."
     }
   ],
   "cvs": [],
-  "notice": "This public feed intentionally excludes all personal CVs and tailored CVs. Import merges vacancies and visa assessments; private baseline CV remains local to the user's device. This is a partial verified feed, not the full daily research report."
+  "notice": "Public PWA report intentionally contains no CVs or personal contact information. Private CV tailoring is provided separately in ChatGPT. Only vacancies with current evidence are listed; international sponsorship is not assumed. No application has been submitted."
 }
