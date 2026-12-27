@@ -44,11 +44,14 @@ function isHiddenVacancy(v){
   vacancyFingerprint(other)===key);
 }
 function verifiedApplicationLink(v){
- const proof=v?.application_verification;
- if(proof?.status!=='verified'||!Array.isArray(proof.checks)||proof.checks.length<3)return false;
- const required=['employer_careers_link','live_vacancy','free_application'];
- const valid=proof.checks.filter(c=>required.includes(c.type)&&c.evidence_url&&/^https:\/\//i.test(c.evidence_url)&&c.checked_at&&c.result==='pass');
- return required.every(type=>valid.some(c=>c.type===type))&&!!proof.verified_at;
+ if(!v?.url)return false;
+ const proof=v?.application_verification||{};
+ const access=String(v?.application_access||'').toLowerCase();
+ const reason=String(proof?.reason||proof?.failure_reason||'').toLowerCase();
+ // Suppress only an explicitly confirmed paid subscription/jobseeker-fee funnel.
+ if(proof.status==='blocked'&&(proof.paywall===true||proof.subscription_required===true||/subscription|jobseeker fee|payment required|paid membership|monthly plan/.test(reason)))return false;
+ if(['subscription_required','paid_membership','jobseeker_fee_required'].includes(access))return false;
+ return /^https:\/\//i.test(String(v.url));
 }
 function chromeApplyHref(raw){
  try{
