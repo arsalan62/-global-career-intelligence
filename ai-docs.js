@@ -92,7 +92,7 @@
  }
  // Deterministic publication gate after all three reviews.
  const cv=result.cv, headline=String(cv.headline||'');
- if((headline.match(/\\|/g)||[]).length!==3)throw Error('Final layout check failed: headline must contain four pipe-separated phrases.');
+ if((headline.match(/\|/g)||[]).length!==3)throw Error('Final layout check failed: headline must contain four pipe-separated phrases.');
  if(!Array.isArray(cv.skills)||cv.skills.length<6)throw Error('Final layout check failed: Core Capabilities needs enough material for all three columns.');
  if(!Array.isArray(cv.technical_skills)||cv.technical_skills.length!==2)throw Error('Final layout check failed: technical skills must be grouped into two compact labelled lines.');
  const capText=cv.skills.join(' | ').toLowerCase();
@@ -127,7 +127,7 @@
   const header=c=>{
    p.setFont('helvetica','bold');p.setFontSize(20);p.setTextColor(...navy);p.text(clean(c.name||'Arsalan Khalid').toUpperCase(),m,y);y+=7;
    p.setFont('helvetica','bold');p.setFontSize(8.2);p.setTextColor(...teal);
-   const headlineParts=clean(c.headline||'FINANCIAL SERVICES | RISK MANAGEMENT | GOVERNANCE | CONTROLS & TRANSFORMATION').split(/\\s*\\|\\s*/).map(x=>x.trim()).filter(Boolean);
+   const headlineParts=clean(c.headline||'FINANCIAL SERVICES | RISK MANAGEMENT | GOVERNANCE | CONTROLS & TRANSFORMATION').split(/\s*\|\s*/).map(x=>x.trim()).filter(Boolean);
    const formattedHeadline=headlineParts.slice(0,4).join(' | ').toUpperCase();
    const hl=p.splitTextToSize(formattedHeadline,w);
    hl.forEach(line=>{p.text(line,m,y);y+=4;});y+=2;
@@ -183,7 +183,7 @@
    if(c.achievements?.length){heading('Selected Achievements');c.achievements.forEach(b=>bullet(b));}
    if(c.education?.length){heading('Education');c.education.forEach(x=>text(x,8.2,false,body,m,w,1.1));}
    if(c.certifications?.length){heading('Certifications & Professional Development');c.certifications.forEach(x=>bullet(x));}
-   if(c.technical_skills?.length){heading('Technical & Professional Skills');c.technical_skills.slice(0,2).forEach(x=>{const compact=clean(x).replace(/,\\s*/g,' | ').replace(/\\s+and\\s+/g,' | ');text(compact,8.1,false,body,m,w,1.1);});}
+   if(c.technical_skills?.length){heading('Technical & Professional Skills');c.technical_skills.slice(0,2).forEach(x=>{const compact=clean(x).replace(/,\s*/g,' | ').replace(/\s+and\s+/g,' | ');text(compact,8.1,false,body,m,w,1.1);});}
    if(c.languages?.length){heading('Languages');text(c.languages.join(' | '),8.2,false,body,m,w,1.1);}
    p.setProperties({title:'Arsalan Khalid CV - '+(rec.title||'Professional Role'),author:'Arsalan Khalid',subject:'Tailored CV'});
   }else{
