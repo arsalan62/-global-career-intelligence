@@ -1,5 +1,5 @@
 (function(){
- const $=s=>document.querySelector(s), keyName='gci_gemini_key', model='gemini-2.5-flash';
+ const $=s=>document.querySelector(s), keyName='gci_gemini_key', model='gemini-3.5-flash-lite';
  const key=()=>localStorage.getItem(keyName)||'';
  function status(){const e=$('#gciKeyStatus');if(!e)return;const next=key()?'✓ API key saved and verified on this device.':'No API key saved. Please paste your key and tap Save.';if(e.textContent!==next)e.textContent=next;}
  function setup(){const save=$('#gciSaveKey'),forget=$('#gciForgetKey');if(save&&!save.dataset.bound){save.dataset.bound='1';save.onclick=()=>{const v=$('#gciGeminiKey')?.value.trim();if(!v){alert('Paste your Gemini API key first.');return;}try{localStorage.setItem(keyName,v);if(localStorage.getItem(keyName)!==v)throw Error('Storage verification failed');$('#gciGeminiKey').value='';status();alert('API key saved and verified on this device.');}catch(err){alert('Could not save the API key in this browser: '+err.message);}};}if(forget&&!forget.dataset.bound){forget.dataset.bound='1';forget.onclick=()=>{localStorage.removeItem(keyName);status();};}status();}
