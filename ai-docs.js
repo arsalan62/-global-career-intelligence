@@ -67,7 +67,10 @@
  const res=await fetch('https://generativelanguage.googleapis.com/v1beta/models/'+model+':generateContent',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':key()},body:JSON.stringify({contents:[{parts:[{text:prompt}]}],generationConfig:{responseMimeType:'application/json',temperature:0.25,maxOutputTokens:12000}})});
  const data=await res.json();if(!res.ok)throw Error(data.error?.message||('Gemini API error '+res.status));
  const raw=(data.candidates?.[0]?.content?.parts||[]).map(p=>p.text||'').join('');const result=JSON.parse(raw);
- if(!result.cv||!result.cover_letter)throw Error('The AI response did not contain both documents.');\n if(!result.cv.headline)throw Error('The tailored CV is missing its professional headline.');\n if(!Array.isArray(result.cv.experience)||!result.cv.experience.length)throw Error('The tailored CV is missing the employment history.');\n if(result.cv.experience.some(e=>/business development manager/i.test(String(e.role||''))))throw Error('The CV has incorrectly separated Business Development Manager. Please generate again.');
+ if(!result.cv||!result.cover_letter)throw Error('The AI response did not contain both documents.');
+ if(!result.cv.headline)throw Error('The tailored CV is missing its professional headline.');
+ if(!Array.isArray(result.cv.experience)||!result.cv.experience.length)throw Error('The tailored CV is missing the employment history.');
+ if(result.cv.experience.some(e=>/business development manager/i.test(String(e.role||''))))throw Error('The CV has incorrectly separated Business Development Manager. Please generate again.');
  store()[dk(v)]={vacancy_id:String(v.id||v.url||v.title),title:v.title||'Vacancy',cv:result.cv,cover_letter:result.cover_letter,created_at:new Date().toISOString()};
  localStorage.setItem('gci_data',JSON.stringify(d));render();attach();alert('Both PDFs are ready. Download buttons have been added to this vacancy.');
  }catch(e){alert('Generation failed: '+e.message+'. Check your free-tier quota, API key and internet connection. Your baseline CV was not changed.');}
