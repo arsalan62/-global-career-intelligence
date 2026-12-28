@@ -195,6 +195,19 @@
   }
   footer();p.save(documentFilename(rec,type));
  }
- document.addEventListener('click',e=>{const b=e.target.closest('[data-gci-generate]');if(!b)return;e.preventDefault();e.stopImmediatePropagation();const v=(d.vacancies||[]).find(x=>String(x.id||x.url||x.title)===b.dataset.id);if(v)generate(v,b);},true);
+ document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-gci-generate]');
+  if(!b)return;
+  e.preventDefault();e.stopPropagation();e.stopImmediatePropagation();
+  const id=String(b.dataset.id||'');
+  const card=b.closest('.card,article');
+  const heading=card?.querySelector('h3')?.textContent?.trim()||'';
+  const v=(d.vacancies||[]).find(x=>String(x.id||x.url||x.title)===id)
+    ||(d.vacancies||[]).find(x=>heading&&String(x.title||'').trim()===heading);
+  if(!v){alert('GCI could not match this button to its vacancy. Please refresh the vacancy report and try again.');return;}
+  if(!key()){show('cv');alert('Before generating, open CV Studio and save your free Gemini API key on this device.');return;}
+  if(!d.baseline_cv||!d.baseline_cv.extracted_text){show('cv');alert('Before generating, import your original master CV PDF in CV Studio.');return;}
+  generate(v,b);
+},true);
  const mo=new MutationObserver(()=>{setup();attach();});mo.observe(document.body,{childList:true,subtree:true});setup();attach();
 })();
