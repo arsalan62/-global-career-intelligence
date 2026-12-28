@@ -2,11 +2,7 @@
  const $=s=>document.querySelector(s), keyName='gci_gemini_key', model='gemini-3.5-flash-lite';
  const key=()=>localStorage.getItem(keyName)||'';
  function status(){const e=$('#gciKeyStatus');if(e)e.textContent=key()?'API key saved locally on this device.':'No API key saved.';}
- function setup(){const cv=$('#cv');if(!cv||$('#gci-ai-setup'))return;const box=document.createElement('div');box.id='gci-ai-setup';box.className='card';
- box.innerHTML='<h3>Free AI document generator</h3><p class="meta">One-time setup. Create a free Gemini API key and save it on this device. It is never committed to GitHub.</p><p><a href="https://aistudio.google.com/app/apikey" target="_blank" rel="noopener">Create free Gemini API key ↗</a></p><input id="gciGeminiKey" type="password" autocomplete="off" placeholder="Paste API key here" style="width:100%"><button id="gciSaveKey">Save key on this device</button><button id="gciForgetKey">Forget saved key</button><p id="gciKeyStatus" class="meta"></p><p class="meta">Your baseline CV and vacancy details are sent to Google Gemini when generating documents. Google free-tier data may be used to improve its products. Your CV stays in this browser and is not uploaded to GitHub.</p>';
- const base=cv.querySelector('.card');if(base)cv.insertBefore(box,base);else cv.prepend(box);
- $('#gciSaveKey').onclick=()=>{const v=$('#gciGeminiKey').value.trim();if(!v){alert('Paste your Gemini API key first.');return;}localStorage.setItem(keyName,v);$('#gciGeminiKey').value='';status();};
- $('#gciForgetKey').onclick=()=>{localStorage.removeItem(keyName);status();};status();}
+ function setup(){const save=$('#gciSaveKey'),forget=$('#gciForgetKey');if(save&&!save.dataset.bound){save.dataset.bound='1';save.onclick=()=>{const v=$('#gciGeminiKey')?.value.trim();if(!v){alert('Paste your Gemini API key first.');return;}localStorage.setItem(keyName,v);$('#gciGeminiKey').value='';status();};}if(forget&&!forget.dataset.bound){forget.dataset.bound='1';forget.onclick=()=>{localStorage.removeItem(keyName);status();};}status();}
  function dk(v){return String(v.id||v.url||v.title||'').normalize('NFKC').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();}
  function store(){return d.generated_docs||(d.generated_docs={});}
   function roleFileSlug(role){
@@ -17,10 +13,10 @@
    return 'Arsalan-Khalid-'+(type==='cv'?'CV':'Cover-Letter')+'-'+role+'.pdf';
   }
  function matchVacancy(a,v){if(!a||!v)return false;const aid=String(a.vacancy_id||a.id||'').toLowerCase(),vid=String(v.id||'').toLowerCase();if(aid&&vid&&aid===vid)return true;const au=String(a.url||'').toLowerCase(),vu=String(v.url||'').toLowerCase();if(au&&vu&&au===vu)return true;return !!a.title&&a.title===v.title&&(!a.employer||!v.employer||a.employer===v.employer);}
- function attach(){document.querySelectorAll('[data-gci-generate]').forEach(b=>{if(b.textContent!=='Generate CV + Cover Letter PDFs')b.textContent='Generate CV + Cover Letter PDFs';});
+ function attach(){document.querySelectorAll('[data-gci-generate]').forEach(b=>{if(b.textContent!=='Create customised CV + cover letter PDFs')b.textContent='Create customised CV + cover letter PDFs';});
  document.querySelectorAll('#joblist .card,#recent .card').forEach(card=>{const h=card.querySelector('h3');if(!h||card.querySelector('[data-gci-download]'))return;const v=(d.vacancies||[]).find(x=>x.title===h.textContent);const rec=v&&store()[dk(v)];if(!rec)return;const row=document.createElement('div');row.className='actions';row.innerHTML='<button data-gci-download="cv">Download CV (PDF)</button><button data-gci-download="cover">Download cover letter (PDF)</button>';card.appendChild(row);row.querySelector('[data-gci-download="cv"]').onclick=()=>download(rec,'cv');row.querySelector('[data-gci-download="cover"]').onclick=()=>download(rec,'cover');});document.querySelectorAll('#applist .card').forEach(card=>{const h=card.querySelector('h3');if(!h||card.querySelector('[data-gci-applied-download]'))return;const app=(d.applications||[]).find(a=>a.title===h.textContent);const v=app&&(d.vacancies||[]).find(x=>matchVacancy(app,x));const rec=v&&store()[dk(v)];if(!rec)return;const row=document.createElement('div');row.className='actions';row.dataset.gciAppliedDownload='1';row.innerHTML='<button>Download CV (PDF)</button><button>Download cover letter (PDF)</button>';card.appendChild(row);row.children[0].onclick=()=>download(rec,'cv');row.children[1].onclick=()=>download(rec,'cover');});}
- async function generate(v,b){if(!key()){show('cv');alert('Open CV Studio and save a free Gemini API key once.');return;}if(!d.baseline_cv||!d.baseline_cv.extracted_text){show('cv');alert('Import your original master CV PDF once in CV Studio first.');return;}
- const old=b.textContent;b.disabled=true;b.textContent='Generating both PDFs…';
+ async function generate(v,b){if(!key()){show('cv');alert('Open Customised CV and save your Gemini API key once.');return;}if(!d.baseline_cv||!d.baseline_cv.extracted_text){show('cv');alert('Import your original master CV PDF once in CV Studio first.');return;}
+ const old=b.textContent;b.disabled=true;b.textContent='Creating customised documents…';
  try{const prompt=[
 'You are a senior executive recruiter and expert ATS CV strategist. Produce two genuinely tailored, polished application documents for the exact vacancy below. This is a high-stakes application: generic rewriting is not acceptable.',
 '',
@@ -205,7 +201,7 @@
   const v=(d.vacancies||[]).find(x=>String(x.id||x.url||x.title)===id)
     ||(d.vacancies||[]).find(x=>heading&&String(x.title||'').trim()===heading);
   if(!v){alert('GCI could not match this button to its vacancy. Please refresh the vacancy report and try again.');return;}
-  if(!key()){show('cv');alert('Before generating, open CV Studio and save your free Gemini API key on this device.');return;}
+  if(!key()){show('cv');alert('Before generating, open Customised CV and save your Gemini API key on this device.');return;}
   if(!d.baseline_cv||!d.baseline_cv.extracted_text){show('cv');alert('Before generating, import your original master CV PDF in CV Studio.');return;}
   generate(v,b);
 },true);
