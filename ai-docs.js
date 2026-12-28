@@ -88,38 +88,19 @@
  if(!Array.isArray(cv.experience)||cv.experience.length<3)throw Error('Factual check failed: employment history is incomplete.');
  if(cv.experience.some(e=>/business development manager/i.test(String(e.role||''))))throw Error('Factual check failed: Business Development Manager must remain consolidated.');
  if(!cv.experience.some(e=>/regional business manager/i.test(String(e.role||''))&&/2015/.test(String(e.dates||''))&&/2021/.test(String(e.dates||''))))throw Error('Factual check failed: consolidated Regional Business Manager dates are missing.');
- // Check 3: layout readiness. Normalise presentation data instead of rejecting
- // otherwise good drafts because the model returned a different list shape.
+ // Check 3: layout readiness — self-heal presentation fields rather than block good content.
  const cv=result.cv;
- const phraseList=String(cv.headline||'').split(/\s*\|\s*/).map(x=>x.trim()).filter(Boolean);
- cv.headline=(phraseList.length===4?phraseList:['FINANCIAL SERVICES','RISK MANAGEMENT','GOVERNANCE','CONTROLS & TRANSFORMATION']).join(' | ');
- const existingSkills=Array.isArray(cv.skills)?cv.skills.map(x=>String(x).trim()).filter(Boolean):[];
- const defaults=['Technology risk reduction','Operational controls and governance','Regulatory compliance monitoring','Audit-remediation leadership','KPI frameworks and reporting','MIS and management information','Forecasting and data management','Power BI, Cognos, Excel, Python and SQL','IT asset lifecycle transformation','Process improvement and standardisation','Consumer-finance operations oversight','Workforce and capacity planning'];
- const combined=[...existingSkills,...defaults.filter(x=>!existingSkills.some(s=>s.toLowerCase()===x.toLowerCase()))];
- cv.skills=combined.slice(0,15);
- const tech=Array.isArray(cv.technical_skills)?cv.technical_skills.map(x=>String(x).trim()).filter(Boolean):[];
- const toolNames=['Power BI','Cognos','Excel','Python','SQL'];
- const professionalNames=['Technology risk and controls','Governance','Regulatory compliance monitoring','Audit-remediation leadership','Process improvement','Performance management','Workforce planning','Stakeholder management','Team leadership'];
- const toolLine='Analytics and reporting: '+toolNames.join(' | ');
- const profLine='Professional: '+professionalNames.join(' | ');
- if(tech.length!==2||tech.some(x=>!/:/.test(x))){
-  const all=tech.join(' | ');
-  const tools=toolNames.filter(x=>new RegExp('\\b'+x.replace(/[.*+?^$\{\}()|[\]\\\\]/g,'\\\\ // Check 3: layout readiness — validate headline, capabilities and grouped skills.
- // Deterministic publication gate after all three local checks.
- const cv=result.cv, headline=String(cv.headline||'');
- if((headline.match(/\|/g)||[]).length!==3)throw Error('Final layout check failed: headline must contain four pipe-separated phrases.');
- if(!Array.isArray(cv.skills)||cv.skills.length<6)throw Error('Final layout check failed: Core Capabilities needs enough material for all three columns.');
- if(!Array.isArray(cv.technical_skills)||cv.technical_skills.length!==2)throw Error('Final layout check failed: technical skills must be grouped into two compact labelled lines.');
- const capText=cv.skills.join(' | ').toLowerCase();
- const capGroups=[/risk|control|governance|audit|compliance|policy|framework/,/analytic|power bi|cognos|excel|python|sql|kpi|forecast|data|report|performance/,/transform|operation|process|consumer|workforce|capacity|stakeholder|leadership|programme|assurance/];
- if(capGroups.some(re=>!re.test(capText)))throw Error('Final layout check failed: one Core Capabilities column is empty. Please regenerate so all three columns are populated.');
- if(cv.technical_skills.some(x=>/^(power bi|cognos|excel|python|sql|technology risk|governance|regulatory compliance|audit-remediation|process improvement|performance management|workforce planning|stakeholder management)$/i.test(String(x).trim())))throw Error('Final layout check failed: technical skills are listed individually instead of grouped.');
- if(cv.experience.some(e=>/business development manager/i.test(String(e.role||''))))throw Error('Final factual check failed: Business Development Manager must remain consolidated.');')+'\\b','i').test(all)||!all);
-  cv.technical_skills=[toolLine,profLine];
- }else{
-  cv.technical_skills=tech.slice(0,2).map(x=>x.replace(/,\s*/g,' | ').replace(/\s+and\s+/g,' | '));
- } 
- if(cv.experience.some(e=>/business development manager/i.test(String(e.role||''))))throw Error('Final factual check failed: Business Development Manager must remain consolidated.');
+ const headlineParts=String(cv.headline||'').split(/\s*\|\s*/).map(x=>x.trim()).filter(Boolean);
+ cv.headline=(headlineParts.length===4?headlineParts:['FINANCIAL SERVICES','RISK MANAGEMENT','GOVERNANCE','CONTROLS & TRANSFORMATION']).join(' | ');
+ const skills=Array.isArray(cv.skills)?cv.skills.map(x=>String(x).trim()).filter(Boolean):[];
+ const requiredCapabilities=['Technology risk reduction','Operational controls and governance','Regulatory compliance monitoring','Audit-remediation leadership','KPI frameworks and reporting','MIS and management information','Forecasting and data management','Power BI, Cognos, Excel, Python and SQL','IT asset lifecycle transformation','Process improvement and standardisation','Consumer-finance operations oversight','Workforce and capacity planning'];
+ cv.skills=[...skills,...requiredCapabilities.filter(x=>!skills.some(s=>s.toLowerCase()===x.toLowerCase()))].slice(0,15);
+ const technical=Array.isArray(cv.technical_skills)?cv.technical_skills.map(x=>String(x).trim()).filter(Boolean):[];
+ const tools=['Power BI','Cognos','Excel','Python','SQL'];
+ const prof=['Technology risk and controls','Governance','Regulatory compliance monitoring','Audit-remediation leadership','Process improvement','Performance management','Workforce planning','Stakeholder management','Team leadership'];
+ const hasGrouped=technical.length===2&&technical.every(x=>/:/.test(x));
+ cv.technical_skills=hasGrouped?technical.map(x=>x.replace(/,\s*/g,' | ').replace(/\s+and\s+/g,' | ')):['Analytics and reporting: '+tools.join(' | '),'Professional: '+prof.join(' | ')];
+ if(cv.experience.some(e=>/business development manager/i.test(String(e.role||''))))throw Error('Factual check failed: Business Development Manager must remain consolidated.');
  store()[dk(v)]={vacancy_id:String(v.id||v.url||v.title),title:v.title||'Vacancy',cv,cover_letter:result.cover_letter,created_at:new Date().toISOString()};
  localStorage.setItem('gci_data',JSON.stringify(d));render();attach();alert('Both PDFs are ready. Download buttons have been added to this vacancy.');
  }catch(e){const msg=String(e?.message||e);const quota=/quota|resource_exhausted|rate.?limit|429|too many requests/i.test(msg);alert(quota?'Gemini free-tier quota/rate limit reached. No CV was published. Wait for the quota window to reset, then retry once.':msg+' Your baseline CV was not changed.');}
