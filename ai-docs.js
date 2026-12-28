@@ -77,53 +77,72 @@
  finally{b.disabled=false;b.textContent=old;}}
  function download(rec,type){
   if(!window.jspdf||!window.jspdf.jsPDF){alert('PDF library did not load. Reload with an internet connection.');return;}
-  const PDF=window.jspdf.jsPDF,p=new PDF({unit:'mm',format:'a4'}),m=18,w=174,bottom=278;
+  const PDF=window.jspdf.jsPDF,p=new PDF({unit:'mm',format:'a4'}),m=20,w=170,bottom=278;
   let y=20;
   const navy=[27,55,82],teal=[36,132,133],body=[43,55,68],muted=[91,109,127],pale=[241,245,248],line=[202,215,224];
-  const clean=t=>String(t??'').normalize('NFC').replace(/[‐‑‒–—―]/g,'-').replace(/[‘’]/g,"'").replace(/[“”]/g,'"').replace(/[•]/g,'-').replace(/[ ]/g,' ');
+  const clean=t=>String(t??'').normalize('NFC').replace(/[‐‑‒–—―]/g,'-').replace(/[‘’]/g,"'").replace(/[“”]/g,'"').replace(/[ ]/g,' ');
   const newPage=()=>{p.addPage();y=24;};
   const ensure=h=>{if(y+h>bottom)newPage();};
-  const write=(t,size=8.7,bold=false,color=body,indent=0,leading=1.25)=>{
+  const text=(t,size=8.6,bold=false,color=body,x=m,maxW=w,leading=1.2)=>{
    p.setFont('helvetica',bold?'bold':'normal');p.setFontSize(size);p.setTextColor(...color);
-   const lines=p.splitTextToSize(clean(t||''),w-indent);
-   for(const ln of lines){ensure(size*0.42+leading);p.text(ln,m+indent,y);y+=size*0.42+leading;}
+   const lines=p.splitTextToSize(clean(t||''),maxW);
+   for(const ln of lines){ensure(size*.42+leading);p.text(ln,x,y);y+=size*.42+leading;}
   };
-  const heading=t=>{ensure(12);y+=2;p.setFillColor(...pale);p.roundedRect(m-1.5,y-4.7,w+3,7.5,1.2,1.2,'F');p.setFont('helvetica','bold');p.setFontSize(10);p.setTextColor(...navy);p.text(clean(t).toUpperCase(),m,y);y+=7.5;};
-  const bullet=t=>write('• '+t,8.5,false,body,3,1.15);
+  const heading=t=>{ensure(10);y+=2;p.setFont('helvetica','bold');p.setFontSize(10);p.setTextColor(...navy);p.text(clean(t).toUpperCase(),m,y);y+=5.5;};
+  const bullet=t=>{
+   p.setFont('helvetica','normal');p.setFontSize(8.4);p.setTextColor(...body);
+   const lines=p.splitTextToSize(clean(t||''),w-6);
+   lines.forEach((ln,i)=>{ensure(4.8);if(i===0)p.text('•',m+1,y);p.text(ln,m+5,y);y+=4.1;});
+  };
   const footer=()=>{const n=p.getNumberOfPages();for(let i=1;i<=n;i++){p.setPage(i);p.setDrawColor(...line);p.setLineWidth(.25);p.line(18,287,192,287);p.setFont('helvetica','normal');p.setFontSize(7);p.setTextColor(...muted);p.text('Arsalan Khalid | Risk Management, Governance & Transformation',18,292);p.text('Page '+i,192,292,{align:'right'});}};
-  const header=(c)=>{
+  const header=c=>{
    p.setFont('helvetica','bold');p.setFontSize(20);p.setTextColor(...navy);p.text(clean(c.name||'Arsalan Khalid').toUpperCase(),m,y);y+=7;
    p.setFont('helvetica','bold');p.setFontSize(8.5);p.setTextColor(...teal);
-   const hl=p.splitTextToSize(clean(c.headline||'FINANCIAL SERVICES | RISK MANAGEMENT | GOVERNANCE').toUpperCase(),w);hl.forEach(line=>{p.text(line,m,y);y+=4;});
-   y+=2;p.setFont('helvetica','normal');p.setFontSize(7.6);p.setTextColor(...muted);
-   p.text(clean(c.contact||'Islamabad, Pakistan     arsalan.khalid@hbl.com     +92 321 906 0985'),m,y);y+=5;
-   p.setDrawColor(...teal);p.setLineWidth(.55);p.line(m,y,192,y);y+=6;
+   const hl=p.splitTextToSize(clean(c.headline||'FINANCIAL SERVICES | RISK MANAGEMENT | GOVERNANCE').toUpperCase(),w);
+   hl.forEach(line=>{p.text(line,m,y);y+=4;});y+=2;
+   p.setFont('helvetica','normal');p.setFontSize(7.6);p.setTextColor(...muted);
+   const parts=clean(c.contact||'Islamabad, Pakistan | arsalan.khalid@hbl.com | +92 321 906 0985').split(/\s*\|\s*/);
+   if(parts.length>=3){p.text(parts[0],m,y);p.text(parts[1],105,y,{align:'center'});p.text(parts.slice(2).join(' | '),190,y,{align:'right'});}
+   else p.text(parts.join(' | '),m,y);
+   y+=5;p.setDrawColor(...teal);p.setLineWidth(.55);p.line(m,y,190,y);y+=6;
   };
   if(type==='cv'){
    const c=rec.cv;header(c);
-   heading('Professional Profile');write(c.profile,8.6,false,body,0,1.25);
+   heading('Professional Profile');text(c.profile,8.5,false,body,m,w,1.15);
    heading('Core Capabilities');
    const skills=(c.skills||[]).map(clean).filter(Boolean),groups=[
-    skills.filter(x=>/risk|governance|control|audit|compliance/i.test(x)),
+    skills.filter(x=>/risk|governance|control|audit|compliance|policy|framework/i.test(x)),
     skills.filter(x=>/analytic|power bi|cognos|excel|python|sql|kpi|forecast|data|report/i.test(x)),
-    skills.filter(x=>/transform|operation|process|consumer|workforce|capacity|stakeholder|leadership|programme/i.test(x))
+    skills.filter(x=>/transform|operation|process|consumer|workforce|capacity|stakeholder|leadership|programme|assurance/i.test(x))
    ];
    const labels=['Risk, controls & governance','Analytics & performance','Transformation & operations'],used=new Set(groups.flat());
    skills.filter(x=>!used.has(x)).forEach((x,i)=>groups[i%3].push(x));
-   const cw=w/3,top=y-1; p.setFillColor(...pale);p.setDrawColor(...line);p.rect(m,top,w,25,'FD');
-   for(let i=0;i<3;i++){if(i)p.line(m+i*cw,top,m+i*cw,top+25);p.setFont('helvetica','bold');p.setFontSize(7.4);p.setTextColor(...teal);p.text(labels[i],m+i*cw+2,top+5);p.setFont('helvetica','normal');p.setFontSize(7.1);p.setTextColor(...muted);p.text(p.splitTextToSize(groups[i].join('\n'),cw-4).slice(0,7),m+i*cw+2,top+10);}
-   y=top+29;heading('Professional Experience');
-   (c.experience||[]).forEach(e=>{ensure(12);write(e.role,9.2,true,navy,0,1.1);write([e.employer,e.dates].filter(Boolean).join(' | '),8.1,false,muted,0,1.1);(e.bullets||[]).forEach(b=>bullet(b));y+=1.4;});
+   const cw=w/3,top=y-1,capH=26;p.setFillColor(255,255,255);p.setDrawColor(...line);p.rect(m,top,w,capH,'FD');
+   for(let i=1;i<3;i++)p.line(m+i*cw,top,m+i*cw,top+capH);
+   for(let i=0;i<3;i++){
+    p.setFont('helvetica','bold');p.setFontSize(7.4);p.setTextColor(...teal);p.text(labels[i],m+i*cw+2,top+5);
+    p.setFont('helvetica','normal');p.setFontSize(7.1);p.setTextColor(...muted);
+    const items=groups[i].slice(0,6),colLines=items.map(x=>p.splitTextToSize(x,cw-4)).flat();
+    colLines.slice(0,6).forEach((ln,j)=>p.text(ln,m+i*cw+2,top+10+j*3.3));
+   }
+   y=top+capH+5;heading('Professional Experience');
+   const exp=c.experience||[];
+   exp.forEach((e,i)=>{
+    if(i===2){newPage();heading('Professional Experience (Continued)');}
+    text(e.role,9.1,true,navy,m,w,1);
+    text([e.employer,e.dates].filter(Boolean).join(' | '),7.9,false,muted,m,w,1);
+    (e.bullets||[]).forEach(b=>bullet(b));y+=1.3;
+   });
    if(c.achievements?.length){heading('Selected Achievements');c.achievements.forEach(b=>bullet(b));}
-   if(c.education?.length){heading('Education');c.education.forEach(x=>write(x,8.4,false,body,0,1.2));}
+   if(c.education?.length){heading('Education');c.education.forEach(x=>text(x,8.2,false,body,m,w,1.1));}
    if(c.certifications?.length){heading('Certifications & Professional Development');c.certifications.forEach(x=>bullet(x));}
-   if(c.technical_skills?.length){heading('Technical & Professional Skills');c.technical_skills.forEach(x=>write(x,8.2,false,body,0,1.2));}
-   if(c.languages?.length){heading('Languages');write(c.languages.join(' | '),8.4,false,body);}
+   if(c.technical_skills?.length){heading('Technical & Professional Skills');c.technical_skills.forEach(x=>text(x,8.1,false,body,m,w,1.1));}
+   if(c.languages?.length){heading('Languages');text(c.languages.join(' | '),8.2,false,body,m,w,1.1);}
    p.setProperties({title:'Arsalan Khalid CV - '+(rec.title||'Professional Role'),author:'Arsalan Khalid',subject:'Tailored CV'});
   }else{
-   const c=rec.cover_letter;header({name:'Arsalan Khalid',headline:c.headline||'APPLICATION | FINANCIAL SERVICES | GOVERNANCE',contact:'Islamabad, Pakistan     arsalan.khalid@hbl.com     +92 321 906 0985'});
-   write(c.date||new Date().toLocaleDateString(),8.7,false,muted);y+=3;write(c.recipient||'Hiring Manager',9,false,body);y+=4;write(c.subject||('Application for '+rec.title),10,true,navy);y+=5;
-   (c.paragraphs||[]).forEach(x=>{write(x,9.2,false,body,0,1.8);y+=4;});y+=3;write(c.closing||'Yours sincerely,',9,false,body);y+=7;write(c.name||'Arsalan Khalid',9.5,true,navy);
+   const c=rec.cover_letter;header({name:'Arsalan Khalid',headline:c.headline||'APPLICATION | FINANCIAL SERVICES | GOVERNANCE',contact:'Islamabad, Pakistan | arsalan.khalid@hbl.com | +92 321 906 0985'});
+   text(c.date||new Date().toLocaleDateString(),8.7,false,muted);y+=3;text(c.recipient||'Hiring Manager',9,false,body);y+=4;text(c.subject||('Application for '+rec.title),10,true,navy);y+=5;
+   (c.paragraphs||[]).forEach(x=>{text(x,9.2,false,body,m,w,1.8);y+=4;});y+=3;text(c.closing||'Yours sincerely,',9,false,body);y+=7;text(c.name||'Arsalan Khalid',9.5,true,navy);
    p.setProperties({title:'Arsalan Khalid Cover Letter - '+(rec.title||'Professional Role'),author:'Arsalan Khalid',subject:'Application cover letter'});
   }
   footer();p.save(documentFilename(rec,type));
