@@ -1,1 +1,16 @@
-const CACHE='gci-v34';const ASSETS=['./','./index.html','./styles.css','./app.js?v=34','./ai-docs.js?v=34','./manifest.webmanifest','./assets/icon.svg'];self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;e.respondWith((async()=>{if(e.request.url.includes('ai-docs.js')){try{const fresh=await fetch(e.request);const cache=await caches.open(CACHE);cache.put(e.request,fresh.clone());return fresh;}catch(err){return (await caches.match(e.request))||Response.error();}}const cached=await caches.match(e.request);return cached||fetch(e.request);})()) });
+const CACHE='gci-v35';
+const ASSETS=['./','./index.html','./styles.css','./app.js?v=35','./ai-docs.js?v=35','./manifest.webmanifest','./assets/icon.svg'];
+self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
+self.addEventListener('fetch',e=>{
+ if(e.request.method!=='GET')return;
+ const url=new URL(e.request.url);
+ if(url.origin!==self.location.origin)return;
+ e.respondWith((async()=>{
+  try{
+   const fresh=await fetch(e.request,{cache:'no-store'});
+   if(fresh&&fresh.ok){const cache=await caches.open(CACHE);cache.put(e.request,fresh.clone());}
+   return fresh;
+  }catch(err){return (await caches.match(e.request))||Response.error();}
+ })());
+});
