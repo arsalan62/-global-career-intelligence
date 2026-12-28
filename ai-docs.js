@@ -1,8 +1,8 @@
 (function(){
- const $=s=>document.querySelector(s), keyName='gci_gemini_key', model='gemini-3.5-flash-lite';
+ const $=s=>document.querySelector(s), keyName='gci_gemini_key', model='gemini-2.5-flash';
  const key=()=>localStorage.getItem(keyName)||'';
- function status(){const e=$('#gciKeyStatus');if(e)e.textContent=key()?'API key saved locally on this device.':'No API key saved.';}
- function setup(){const save=$('#gciSaveKey'),forget=$('#gciForgetKey');if(save&&!save.dataset.bound){save.dataset.bound='1';save.onclick=()=>{const v=$('#gciGeminiKey')?.value.trim();if(!v){alert('Paste your Gemini API key first.');return;}localStorage.setItem(keyName,v);$('#gciGeminiKey').value='';status();};}if(forget&&!forget.dataset.bound){forget.dataset.bound='1';forget.onclick=()=>{localStorage.removeItem(keyName);status();};}status();}
+ function status(){const e=$('#gciKeyStatus');if(e)e.textContent=key()?'✓ API key saved on this device.':'No API key saved. Please paste your key and tap Save.';}
+ function setup(){const save=$('#gciSaveKey'),forget=$('#gciForgetKey');if(save&&!save.dataset.bound){save.dataset.bound='1';save.onclick=()=>{const v=$('#gciGeminiKey')?.value.trim();if(!v){alert('Paste your Gemini API key first.');return;}try{localStorage.setItem(keyName,v);if(localStorage.getItem(keyName)!==v)throw Error('Storage verification failed');$('#gciGeminiKey').value='';status();alert('API key saved and verified on this device.');}catch(err){alert('Could not save the API key in this browser: '+err.message);}};}if(forget&&!forget.dataset.bound){forget.dataset.bound='1';forget.onclick=()=>{localStorage.removeItem(keyName);status();};}status();}
  function dk(v){return String(v.id||v.url||v.title||'').normalize('NFKC').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();}
  function store(){return d.generated_docs||(d.generated_docs={});}
   function roleFileSlug(role){
@@ -85,7 +85,7 @@
  if(cv.experience.some(e=>/business development manager/i.test(String(e.role||''))))throw Error('Factual check failed: Business Development Manager must remain consolidated.');
  if(!cv.experience.some(e=>/regional business manager/i.test(String(e.role||''))&&/2015/.test(String(e.dates||''))&&/2021/.test(String(e.dates||''))))throw Error('Factual check failed: consolidated Regional Business Manager dates are missing.');
  // Check 3: layout readiness — self-heal presentation fields rather than block good content.
- const cv=result.cv;
+ // reuse cv declared above;
  const headlineParts=String(cv.headline||'').split(/\s*\|\s*/).map(x=>x.trim()).filter(Boolean);
  cv.headline=(headlineParts.length===4?headlineParts:['FINANCIAL SERVICES','RISK MANAGEMENT','GOVERNANCE','CONTROLS & TRANSFORMATION']).join(' | ');
  const skills=Array.isArray(cv.skills)?cv.skills.map(x=>String(x).trim()).filter(Boolean):[];
