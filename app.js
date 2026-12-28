@@ -124,14 +124,18 @@ const REPORT_URL='./latest-report.json';
 async function mergeReport(x,source='report'){
  if(!x||!Array.isArray(x.vacancies)||!Array.isArray(x.visa||[]))throw Error('Report format is invalid. Expected vacancies and visa arrays.');
  const merged=[...d.vacancies];
+ let newlyAdded=0,duplicateRows=0;
+ const seenInReport=[];
  x.vacancies.forEach(v=>{
+  if(seenInReport.some(item=>sameVacancy(item,v)))duplicateRows++;
+  else seenInReport.push(v);
   const idx=merged.findIndex(old=>sameVacancy(old,v));
   const old=idx>=0?merged[idx]:null;
   const applied=!!old&&isAppliedVacancy(old)||isAppliedVacancy(v)||d.applications.some(a=>sameVacancy(a,v));
   const hidden=!!old&&isHiddenVacancy(old)||isHiddenVacancy(v);
   const item={...old,...v,status:applied?'Applied':(hidden?'Rejected':(old?.status||v.status||'Open'))};
   if(hidden){const key=vacancyFingerprint(item);if(key&&!d.hidden_vacancies.includes(key))d.hidden_vacancies.push(key);}
-  if(idx>=0)merged[idx]=item;else merged.push(item);
+  if(idx>=0)merged[idx]=item;else{merged.push(item);newlyAdded++;}
  });
  d.vacancies=merged;d.visa=x.visa||d.visa;
  // Never import CVs from the public report endpoint. Baseline and tailored CVs stay on this device.
@@ -140,7 +144,8 @@ async function mergeReport(x,source='report'){
   (x.cvs||[]).forEach(c=>cm.set(String(c.cv_id||c.vacancy_id),c));d.cvs=[...cm.values()];
  }
  save();show('jobs');
- return {jobs:(x.vacancies||[]).length,visa:(x.visa||[]).length};
+ const processed=(x.vacancies||[]).length;
+ return {jobs:newlyAdded,processed,alreadyKnown:Math.max(0,processed-newlyAdded-duplicateRows),duplicates:duplicateRows,visa:(x.visa||[]).length};
 }
 async function importLatestReport(){
  const buttons=[$('#import1'),$('#import2')].filter(Boolean);buttons.forEach(b=>{b.disabled=true;b.textContent='Fetching latest report…'});
@@ -148,7 +153,7 @@ async function importLatestReport(){
   const response=await fetch(REPORT_URL+'?t='+Date.now(),{cache:'no-store'});
   if(!response.ok)throw Error('The latest report is not published yet (HTTP '+response.status+').');
   const report=await response.json();const result=await mergeReport(report,'public');
-  alert('Latest report fetched successfully. '+result.jobs+' vacancies and '+result.visa+' visa assessments imported. Your saved application statuses and private CVs were preserved.');
+  alert('Latest report fetched successfully. '+result.jobs+' genuinely new vacancies added. '+result.alreadyKnown+' were already in your list and refreshed; '+result.duplicates+' duplicate rows in the report were ignored. '+result.visa+' visa assessments imported. Your saved application statuses and private CVs were preserved.');
  }catch(err){alert('Could not fetch the latest report: '+err.message+'\\n\\nYou can still use “Import JSON file” to select a report manually.')}
  finally{buttons.forEach((b,i)=>{b.disabled=false;b.textContent=i===0?'Fetch latest report':'Fetch latest report'});}
 }
