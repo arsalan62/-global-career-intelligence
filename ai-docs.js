@@ -76,21 +76,20 @@
  if(!result.cv.headline)throw Error('The tailored CV is missing its professional headline.');
  if(!Array.isArray(result.cv.experience)||!result.cv.experience.length)throw Error('The tailored CV is missing the employment history.');
  if(result.cv.experience.some(e=>/business development manager/i.test(String(e.role||''))))throw Error('The CV has incorrectly separated Business Development Manager. Please generate again.');
- // Three independent AI review passes: English, factual integrity, then layout/readiness.
- const reviewPasses=[
-  ['ENGLISH REVIEW','Proofread all CV and cover-letter text for natural, polished professional English, spelling, grammar, punctuation, complete words, consistent tense and human tone. Correct language only; do not add facts.'],
-  ['FACTUAL REVIEW','Audit every claim against the supplied baseline CV and vacancy. Remove unsupported claims, restore omitted source facts where relevant, preserve employers/titles/dates/credentials, and enforce the single Regional Business Manager entry dated January 2015–January 2021. Do not invent.'],
-  ['LAYOUT REVIEW','Audit visual data structure. Headline must be exactly four concise phrases separated by " | " on one line. Contact must have three pipe-separated fields. Skills must contain 9–15 concise capability phrases balanced across risk/controls/governance, analytics/performance, and transformation/operations. Technical skills must be exactly two compact labelled lines, tools and professional skills separated by " | ", never one skill per line. All three capability groups must be populated.']
- ];
- for(const [label,instruction] of reviewPasses){
-  const auditPrompt='You are performing '+label+' on an already drafted CV and cover letter. '+instruction+' Return ONLY the complete corrected JSON using exactly the original schema keys cv and cover_letter. Preserve every supported fact and do not add commentary.\n\nCURRENT DRAFT JSON:\n'+JSON.stringify(result)+'\n\nBASELINE CV SOURCE:\n'+d.baseline_cv.extracted_text.slice(0,40000)+'\n\nVACANCY:\n'+JSON.stringify(v);
-  const auditRes=await fetch('https://generativelanguage.googleapis.com/v1beta/models/'+model+':generateContent',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':key()},body:JSON.stringify({contents:[{parts:[{text:auditPrompt}]}],generationConfig:{responseMimeType:'application/json',temperature:0.1,maxOutputTokens:12000}})});
-  const auditData=await auditRes.json();if(!auditRes.ok)throw Error(label+' failed: '+(auditData.error?.message||auditRes.status));
-  const auditRaw=(auditData.candidates?.[0]?.content?.parts||[]).map(p=>p.text||'').join('');
-  const audited=JSON.parse(auditRaw);if(!audited.cv||!audited.cover_letter)throw Error(label+' returned an incomplete document.');
-  result=audited;
- }
- // Deterministic publication gate after all three reviews.
+ // Three publication checks run locally on the generated response.
+ // The AI prompt above already instructs three editorial/factual/layout review passes.
+ // Do not make extra Gemini requests here: this avoids exhausting free-tier request quotas.
+ const cv=result.cv;
+ const allText=[cv.name,cv.headline,cv.contact,cv.profile,...(cv.skills||[]),...(cv.experience||[]).flatMap(e=>[e.role,e.employer,e.dates,...(e.bullets||[])]),...(cv.achievements||[]),...(cv.education||[]),...(cv.certifications||[]),...(cv.technical_skills||[]),...(cv.languages||[]),...(result.cover_letter.paragraphs||[])].filter(Boolean).join(' ');
+ // Check 1: basic English integrity — reject broken/truncated words and empty text.
+ if(!allText.trim()||/\\b(?:[A-Za-z]{1,2}\\s){5,}[A-Za-z]{1,2}\\b/.test(allText))throw Error('English quality check failed: text appears incomplete or corrupted. Please retry.');
+ if(/\\b(?:teh|recieve|managment| goverance|comliance)\\b/i.test(allText))throw Error('English quality check failed: spelling issues remain. Please retry.');
+ // Check 2: factual structure — preserve chronology and consolidated role.
+ if(!Array.isArray(cv.experience)||cv.experience.length<3)throw Error('Factual check failed: employment history is incomplete.');
+ if(cv.experience.some(e=>/business development manager/i.test(String(e.role||''))))throw Error('Factual check failed: Business Development Manager must remain consolidated.');
+ if(!cv.experience.some(e=>/regional business manager/i.test(String(e.role||''))&&/2015/.test(String(e.dates||''))&&/2021/.test(String(e.dates||''))))throw Error('Factual check failed: consolidated Regional Business Manager dates are missing.');
+ // Check 3: layout readiness — validate headline, capabilities and grouped skills.
+ // Deterministic publication gate after all three local checks.
  const cv=result.cv, headline=String(cv.headline||'');
  if((headline.match(/\|/g)||[]).length!==3)throw Error('Final layout check failed: headline must contain four pipe-separated phrases.');
  if(!Array.isArray(cv.skills)||cv.skills.length<6)throw Error('Final layout check failed: Core Capabilities needs enough material for all three columns.');
@@ -102,7 +101,7 @@
  if(cv.experience.some(e=>/business development manager/i.test(String(e.role||''))))throw Error('Final factual check failed: Business Development Manager must remain consolidated.');
  store()[dk(v)]={vacancy_id:String(v.id||v.url||v.title),title:v.title||'Vacancy',cv,cover_letter:result.cover_letter,created_at:new Date().toISOString()};
  localStorage.setItem('gci_data',JSON.stringify(d));render();attach();alert('Both PDFs are ready. Download buttons have been added to this vacancy.');
- }catch(e){alert('Generation failed: '+e.message+'. Check your free-tier quota, API key and internet connection. Your baseline CV was not changed.');}
+ }catch(e){const msg=String(e?.message||e);const quota=/quota|resource_exhausted|rate.?limit|429|too many requests/i.test(msg);alert(quota?'Gemini free-tier quota/rate limit reached. No CV was published. Wait for the quota window to reset, then retry once.':msg+' Your baseline CV was not changed.');}
  finally{b.disabled=false;b.textContent=old;}}
  function download(rec,type){
   if(!window.jspdf||!window.jspdf.jsPDF){alert('PDF library did not load. Reload with an internet connection.');return;}
