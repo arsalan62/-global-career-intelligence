@@ -209,7 +209,10 @@ document.addEventListener('click',e=>{
  if(customSend){
   const id=customSend.dataset.sendCustom;
   const v=d.vacancies.find(x=>String(x.id||x.url||x.title)===id);
-  const box=document.querySelector('[data-custom-instruction="'+CSS.escape(id)+'"]');
+  const card=customSend.closest('article,.card');
+  const localBox=card?.querySelector('textarea[data-custom-instruction]');
+  const matchingBoxes=[...document.querySelectorAll('textarea[data-custom-instruction]')].filter(el=>el.dataset.customInstruction===id);
+  const box=(localBox&&localBox.dataset.customInstruction===id)?localBox:(matchingBoxes.find(el=>el.value.trim())||matchingBoxes[0]);
   const question=(box?.value||'').trim();
   if(!question){alert('Please type your question or instruction first.');return;}
   if(!v){alert('This vacancy could not be found. Refresh the report and try again.');return;}
