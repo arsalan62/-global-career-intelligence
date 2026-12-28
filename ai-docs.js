@@ -17,7 +17,7 @@
    return 'Arsalan-Khalid-'+(type==='cv'?'CV':'Cover-Letter')+'-'+role+'.pdf';
   }
  function matchVacancy(a,v){if(!a||!v)return false;const aid=String(a.vacancy_id||a.id||'').toLowerCase(),vid=String(v.id||'').toLowerCase();if(aid&&vid&&aid===vid)return true;const au=String(a.url||'').toLowerCase(),vu=String(v.url||'').toLowerCase();if(au&&vu&&au===vu)return true;return !!a.title&&a.title===v.title&&(!a.employer||!v.employer||a.employer===v.employer);}
- function attach(){document.querySelectorAll('[data-ai-action]').forEach(b=>{if(b.textContent!=='Generate CV + Cover Letter PDFs')b.textContent='Generate CV + Cover Letter PDFs';});
+ function attach(){document.querySelectorAll('[data-gci-generate]').forEach(b=>{if(b.textContent!=='Generate CV + Cover Letter PDFs')b.textContent='Generate CV + Cover Letter PDFs';});
  document.querySelectorAll('#joblist .card,#recent .card').forEach(card=>{const h=card.querySelector('h3');if(!h||card.querySelector('[data-gci-download]'))return;const v=(d.vacancies||[]).find(x=>x.title===h.textContent);const rec=v&&store()[dk(v)];if(!rec)return;const row=document.createElement('div');row.className='actions';row.innerHTML='<button data-gci-download="cv">Download CV (PDF)</button><button data-gci-download="cover">Download cover letter (PDF)</button>';card.appendChild(row);row.querySelector('[data-gci-download="cv"]').onclick=()=>download(rec,'cv');row.querySelector('[data-gci-download="cover"]').onclick=()=>download(rec,'cover');});document.querySelectorAll('#applist .card').forEach(card=>{const h=card.querySelector('h3');if(!h||card.querySelector('[data-gci-applied-download]'))return;const app=(d.applications||[]).find(a=>a.title===h.textContent);const v=app&&(d.vacancies||[]).find(x=>matchVacancy(app,x));const rec=v&&store()[dk(v)];if(!rec)return;const row=document.createElement('div');row.className='actions';row.dataset.gciAppliedDownload='1';row.innerHTML='<button>Download CV (PDF)</button><button>Download cover letter (PDF)</button>';card.appendChild(row);row.children[0].onclick=()=>download(rec,'cv');row.children[1].onclick=()=>download(rec,'cover');});}
  async function generate(v,b){if(!key()){show('cv');alert('Open CV Studio and save a free Gemini API key once.');return;}if(!d.baseline_cv||!d.baseline_cv.extracted_text){show('cv');alert('Import your original master CV PDF once in CV Studio first.');return;}
  const old=b.textContent;b.disabled=true;b.textContent='Generating both PDFs…';
@@ -195,6 +195,6 @@
   }
   footer();p.save(documentFilename(rec,type));
  }
- document.addEventListener('click',e=>{const b=e.target.closest('[data-ai-action]');if(!b)return;e.preventDefault();e.stopImmediatePropagation();const v=(d.vacancies||[]).find(x=>String(x.id||x.url||x.title)===b.dataset.id);if(v)generate(v,b);},true);
+ document.addEventListener('click',e=>{const b=e.target.closest('[data-gci-generate]');if(!b)return;e.preventDefault();e.stopImmediatePropagation();const v=(d.vacancies||[]).find(x=>String(x.id||x.url||x.title)===b.dataset.id);if(v)generate(v,b);},true);
  const mo=new MutationObserver(()=>{setup();attach();});mo.observe(document.body,{childList:true,subtree:true});setup();attach();
 })();
