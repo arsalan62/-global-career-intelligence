@@ -35,7 +35,7 @@
 'VACANCY ANALYSIS BEFORE WRITING:',
 '- Read the complete vacancy details. Identify its real purpose, seniority, essential criteria, desirable criteria, core deliverables, technical capabilities, stakeholder expectations and ATS terminology.',
 '- Map each important requirement to concrete evidence already present in the baseline CV. Prioritise the strongest and closest evidence; distinguish direct evidence from transferable evidence.',
-'- Create a professional identity headline based on the candidate’s proven career strengths and seniority. The headline must NOT be the vacancy title, a copied job title, or a claim that the candidate already holds the advertised role. Do not use the vacancy title as a fallback headline.',\n'- For this candidate, consider the evidenced positioning across banking, consumer lending, risk governance, business analytics, controls and technology transformation. Select only the capabilities most relevant to this vacancy and supported by the baseline. A concise combination such as “Banking | Risk Governance | Transformation” is preferable to copying the advertised title.',\n'- Tailor the headline, profile, section headings, skills order and experience bullets to this role. Make the fit obvious in the first half-page.',
+'- Develop a concise, intelligently tailored professional headline that reflects the candidate’s strongest evidenced capabilities in the context of this vacancy. Select and combine relevant strengths such as governance, risk management, financial services, consumer banking, analytics, controls, transformation, operations or programme delivery according to the role’s actual requirements.',\n'- The headline may use a recognised functional title or wording aligned with the vacancy when it accurately describes the candidate’s demonstrated experience. Do not mechanically paste the vacancy title as the entire headline; interpret the role and position the candidate credibly. Do not claim that the candidate already holds the advertised position.',\n'- Tailor the headline, profile, section headings, skills order and experience bullets to this role. Make the fit obvious in the first half-page.'
 '- Reframe existing work in the employer’s language where accurate, but do not merely copy the job description or insert unsupported keywords.',
 '- Replace generic duties with concise, specific, outcome-oriented bullets grounded in the source. Retain the substance and scope of the original work; do not fabricate results.',
 '- Avoid repetitive bullets, vague adjectives, keyword stuffing and claims such as expert/strategic leader unless clearly supported.',
@@ -63,16 +63,64 @@
  const res=await fetch('https://generativelanguage.googleapis.com/v1beta/models/'+model+':generateContent',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':key()},body:JSON.stringify({contents:[{parts:[{text:prompt}]}],generationConfig:{responseMimeType:'application/json',temperature:0.25,maxOutputTokens:12000}})});
  const data=await res.json();if(!res.ok)throw Error(data.error?.message||('Gemini API error '+res.status));
  const raw=(data.candidates?.[0]?.content?.parts||[]).map(p=>p.text||'').join('');const result=JSON.parse(raw);
- if(!result.cv||!result.cover_letter)throw Error('The AI response did not contain both documents.');\n if(!result.cv.headline||result.cv.headline.trim().toLowerCase()===String(v.title||'').trim().toLowerCase())throw Error('The CV headline is missing or merely repeats the vacancy title. Please generate again.');\n if(!Array.isArray(result.cv.experience)||!result.cv.experience.length)throw Error('The tailored CV is missing the employment history.');\n if(result.cv.experience.some(e=>/business development manager/i.test(String(e.role||''))))throw Error('The CV has incorrectly separated Business Development Manager. Please generate again.');
+ if(!result.cv||!result.cover_letter)throw Error('The AI response did not contain both documents.');\n if(!result.cv.headline)throw Error('The tailored CV is missing its professional headline.');\n if(!Array.isArray(result.cv.experience)||!result.cv.experience.length)throw Error('The tailored CV is missing the employment history.');\n if(result.cv.experience.some(e=>/business development manager/i.test(String(e.role||''))))throw Error('The CV has incorrectly separated Business Development Manager. Please generate again.');
  store()[dk(v)]={vacancy_id:String(v.id||v.url||v.title),title:v.title||'Vacancy',cv:result.cv,cover_letter:result.cover_letter,created_at:new Date().toISOString()};
  localStorage.setItem('gci_data',JSON.stringify(d));render();attach();alert('Both PDFs are ready. Download buttons have been added to this vacancy.');
  }catch(e){alert('Generation failed: '+e.message+'. Check your free-tier quota, API key and internet connection. Your baseline CV was not changed.');}
  finally{b.disabled=false;b.textContent=old;}}
- function download(rec,type){if(!window.jspdf||!window.jspdf.jsPDF){alert('PDF library did not load. Reload with an internet connection.');return;}const PDF=window.jspdf.jsPDF,p=new PDF({unit:'mm',format:'a4'}),m=18,w=174;let y=20;\n const clean=t=>String(t??'').normalize('NFC').replace(/[\\u2010-\\u2015]/g,'-').replace(/[\\u2018\\u2019]/g,"'").replace(/[\\u201c\\u201d]/g,'"').replace(/\\u2022/g,'-').replace(/\\u00a0/g,' ');
- const text=(t,size=9,bold=false,indent=0)=>{p.setFont('helvetica',bold?'bold':'normal');p.setFontSize(size);for(const line of p.splitTextToSize(String(t||''),w-indent)){if(y>278){p.addPage();y=18;}p.text(line,m+indent,y);y+=size*.48+1.2;}};
- const section=t=>{if(y>270){p.addPage();y=18;}y+=2;p.setFillColor(231,238,244);p.roundedRect(m-2,y-5,w+4,8,1.5,1.5,'F');p.setFont('helvetica','bold');p.setFontSize(10);p.setTextColor(26,67,95);p.text(clean(t).toUpperCase(),m,y);y+=7;p.setTextColor(35,48,60);};
- if(type==='cv'){const c=rec.cv;p.setFont('helvetica','bold');p.setFontSize(21);p.setTextColor(16,42,64);p.setFillColor(16,42,64);p.roundedRect(m-2,y-8,w+4,28,2,2,'F');p.setTextColor(255,255,255);p.text(clean(c.name||'Arsalan Khalid'),m,y);y+=9;p.setTextColor(255,255,255);text(c.headline,10,true);text(c.contact,9);y+=5;p.setTextColor(35,48,60);section('Professional Profile');text(c.profile,9);section('Core Skills');text((c.skills||[]).join('  •  '),9);section('Professional Experience');(c.experience||[]).forEach(e=>{text(e.role,10,true);text([e.employer,e.dates].filter(Boolean).join(' | '),9);(e.bullets||[]).forEach(x=>text('• '+x,9,false,2));y+=2;});[['Education',c.education],['Certifications & Professional Development',c.certifications],['Languages',c.languages]].forEach(([h,a])=>{if(a&&a.length){section(h);a.forEach(x=>text('• '+x,9));}});p.setProperties({title:'Arsalan Khalid CV - '+(rec.title||c.headline||'Professional Role'),author:'Arsalan Khalid',subject:'CV application document'});p.save(documentFilename(rec,'cv'));
- }else{const c=rec.cover_letter;p.setFont('helvetica','bold');p.setFontSize(19);p.setTextColor(16,42,64);p.text('Arsalan Khalid',m,y);y+=10;text(c.date||new Date().toLocaleDateString(),9);y+=3;text(c.recipient||'Hiring Manager',9);y+=5;text(c.subject||('Application for '+rec.title),10,true);y+=5;(c.paragraphs||[]).forEach(x=>{text(x,10);y+=5;});y+=3;text(c.closing||'Yours sincerely,',10);y+=8;text(c.name||'Arsalan Khalid',10,true);p.setProperties({title:'Arsalan Khalid Cover Letter - '+(rec.title||'Professional Role'),author:'Arsalan Khalid',subject:'Job application cover letter'});p.save(documentFilename(rec,'cover'));}}
+ function download(rec,type){
+  if(!window.jspdf||!window.jspdf.jsPDF){alert('PDF library did not load. Reload with an internet connection.');return;}
+  const PDF=window.jspdf.jsPDF,p=new PDF({unit:'mm',format:'a4'}),m=18,w=174,bottom=278;
+  let y=20;
+  const navy=[27,55,82],teal=[36,132,133],body=[43,55,68],muted=[91,109,127],pale=[241,245,248],line=[202,215,224];
+  const clean=t=>String(t??'').normalize('NFC').replace(/[\\u2010-\\u2015]/g,'-').replace(/[\\u2018\\u2019]/g,"'").replace(/[\\u201c\\u201d]/g,'"').replace(/\\u2022/g,'-').replace(/\\u00a0/g,' ');
+  const newPage=()=>{p.addPage();y=24;};
+  const ensure=h=>{if(y+h>bottom)newPage();};
+  const write=(t,size=8.7,bold=false,color=body,indent=0,leading=1.25)=>{
+   p.setFont('helvetica',bold?'bold':'normal');p.setFontSize(size);p.setTextColor(...color);
+   const lines=p.splitTextToSize(clean(t||''),w-indent);
+   for(const ln of lines){ensure(size*0.42+leading);p.text(ln,m+indent,y);y+=size*0.42+leading;}
+  };
+  const heading=t=>{ensure(12);y+=2;p.setFillColor(...pale);p.roundedRect(m-1.5,y-4.7,w+3,7.5,1.2,1.2,'F');p.setFont('helvetica','bold');p.setFontSize(10);p.setTextColor(...navy);p.text(clean(t).toUpperCase(),m,y);y+=7.5;};
+  const bullet=t=>write('• '+t,8.5,false,body,3,1.15);
+  const footer=()=>{const n=p.getNumberOfPages();for(let i=1;i<=n;i++){p.setPage(i);p.setDrawColor(...line);p.setLineWidth(.25);p.line(18,287,192,287);p.setFont('helvetica','normal');p.setFontSize(7);p.setTextColor(...muted);p.text('Arsalan Khalid | Risk Management, Governance & Transformation',18,292);p.text('Page '+i,192,292,{align:'right'});}};
+  const header=(c)=>{
+   p.setFont('helvetica','bold');p.setFontSize(20);p.setTextColor(...navy);p.text(clean(c.name||'Arsalan Khalid').toUpperCase(),m,y);y+=7;
+   p.setFont('helvetica','bold');p.setFontSize(8.5);p.setTextColor(...teal);
+   const hl=p.splitTextToSize(clean(c.headline||'FINANCIAL SERVICES | RISK MANAGEMENT | GOVERNANCE').toUpperCase(),w);hl.forEach(line=>{p.text(line,m,y);y+=4;});
+   y+=2;p.setFont('helvetica','normal');p.setFontSize(7.6);p.setTextColor(...muted);
+   p.text(clean(c.contact||'Islamabad, Pakistan     arsalan.khalid@hbl.com     +92 321 906 0985'),m,y);y+=5;
+   p.setDrawColor(...teal);p.setLineWidth(.55);p.line(m,y,192,y);y+=6;
+  };
+  if(type==='cv'){
+   const c=rec.cv;header(c);
+   heading('Professional Profile');write(c.profile,8.6,false,body,0,1.25);
+   heading('Core Capabilities');
+   const skills=(c.skills||[]).map(clean).filter(Boolean),groups=[
+    skills.filter(x=>/risk|governance|control|audit|compliance/i.test(x)),
+    skills.filter(x=>/analytic|power bi|cognos|excel|python|sql|kpi|forecast|data|report/i.test(x)),
+    skills.filter(x=>/transform|operation|process|consumer|workforce|capacity|stakeholder|leadership|programme/i.test(x))
+   ];
+   const labels=['Risk, controls & governance','Analytics & performance','Transformation & operations'],used=new Set(groups.flat());
+   skills.filter(x=>!used.has(x)).forEach((x,i)=>groups[i%3].push(x));
+   const cw=w/3,top=y-1; p.setFillColor(...pale);p.setDrawColor(...line);p.rect(m,top,w,25,'FD');
+   for(let i=0;i<3;i++){if(i)p.line(m+i*cw,top,m+i*cw,top+25);p.setFont('helvetica','bold');p.setFontSize(7.4);p.setTextColor(...teal);p.text(labels[i],m+i*cw+2,top+5);p.setFont('helvetica','normal');p.setFontSize(7.1);p.setTextColor(...muted);p.text(p.splitTextToSize(groups[i].join('\\n'),cw-4).slice(0,7),m+i*cw+2,top+10);}
+   y=top+29;heading('Professional Experience');
+   (c.experience||[]).forEach(e=>{ensure(12);write(e.role,9.2,true,navy,0,1.1);write([e.employer,e.dates].filter(Boolean).join(' | '),8.1,false,muted,0,1.1);(e.bullets||[]).forEach(b=>bullet(b));y+=1.4;});
+   if(c.achievements?.length){heading('Selected Achievements');c.achievements.forEach(b=>bullet(b));}
+   if(c.education?.length){heading('Education');c.education.forEach(x=>write(x,8.4,false,body,0,1.2));}
+   if(c.certifications?.length){heading('Certifications & Professional Development');c.certifications.forEach(x=>bullet(x));}
+   if(c.technical_skills?.length){heading('Technical & Professional Skills');c.technical_skills.forEach(x=>write(x,8.2,false,body,0,1.2));}
+   if(c.languages?.length){heading('Languages');write(c.languages.join(' | '),8.4,false,body);}
+   p.setProperties({title:'Arsalan Khalid CV - '+(rec.title||'Professional Role'),author:'Arsalan Khalid',subject:'Tailored CV'});
+  }else{
+   const c=rec.cover_letter;header({name:'Arsalan Khalid',headline:c.headline||'APPLICATION | FINANCIAL SERVICES | GOVERNANCE',contact:'Islamabad, Pakistan     arsalan.khalid@hbl.com     +92 321 906 0985'});
+   write(c.date||new Date().toLocaleDateString(),8.7,false,muted);y+=3;write(c.recipient||'Hiring Manager',9,false,body);y+=4;write(c.subject||('Application for '+rec.title),10,true,navy);y+=5;
+   (c.paragraphs||[]).forEach(x=>{write(x,9.2,false,body,0,1.8);y+=4;});y+=3;write(c.closing||'Yours sincerely,',9,false,body);y+=7;write(c.name||'Arsalan Khalid',9.5,true,navy);
+   p.setProperties({title:'Arsalan Khalid Cover Letter - '+(rec.title||'Professional Role'),author:'Arsalan Khalid',subject:'Application cover letter'});
+  }
+  footer();p.save(documentFilename(rec,type));
+ }
  document.addEventListener('click',e=>{const b=e.target.closest('[data-ai-action]');if(!b)return;e.preventDefault();e.stopImmediatePropagation();const v=(d.vacancies||[]).find(x=>String(x.id||x.url||x.title)===b.dataset.id);if(v)generate(v,b);},true);
  const mo=new MutationObserver(()=>{setup();attach();});mo.observe(document.body,{childList:true,subtree:true});setup();attach();
 })();
