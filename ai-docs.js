@@ -80,7 +80,7 @@
   const PDF=window.jspdf.jsPDF,p=new PDF({unit:'mm',format:'a4'}),m=18,w=174,bottom=278;
   let y=20;
   const navy=[27,55,82],teal=[36,132,133],body=[43,55,68],muted=[91,109,127],pale=[241,245,248],line=[202,215,224];
-  const clean=t=>String(t??'').normalize('NFC').replace(/[\u2010-\u2015]/g,'-').replace(/[\\u2018\\u2019]/g,"'").replace(/[\\u201c\\u201d]/g,'"').replace(/\u2022/g,'-').replace(/\u00a0/g,' ');
+  const clean=t=>String(t??'').normalize('NFC').replace(/[\u2010-\u2015]/g,'-').replace(/[\u2018\u2019]/g,"'").replace(/[\u201c\u201d]/g,'"').replace(/\u2022/g,'-').replace(/\u00a0/g,' ');
   const newPage=()=>{p.addPage();y=24;};
   const ensure=h=>{if(y+h>bottom)newPage();};
   const write=(t,size=8.7,bold=false,color=body,indent=0,leading=1.25)=>{
