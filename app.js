@@ -36,12 +36,18 @@ function vacancyFingerprint(v){
 }
 function isHiddenVacancy(v){
  const status=vacancyStatus(v);
- if(['rejected','closed','not interested','declined'].includes(status))return true;
+ // Only a user decision (Applied or Not interested/Rejected) removes a vacancy.
+ // A job being marked Closed by research must remain visible in Vacancies.
+ const userHidden=['rejected','not interested','declined'];
+ if(userHidden.includes(status))return true;
  const key=vacancyFingerprint(v);
- if(d.hidden_vacancies.includes(key))return true;
- return d.vacancies.some(other=>other!==v&&
-  ['rejected','closed','not interested','declined'].includes(vacancyStatus(other))&&
-  vacancyFingerprint(other)===key);
+ if(d.vacancies.some(other=>other!==v&&
+  userHidden.includes(vacancyStatus(other))&&
+  vacancyFingerprint(other)===key))return true;
+ // Older builds also stored Closed vacancies in hidden_vacancies. Ignore that
+ // legacy auto-hide entry when the record itself is merely marked Closed.
+ if(status==='closed')return false;
+ return d.hidden_vacancies.includes(key);
 }
 function verifiedApplicationLink(v){
  if(!v?.url)return false;
@@ -71,7 +77,7 @@ function rejectVacancy(v){
 }
 function isRejectedOrClosedVacancy(v){
  if(!v)return false;
- const hidden=new Set(['rejected','closed','not interested','declined']);
+ const hidden=new Set(['rejected','not interested','declined']);
  if(hidden.has(vacancyStatus(v)))return true;
  return d.vacancies.some(other=>{
   if(other===v||!hidden.has(vacancyStatus(other)))return false;
