@@ -60,7 +60,7 @@
 '- Avoid repeating the CV verbatim. Make the letter persuasive, natural, confident and specific, with a professional close.',
 '',
 'OUTPUT FORMAT: Return ONLY valid JSON with keys cv and cover_letter. No markdown fences, commentary or extra keys.',
-'CV schema: {"name":"...","headline":"...","contact":"...","profile":"...","skills":["..."],"experience":[{"role":"...","employer":"...","dates":"...","bullets":["..."]}],"education":["..."],"certifications":["..."],"languages":["..."]}.',
+'CV schema: {"name":"...","headline":"...","contact":"...","profile":"...","skills":["..."],"experience":[{"role":"...","employer":"...","dates":"...","bullets":["..."]}],"achievements":["..."],"education":["..."],"certifications":["..."],"technical_skills":["..."],"languages":["..."]}.',
 'Cover letter schema: {"date":"...","recipient":"...","subject":"...","paragraphs":["...","...","...","..."],"closing":"Yours sincerely,","name":"Arsalan Khalid"}.',
 'Before returning the JSON, silently audit every factual statement against the baseline CV, check that the vacancy-specific tailoring is substantial rather than cosmetic, check that no experience entry or credential was fabricated, and verify the consolidated Regional Business Manager dates.'
 ].join('\n\n')+'\n\nVACANCY DETAILS:\n'+JSON.stringify(v,null,2)+'\n\nBASELINE CV (complete extracted source text):\n'+d.baseline_cv.extracted_text.slice(0,40000);
