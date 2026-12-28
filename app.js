@@ -128,7 +128,7 @@ async function mergeReport(x,source='report'){
   const idx=merged.findIndex(old=>sameVacancy(old,v));
   const old=idx>=0?merged[idx]:null;
   const applied=!!old&&isAppliedVacancy(old)||isAppliedVacancy(v)||d.applications.some(a=>sameVacancy(a,v));
-  const hidden=!!old&&isHiddenVacancy(old)||isHiddenVacancy(v)||d.hidden_vacancies.includes(vacancyFingerprint(v));
+  const hidden=!!old&&isHiddenVacancy(old)||isHiddenVacancy(v);
   const item={...old,...v,status:applied?'Applied':(hidden?'Rejected':(old?.status||v.status||'Open'))};
   if(hidden){const key=vacancyFingerprint(item);if(key&&!d.hidden_vacancies.includes(key))d.hidden_vacancies.push(key);}
   if(idx>=0)merged[idx]=item;else merged.push(item);
