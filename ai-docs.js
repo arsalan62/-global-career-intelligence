@@ -10,7 +10,7 @@
  function dk(v){return String(v.id||v.url||v.title||'').normalize('NFKC').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();}
  function store(){return d.generated_docs||(d.generated_docs={});}
   function roleFileSlug(role){
-   return String(role||'Professional Role').normalize('NFKD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-zA-Z0-9]+/g,'-').replace(/^-+|-+$/g,'').replace(/-+/g,'-').slice(0,64)||'Professional-Role';
+   return String(role||'Professional Role').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-zA-Z0-9]+/g,'-').replace(/^-+|-+$/g,'').replace(/-+/g,'-').slice(0,64)||'Professional-Role';
   }
   function documentFilename(rec,type){
    const role=roleFileSlug(rec?.title||rec?.cv?.headline||rec?.cover_letter?.subject||'Professional Role');
@@ -80,7 +80,7 @@
   const PDF=window.jspdf.jsPDF,p=new PDF({unit:'mm',format:'a4'}),m=18,w=174,bottom=278;
   let y=20;
   const navy=[27,55,82],teal=[36,132,133],body=[43,55,68],muted=[91,109,127],pale=[241,245,248],line=[202,215,224];
-  const clean=t=>String(t??'').normalize('NFC').replace(/[\\u2010-\\u2015]/g,'-').replace(/[\\u2018\\u2019]/g,"'").replace(/[\\u201c\\u201d]/g,'"').replace(/\\u2022/g,'-').replace(/\\u00a0/g,' ');
+  const clean=t=>String(t??'').normalize('NFC').replace(/[\u2010-\u2015]/g,'-').replace(/[\\u2018\\u2019]/g,"'").replace(/[\\u201c\\u201d]/g,'"').replace(/\u2022/g,'-').replace(/\u00a0/g,' ');
   const newPage=()=>{p.addPage();y=24;};
   const ensure=h=>{if(y+h>bottom)newPage();};
   const write=(t,size=8.7,bold=false,color=body,indent=0,leading=1.25)=>{
@@ -111,7 +111,7 @@
    const labels=['Risk, controls & governance','Analytics & performance','Transformation & operations'],used=new Set(groups.flat());
    skills.filter(x=>!used.has(x)).forEach((x,i)=>groups[i%3].push(x));
    const cw=w/3,top=y-1; p.setFillColor(...pale);p.setDrawColor(...line);p.rect(m,top,w,25,'FD');
-   for(let i=0;i<3;i++){if(i)p.line(m+i*cw,top,m+i*cw,top+25);p.setFont('helvetica','bold');p.setFontSize(7.4);p.setTextColor(...teal);p.text(labels[i],m+i*cw+2,top+5);p.setFont('helvetica','normal');p.setFontSize(7.1);p.setTextColor(...muted);p.text(p.splitTextToSize(groups[i].join('\\n'),cw-4).slice(0,7),m+i*cw+2,top+10);}
+   for(let i=0;i<3;i++){if(i)p.line(m+i*cw,top,m+i*cw,top+25);p.setFont('helvetica','bold');p.setFontSize(7.4);p.setTextColor(...teal);p.text(labels[i],m+i*cw+2,top+5);p.setFont('helvetica','normal');p.setFontSize(7.1);p.setTextColor(...muted);p.text(p.splitTextToSize(groups[i].join('\n'),cw-4).slice(0,7),m+i*cw+2,top+10);}
    y=top+29;heading('Professional Experience');
    (c.experience||[]).forEach(e=>{ensure(12);write(e.role,9.2,true,navy,0,1.1);write([e.employer,e.dates].filter(Boolean).join(' | '),8.1,false,muted,0,1.1);(e.bullets||[]).forEach(b=>bullet(b));y+=1.4;});
    if(c.achievements?.length){heading('Selected Achievements');c.achievements.forEach(b=>bullet(b));}
