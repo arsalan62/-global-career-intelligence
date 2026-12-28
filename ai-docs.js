@@ -13,7 +13,7 @@
    return String(role||'Professional Role').normalize('NFKD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-zA-Z0-9]+/g,'-').replace(/^-+|-+$/g,'').replace(/-+/g,'-').slice(0,64)||'Professional-Role';
   }
   function documentFilename(rec,type){
-   const role=roleFileSlug(rec?.cv?.headline||rec?.title||rec?.cover_letter?.subject||'Professional Role');
+   const role=roleFileSlug(rec?.title||rec?.cv?.headline||rec?.cover_letter?.subject||'Professional Role');
    return 'Arsalan-Khalid-'+(type==='cv'?'CV':'Cover-Letter')+'-'+role+'.pdf';
   }
  function matchVacancy(a,v){if(!a||!v)return false;const aid=String(a.vacancy_id||a.id||'').toLowerCase(),vid=String(v.id||'').toLowerCase();if(aid&&vid&&aid===vid)return true;const au=String(a.url||'').toLowerCase(),vu=String(v.url||'').toLowerCase();if(au&&vu&&au===vu)return true;return !!a.title&&a.title===v.title&&(!a.employer||!v.employer||a.employer===v.employer);}
