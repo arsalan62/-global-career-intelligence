@@ -138,12 +138,9 @@
       ],
       "cv_id": "GCI-CV-ADP-RCPM",
       "language_requirements": {
-        "languages": [
-          "English",
-          "French"
-        ],
-        "requirement_level": "preferred",
-        "evidence": "Ontario role is in English; the advert's French requirement applies to Quebec-based roles, not this Etobicoke position.",
+        "languages": [],
+        "requirement_level": "none",
+        "evidence": "For this Etobicoke, Ontario role, the advert does not state an additional language requirement; the French requirement mentioned in the advert applies to Quebec-based roles.",
         "screening_result": "pass"
       },
       "application_verification": {
