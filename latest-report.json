@@ -1,6 +1,6 @@
 {
-  "report_date": "2026-12-28",
-  "generated_at": "2026-12-28T11:53:19+05:00",
+  "report_date": "2026-12-29",
+  "generated_at": "2026-12-29T12:23:30+05:00",
   "vacancies": [
     {
       "id": "GCI-20261227-KMBL-ORA",
@@ -9,28 +9,36 @@
       "country": "Pakistan",
       "location": "Islamabad",
       "url": "https://jobs.accelerec.com/jobs/4a999fa8-72fa-4c80-8795-f81fef1b65c6",
-      "summary": "Operational-risk strategy, policies, RCSA support, loss database, KRIs, risk tools and committee reporting.",
+      "summary": "Operational-risk policy and strategy support, RCSA preparation, loss database, KRIs, risk tools, risk reporting and cross-business coordination.",
       "match_score": 94,
       "match_level": "Strong",
+      "fit_category": "Strong",
       "status": "New",
-      "checked_at": "2026-12-27T08:35:00+05:00",
       "deadline": "2027-01-13",
-      "visa_status": "Not applicable – domestic role",
-      "eligibility": "Islamabad-based; banking and risk governance experience relevant.",
+      "visa_status": "Not applicable – Pakistan-based role",
+      "eligibility": "Current employer-authorised Accelerec listing remains live; employer's public recruitment post identifies Islamabad, permanent employment and business-administration education. User's banking, risk, controls and reporting experience align.",
       "gaps": [
-        "Direct ownership of RCSA workshops and Basel/SBP loss database is not explicit in baseline CV."
+        "Direct ownership of RCSA workshops and Basel/SBP loss database is not explicit in the baseline CV."
       ],
       "cv_id": "GCI-CV-KMBL-ORA",
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "none",
+        "evidence": "The full vacancy text reviewed does not state an additional language proficiency requirement.",
+        "screening_result": "pass"
+      },
       "application_verification": {
-        "status": "previously_verified_recheck_needed",
+        "status": "verified",
         "paywall": false,
         "subscription_required": false,
         "source_url": "https://jobs.accelerec.com/jobs/4a999fa8-72fa-4c80-8795-f81fef1b65c6",
         "application_host": "jobs.accelerec.com",
-        "application_type": "Previously checked route; current recheck incomplete",
-        "checked_at": "2026-12-28T11:53:19+05:00",
-        "notes": "Retained from prior report; no evidence of closure found in this run, but confirm availability before applying."
-      }
+        "application_type": "Employer-authorised recruitment platform / direct vacancy page",
+        "checked_at": "2026-12-29T12:23:30+05:00",
+        "notes": "Current job page lists Khushhali Microfinance Bank, Islamabad and 13 Jan 2027 deadline; no jobseeker subscription or fee encountered."
+      },
+      "checked_at": "2026-12-29T12:23:30+05:00",
+      "application_status": "New"
     },
     {
       "id": "GCI-20261227-KMBL-OPP",
@@ -39,473 +47,36 @@
       "country": "Pakistan",
       "location": "Islamabad",
       "url": "https://jobs.accelerec.com/jobs/2c62ff79-9779-4350-bb89-570394c7df4e",
-      "summary": "Maintain authorised-signatory records, coordinate branch/HR updates, track operations audit responses and maintain compliance records.",
+      "summary": "Maintain bank-wide authorised-signatory records, coordinate branch/HR updates, track internal and SBP audit responses and maintain operational compliance records.",
       "match_score": 89,
       "match_level": "Strong",
+      "fit_category": "Strong",
       "status": "New",
-      "checked_at": "2026-12-27T08:35:00+05:00",
       "deadline": "2027-01-16",
-      "visa_status": "Not applicable – domestic role",
-      "eligibility": "Posting lists no specific qualification requirement.",
+      "visa_status": "Not applicable – Pakistan-based role",
+      "eligibility": "Current employer-authorised Accelerec listing is live; the vacancy lists no specific qualification requirement.",
       "gaps": [
-        "Direct ownership of authorised-signatory book administration is not evidenced."
+        "Direct ownership of the authorised-signatory book is not evidenced; role is below the user's current seniority."
       ],
       "cv_id": "GCI-CV-KMBL-OPP",
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "none",
+        "evidence": "The full vacancy text reviewed does not state an additional language proficiency requirement.",
+        "screening_result": "pass"
+      },
       "application_verification": {
-        "status": "previously_verified_recheck_needed",
+        "status": "verified",
         "paywall": false,
         "subscription_required": false,
         "source_url": "https://jobs.accelerec.com/jobs/2c62ff79-9779-4350-bb89-570394c7df4e",
         "application_host": "jobs.accelerec.com",
-        "application_type": "Previously checked route; current recheck incomplete",
-        "checked_at": "2026-12-28T11:53:19+05:00",
-        "notes": "Retained from prior report; no evidence of closure found in this run, but confirm availability before applying."
-      }
-    },
-    {
-      "id": "GCI-20261227-UNOPS-ADMIN",
-      "title": "Administration Officer",
-      "employer": "UNOPS",
-      "country": "Pakistan",
-      "location": "Islamabad",
-      "url": "https://jobs.un.org.pk/jobs/detail/jid/2025476",
-      "summary": "Lead office administration, facilities, security support, administrative budgets, assets, travel/fleet, vendor services and administrative staff.",
-      "match_score": 84,
-      "match_level": "Strong / moderate",
-      "status": "Closed",
-      "checked_at": "2026-12-27T08:35:00+05:00",
-      "deadline": "2026-12-27",
-      "visa_status": "Not applicable – domestic duty station",
-      "eligibility": "Bachelor's degree plus relevant experience; listing says English and Urdu; closing date is today, 27 December.",
-      "gaps": [
-        "Specific facilities, fleet, premises and security administration may be required; apply immediately only if portal remains open."
-      ],
-      "cv_id": "GCI-CV-UNOPS-ADMIN",
-      "application_verification": {
-        "status": "closed",
-        "paywall": false,
-        "subscription_required": false,
-        "source_url": "https://jobs.un.org.pk/jobs/detail/jid/2025476",
-        "application_host": "jobs.un.org.pk",
-        "application_type": "UNOPS Pakistan job portal",
-        "checked_at": "2026-12-28T11:53:19+05:00",
-        "notes": "Employer-hosted listing expiry was 27 Dec 2026; no longer counted as open."
-      }
-    },
-    {
-      "id": "GCI-20261227-TD-CGO",
-      "title": "Manager, Compliance Governance & Operations",
-      "employer": "TD Bank",
-      "country": "Canada",
-      "location": "Toronto, Ontario",
-      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Manager--Compliance-Governance---Operations--5664-_R_1519166",
-      "summary": "Compliance and financial-crimes governance, regulatory oversight, risk-based initiatives and senior stakeholder coordination. Full-time; advertised CAD 96,900–136,800.",
-      "match_score": 82,
-      "match_level": "Strong / moderate",
-      "status": "New",
-      "checked_at": "2026-12-27T08:35:00+05:00",
-      "deadline": "2026-12-31",
-      "visa_status": "Unclear/unverified – no role-specific sponsorship evidence found",
-      "eligibility": "Requires Canadian work authorisation unless TD confirms sponsorship; verify role's AML/financial-crime requirements.",
-      "gaps": [
-        "Specific AML/financial-crime operations and Canadian regulatory expertise may be material."
-      ],
-      "cv_id": "GCI-CV-TD-CGO",
-      "application_verification": {
-        "status": "previously_verified_recheck_needed",
-        "paywall": false,
-        "subscription_required": false,
-        "source_url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Manager--Compliance-Governance---Operations--5664-_R_1519166",
-        "application_host": "td.wd3.myworkdayjobs.com",
-        "application_type": "Previously checked route; current recheck incomplete",
-        "checked_at": "2026-12-28T11:53:19+05:00",
-        "notes": "Retained from prior report; no evidence of closure found in this run, but confirm availability before applying."
-      }
-    },
-    {
-      "id": "GCI-20261227-ADP-RCPM",
-      "title": "Risk and Compliance Program Manager",
-      "employer": "ADP Canada",
-      "country": "Canada",
-      "location": "Etobicoke, Ontario",
-      "url": "https://jobs.adp.com/en/jobs/6013162910272026/risk-and-compliance-program-manager-gestionnaire-de-programme-risque-et-conformite/",
-      "summary": "Lead enterprise risk/compliance programmes, regulatory change, governance committees, executive reporting, KRIs and cross-functional transformation.",
-      "match_score": 86,
-      "match_level": "Strong",
-      "status": "New",
-      "checked_at": "2026-12-27T08:35:00+05:00",
-      "deadline": null,
-      "visa_status": "Unclear/unverified – sponsorship not stated",
-      "eligibility": "8+ years in enterprise risk, compliance, governance or regulatory transformation; Canadian work authorisation may be required.",
-      "gaps": [
-        "Canadian regulatory framework and formal enterprise-wide compliance programme ownership need validation."
-      ],
-      "cv_id": "GCI-CV-ADP-RCPM",
-      "application_verification": {
-        "status": "previously_verified_recheck_needed",
-        "paywall": false,
-        "subscription_required": false,
-        "source_url": "https://jobs.adp.com/en/jobs/6013162910272026/risk-and-compliance-program-manager-gestionnaire-de-programme-risque-et-conformite/",
-        "application_host": "jobs.adp.com",
-        "application_type": "Previously checked route; current recheck incomplete",
-        "checked_at": "2026-12-28T11:53:19+05:00",
-        "notes": "Retained from prior report; no evidence of closure found in this run, but confirm availability before applying."
-      }
-    },
-    {
-      "id": "GCI-20261227-COLLINSON-GCM",
-      "title": "Group Compliance Manager",
-      "employer": "Collinson Group",
-      "country": "United Kingdom",
-      "location": "London, England",
-      "url": "https://www.collinsongroup.com/en-GB/careers/jobs/group-compliance-manager-jr000613",
-      "summary": "Group compliance framework, risk assessment, monitoring and assurance, regulatory change, governance reporting, training and remediation.",
-      "match_score": 86,
-      "match_level": "Strong",
-      "status": "New",
-      "checked_at": "2026-12-27T08:35:00+05:00",
-      "deadline": null,
-      "visa_status": "Unclear/unverified – role does not state sponsorship",
-      "eligibility": "UK Skilled Worker may be possible only if employer confirms sponsorship, eligible occupation and salary/CoS conditions.",
-      "gaps": [
-        "UK-specific compliance rules, Three Lines Model and financial-crime/ethics programme exposure should be evidenced only where true."
-      ],
-      "cv_id": "GCI-CV-COLLINSON-GCM",
-      "application_verification": {
-        "status": "previously_verified_recheck_needed",
-        "paywall": false,
-        "subscription_required": false,
-        "source_url": "https://www.collinsongroup.com/en-GB/careers/jobs/group-compliance-manager-jr000613",
-        "application_host": "www.collinsongroup.com",
-        "application_type": "Previously checked route; current recheck incomplete",
-        "checked_at": "2026-12-28T11:53:19+05:00",
-        "notes": "Retained from prior report; no evidence of closure found in this run, but confirm availability before applying."
-      }
-    },
-    {
-      "id": "GCI-20261227-DFTO-CM",
-      "title": "Compliance Manager",
-      "employer": "Department for Transport Operator (DFTO)",
-      "country": "United Kingdom",
-      "location": "London Waterloo, Leeds or Birmingham",
-      "url": "https://railindustry.careers/jobs/compliance-manager/b4869518-d6e3-4237-89fb-76b18c906efa",
-      "summary": "Compliance framework, monitoring, policy development, operational compliance advice and assurance. Fixed-term to March 2028; salary £50,527–£56,142 plus 10% employer pension.",
-      "match_score": 79,
-      "match_level": "Moderate / strong",
-      "status": "New",
-      "checked_at": "2026-12-27T08:35:00+05:00",
-      "deadline": "2027-01-05",
-      "visa_status": "Existing work authorisation required unless employer confirms sponsorship",
-      "eligibility": "Degree or equivalent experience; regulated-industry compliance, audit or governance experience relevant.",
-      "gaps": [
-        "UK rail regulation and work authorisation are not established."
-      ],
-      "cv_id": "GCI-CV-DFTO-CM",
-      "application_verification": {
-        "status": "previously_verified_recheck_needed",
-        "paywall": false,
-        "subscription_required": false,
-        "source_url": "https://railindustry.careers/jobs/compliance-manager/b4869518-d6e3-4237-89fb-76b18c906efa",
-        "application_host": "railindustry.careers",
-        "application_type": "Previously checked route; current recheck incomplete",
-        "checked_at": "2026-12-28T11:53:19+05:00",
-        "notes": "Retained from prior report; no evidence of closure found in this run, but confirm availability before applying."
-      }
-    },
-    {
-      "id": "GCI-20261227-GREENLAND-VG",
-      "title": "Administration & Operations Manager",
-      "employer": "Visit Greenland",
-      "country": "Greenland",
-      "location": "Nuuk",
-      "url": "https://suliffissat.gl/en/jobs/8486e3ce-b4ea-4906-b314-27cc51f8638c",
-      "summary": "Lead administrative operations, process and digital improvements, board support, policies/compliance, resource use and cross-functional projects.",
-      "match_score": 73,
-      "match_level": "Moderate / stretch",
-      "status": "New",
-      "checked_at": "2026-12-27T08:35:00+05:00",
-      "deadline": "2026-12-30",
-      "visa_status": "Job-linked Greenland residence/work permit required; sponsorship commitment not stated",
-      "eligibility": "Relevant higher education and administration/operations/project experience; Danish-language advert and Greenlandic context are important considerations.",
-      "gaps": [
-        "Tourism-sector and Greenland public-policy experience; Danish/Greenlandic language not evidenced; no housing provided."
-      ],
-      "cv_id": "GCI-CV-VG-OPS",
-      "application_verification": {
-        "status": "previously_verified_recheck_needed",
-        "paywall": false,
-        "subscription_required": false,
-        "source_url": "https://suliffissat.gl/en/jobs/8486e3ce-b4ea-4906-b314-27cc51f8638c",
-        "application_host": "suliffissat.gl",
-        "application_type": "Previously checked route; current recheck incomplete",
-        "checked_at": "2026-12-28T11:53:19+05:00",
-        "notes": "Retained from prior report; no evidence of closure found in this run, but confirm availability before applying."
-      }
-    },
-    {
-      "id": "GCI-20261227-GREENLAND-PISIFFIK",
-      "title": "Operations Coordinator",
-      "employer": "Pisiffik A/S",
-      "country": "Greenland",
-      "location": "Nuuk",
-      "url": "https://hireme.gl/en/jobs/20805-driftskoordinator-til-pisiffik-i-nuuk",
-      "summary": "Coordinate operating standards and KPIs across 20+ stores, inventory/cash controls, budgets, approvals and store-manager support.",
-      "match_score": 67,
-      "match_level": "Moderate / stretch",
-      "status": "New",
-      "checked_at": "2026-12-27T08:35:00+05:00",
-      "deadline": "2027-01-31",
-      "visa_status": "Job-linked Greenland residence/work permit required; sponsorship not stated",
-      "eligibility": "Retail operations experience preferred; regular driver's licence and Danish language required.",
-      "gaps": [
-        "Danish fluency and driver's licence are not evidenced; direct store operations experience gap."
-      ],
-      "cv_id": null,
-      "application_verification": {
-        "status": "previously_verified_recheck_needed",
-        "paywall": false,
-        "subscription_required": false,
-        "source_url": "https://hireme.gl/en/jobs/20805-driftskoordinator-til-pisiffik-i-nuuk",
-        "application_host": "hireme.gl",
-        "application_type": "Previously checked route; current recheck incomplete",
-        "checked_at": "2026-12-28T11:53:19+05:00",
-        "notes": "Retained from prior report; no evidence of closure found in this run, but confirm availability before applying."
-      }
-    },
-    {
-      "id": "GCI-20261227-GREENLAND-AASIAAT",
-      "title": "Operations Manager – Aasiaat Regional Hospital",
-      "employer": "Greenland Health Service",
-      "country": "Greenland",
-      "location": "Aasiaat",
-      "url": "https://hireme.gl/en/jobs/20841-driftsleder-med-projektledelseserfaring-soges-til-aasiaat-regionssygehus",
-      "summary": "Daily operations, staff leadership, planning and follow-up, facilities-related project coordination and operational support. Housing and relocation expenses described under applicable rules.",
-      "match_score": 61,
-      "match_level": "Stretch",
-      "status": "New",
-      "checked_at": "2026-12-27T08:35:00+05:00",
-      "deadline": "2027-01-20",
-      "visa_status": "Job-linked Greenland residence/work permit required; employment conditional on valid permit",
-      "eligibility": "Management/project experience required, but advert also seeks craft or kitchen-related background; local applicants first, external applications opened around 24 December.",
-      "gaps": [
-        "Craft/kitchen background and hospital facilities/technical operations are material gaps."
-      ],
-      "cv_id": null,
-      "application_verification": {
-        "status": "previously_verified_recheck_needed",
-        "paywall": false,
-        "subscription_required": false,
-        "source_url": "https://hireme.gl/en/jobs/20841-driftsleder-med-projektledelseserfaring-soges-til-aasiaat-regionssygehus",
-        "application_host": "hireme.gl",
-        "application_type": "Previously checked route; current recheck incomplete",
-        "checked_at": "2026-12-28T11:53:19+05:00",
-        "notes": "Retained from prior report; no evidence of closure found in this run, but confirm availability before applying."
-      }
-    },
-    {
-      "id": "GCI-20261227-GREENLAND-STENO",
-      "title": "Administrative Officer – Finance, HR & Management Support",
-      "employer": "Steno Diabetes Center Greenland / Greenland Health Service",
-      "country": "Greenland",
-      "location": "Nuuk",
-      "url": "https://hireme.gl/en/jobs/20894-inuunerissaavik-steno-diabetes-center-kalaallit-nunaat-soger-en-administrativ-medarbejder",
-      "summary": "Management support, financial planning/budget follow-up/reporting, board materials, HR administration, meetings and organisational development.",
-      "match_score": 76,
-      "match_level": "Moderate",
-      "status": "New",
-      "checked_at": "2026-12-27T08:35:00+05:00",
-      "deadline": "2027-01-15",
-      "visa_status": "Job-linked Greenland residence/work permit required; sponsorship not stated",
-      "eligibility": "Local applicants first; external applications expected from about 28 December. Administrative, finance and HR experience relevant.",
-      "gaps": [
-        "Greenland health-sector context and local-language capability are not evidenced."
-      ],
-      "cv_id": "GCI-CV-SDCG-ADMIN",
-      "application_verification": {
-        "status": "previously_verified_recheck_needed",
-        "paywall": false,
-        "subscription_required": false,
-        "source_url": "https://hireme.gl/en/jobs/20894-inuunerissaavik-steno-diabetes-center-kalaallit-nunaat-soger-en-administrativ-medarbejder",
-        "application_host": "hireme.gl",
-        "application_type": "Previously checked route; current recheck incomplete",
-        "checked_at": "2026-12-28T11:53:19+05:00",
-        "notes": "Retained from prior report; no evidence of closure found in this run, but confirm availability before applying."
-      }
-    },
-    {
-      "id": "GCI-20261227-GREENLAND-AIRPORT-SEC",
-      "title": "Administrative Consultant – Airport Security",
-      "employer": "Greenland Airports A/S",
-      "country": "Greenland",
-      "location": "Nuuk",
-      "url": "https://suliffissat.gl/en/jobs/ede054a2-ab4e-4b3d-b742-4436a01316ef",
-      "summary": "Administrative support for security compliance, authority requirements, quality assurance, operational development and training coordination.",
-      "match_score": 65,
-      "match_level": "Moderate / stretch",
-      "status": "New",
-      "checked_at": "2026-12-27T08:35:00+05:00",
-      "deadline": "2027-01-14",
-      "visa_status": "Job-linked Greenland residence/work permit required; sponsorship not stated",
-      "eligibility": "Administrative capability and interest in regulation/security; check Danish/Greenlandic language expectations in full advert.",
-      "gaps": [
-        "Airport-security regulatory knowledge and local language not evidenced."
-      ],
-      "cv_id": null,
-      "application_verification": {
-        "status": "previously_verified_recheck_needed",
-        "paywall": false,
-        "subscription_required": false,
-        "source_url": "https://suliffissat.gl/en/jobs/ede054a2-ab4e-4b3d-b742-4436a01316ef",
-        "application_host": "suliffissat.gl",
-        "application_type": "Previously checked route; current recheck incomplete",
-        "checked_at": "2026-12-28T11:53:19+05:00",
-        "notes": "Retained from prior report; no evidence of closure found in this run, but confirm availability before applying."
-      }
-    },
-    {
-      "id": "GCI-20261228-HBL-GL",
-      "title": "Officer GL Controls and Reconciliation",
-      "employer": "Habib Bank Limited (HBL)",
-      "country": "Pakistan",
-      "location": "Karachi / Lahore",
-      "url": "https://hdcs.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_13009/job/31966",
-      "summary": "Monitor and reconcile GL balances across branches; investigate exceptions and ageing items; coordinate resolution; prepare MIS/KPI reports and support audits.",
-      "match_score": 76,
-      "status": "New",
-      "checked_at": "2026-12-28T11:53:19+05:00",
-      "deadline": "2026-12-29",
-      "visa_status": "Not applicable – domestic role",
-      "eligibility": "Bachelor's in business/finance or related discipline; posting states 1–2 years and welcomes fresh graduates.",
-      "gaps": [
-        "Junior grade relative to 12+ years; direct GL ownership and accounting qualifications not explicit."
-      ],
-      "cv_id": "CV-20261228-HBL-GL",
-      "application_verification": {
-        "status": "verified",
-        "paywall": false,
-        "subscription_required": false,
-        "source_url": "https://hdcs.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_13009/job/31966",
-        "application_host": "hdcs.fa.ap1.oraclecloud.com",
-        "application_type": "Employer careers / ATS / vacancy form",
-        "checked_at": "2026-12-28T11:53:19+05:00",
-        "notes": "Vacancy details and application route checked; no jobseeker subscription paywall identified."
-      }
-    },
-    {
-      "id": "GCI-20261228-GA-AR",
-      "title": "Accounts Receivable / Debtor Accountant",
-      "employer": "Greenland Airports A/S",
-      "country": "Greenland",
-      "location": "Nuuk",
-      "url": "https://www.airports.gl/vacancy-form/?vacancyId=198-2026",
-      "summary": "Customer invoicing, receipt posting, statements/reminders, debtor and bank reconciliations, ledger reconciliation and ageing follow-up.",
-      "match_score": 70,
-      "status": "New",
-      "checked_at": "2026-12-28T11:53:19+05:00",
-      "deadline": "2027-01-09",
-      "visa_status": "Greenland residence/work permit required; employer support not explicitly stated",
-      "eligibility": "Relevant finance/accounting education and Excel; Dynamics 365 desirable.",
-      "gaps": [
-        "Specific bookkeeping/AR ownership and Dynamics 365 not established; Danish-language advert, confirm language."
-      ],
-      "cv_id": "CV-20261228-GA-AR",
-      "application_verification": {
-        "status": "verified",
-        "paywall": false,
-        "subscription_required": false,
-        "source_url": "https://suliffissat.gl/en/jobs/bf62cc40-0a86-4f58-96b0-6da577798e55",
-        "application_host": "www.airports.gl",
-        "application_type": "Recruitment platform / sector listing",
-        "checked_at": "2026-12-28T11:53:19+05:00",
-        "notes": "Vacancy details and application route checked; no jobseeker subscription paywall identified."
-      }
-    },
-    {
-      "id": "GCI-20261228-GA-RECEPTION",
-      "title": "Administrative Employee – Reception and Office Coordination",
-      "employer": "Greenland Airports A/S",
-      "country": "Greenland",
-      "location": "Nuuk headquarters",
-      "url": "https://www.airports.gl/vacancy-form/?vacancyId=208-2026",
-      "summary": "Headquarters reception and daily administration; guests, correspondence, accommodation, office facilities, suppliers, vehicles and events.",
-      "match_score": 62,
-      "status": "New",
-      "checked_at": "2026-12-28T11:53:19+05:00",
-      "deadline": "2027-01-15",
-      "visa_status": "Greenland residence/work permit required; employer support not explicitly stated",
-      "eligibility": "Administrative/reception/office operations experience; Danish-language advert.",
-      "gaps": [
-        "Role is junior and reception-focused; Danish/Greenlandic capability not evidenced."
-      ],
-      "cv_id": "CV-20261228-GA-RECEPTION",
-      "application_verification": {
-        "status": "verified",
-        "paywall": false,
-        "subscription_required": false,
-        "source_url": "https://suliffissat.gl/en/jobs/5075dba1-e3da-4d9d-b3af-4a87f4aca8f6",
-        "application_host": "www.airports.gl",
-        "application_type": "Recruitment platform / sector listing",
-        "checked_at": "2026-12-28T11:53:19+05:00",
-        "notes": "Vacancy details and application route checked; no jobseeker subscription paywall identified."
-      }
-    },
-    {
-      "id": "GCI-20261228-GG-CONTROLLER",
-      "title": "Finance / Business Controller",
-      "employer": "Great Greenland A/S",
-      "country": "Greenland",
-      "location": "Qaqortoq",
-      "url": "https://hireme.gl/en/jobs/20608-finance-business-controller-til-great-greenland-as-i-qaqortoq",
-      "summary": "Internal controls/fraud management, payroll and bank reconciliations, AP/AR, financial reporting, system support, documentation and quality assurance.",
-      "match_score": 74,
-      "status": "New",
-      "checked_at": "2026-12-28T11:53:19+05:00",
-      "deadline": "2026-12-31",
-      "visa_status": "Greenland residence/work permit required; employer support not explicitly stated",
-      "eligibility": "Finance/accounting background; bookkeeping, reconciliations and financial management. Employer email adm@great-greenland.gl; free HireMe profile available.",
-      "gaps": [
-        "Formal bookkeeping depth and local-language requirements need confirmation."
-      ],
-      "cv_id": "CV-20261228-GG-CONTROLLER",
-      "application_verification": {
-        "status": "verified",
-        "paywall": false,
-        "subscription_required": false,
-        "source_url": "https://hireme.gl/en/jobs/20608-finance-business-controller-til-great-greenland-as-i-qaqortoq",
-        "application_host": "hireme.gl",
-        "application_type": "Employer email also stated; free HireMe profile",
-        "checked_at": "2026-12-28T11:53:19+05:00",
-        "notes": "Vacancy details and application route checked; no jobseeker subscription paywall identified."
-      }
-    },
-    {
-      "id": "GCI-20261228-GL-TAX-CONTROL",
-      "title": "Office Officer / Tax Consultant – Employer Control",
-      "employer": "Government of Greenland – Tax Agency",
-      "country": "Greenland",
-      "location": "Nuuk",
-      "url": "https://hireme.gl/en/jobs/20812-kontorfuldmaegtigskattekonsulent-til-arbejdsgiverkontrol-ved-hovedkontoret-i-nuuk",
-      "summary": "Control employer returns, register reports, provide employer guidance, case processing and coordinate with businesses and authorities.",
-      "match_score": 63,
-      "status": "New",
-      "checked_at": "2026-12-28T11:53:19+05:00",
-      "deadline": "2027-01-15",
-      "visa_status": "Greenland residence/work permit required; local language requirements material",
-      "eligibility": "Bachelor's or comparable qualification and good IT skills; Greenlandic/Danish bilingual ability and English required.",
-      "gaps": [
-        "Greenlandic and Danish bilingual fluency not evidenced; local tax/payroll law advantageous."
-      ],
-      "cv_id": "CV-20261228-GL-TAX-CONTROL",
-      "application_verification": {
-        "status": "verified",
-        "paywall": false,
-        "subscription_required": false,
-        "source_url": "https://hireme.gl/en/jobs/20812-kontorfuldmaegtigskattekonsulent-til-arbejdsgiverkontrol-ved-hovedkontoret-i-nuuk",
-        "application_host": "hireme.gl",
-        "application_type": "Recruitment platform / sector listing",
-        "checked_at": "2026-12-28T11:53:19+05:00",
-        "notes": "Vacancy details and application route checked; no jobseeker subscription paywall identified."
-      }
+        "application_type": "Employer-authorised recruitment platform / direct vacancy page",
+        "checked_at": "2026-12-29T12:23:30+05:00",
+        "notes": "Current job page lists the exact vacancy and 16 Jan 2027 deadline; no subscription or applicant fee encountered."
+      },
+      "checked_at": "2026-12-29T12:23:30+05:00",
+      "application_status": "New"
     },
     {
       "id": "GCI-20261228-TD-CGO",
@@ -514,27 +85,37 @@
       "country": "Canada",
       "location": "Toronto, Ontario",
       "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Manager--Compliance-Governance---Operations--5664-_R_1519166",
-      "summary": "Lead compliance governance and operational initiatives, regulatory remediation, risk analysis, control transformation, senior reporting and stakeholder delivery.",
-      "match_score": 84,
+      "summary": "Compliance and financial-crimes governance, regulatory oversight, risk-based initiatives, control remediation and senior stakeholder coordination; salary CAD 96,900–136,800.",
+      "match_score": 82,
+      "match_level": "Strong / moderate",
+      "fit_category": "Strong / moderate",
       "status": "New",
-      "checked_at": "2026-12-28T11:53:19+05:00",
       "deadline": "2026-12-31",
-      "visa_status": "Unclear/unverified – no role-specific sponsorship statement; Canadian work authorisation may be required",
-      "eligibility": "7+ years in compliance/risk/operations/technology/programme management; trade or communications surveillance preferred; bachelor's degree or equivalent.",
+      "visa_status": "Unclear/unverified – no role-specific sponsorship evidence; existing Canadian work authorisation may be required.",
+      "eligibility": "Official TD Workday listing remains open through 31 Dec 2026. No role-specific sponsorship statement found. An employer-specific Canadian work permit requires a qualifying offer and employer LMIA or LMIA-exempt route where applicable.",
       "gaps": [
-        "Trade/communications surveillance and Canadian financial-crime regulatory experience may be material."
+        "Canadian regulatory experience and specific AML/financial-crime operations may be material.",
+        "Confirm whether TD will consider an applicant requiring a work permit."
       ],
-      "cv_id": "CV-20261228-TD-CGO",
+      "cv_id": "GCI-CV-TD-CGO",
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "none",
+        "evidence": "The full vacancy text reviewed does not state an additional language proficiency requirement.",
+        "screening_result": "pass"
+      },
       "application_verification": {
         "status": "verified",
         "paywall": false,
         "subscription_required": false,
         "source_url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Manager--Compliance-Governance---Operations--5664-_R_1519166",
         "application_host": "td.wd3.myworkdayjobs.com",
-        "application_type": "Recruitment platform / sector listing",
-        "checked_at": "2026-12-28T11:53:19+05:00",
-        "notes": "Vacancy details and application route checked; no jobseeker subscription paywall identified."
-      }
+        "application_type": "Official TD Workday ATS",
+        "checked_at": "2026-12-29T12:23:30+05:00",
+        "notes": "Official requisition R_1519166 shows an application end date of 31 Dec 2026; no subscription paywall."
+      },
+      "checked_at": "2026-12-29T12:23:30+05:00",
+      "application_status": "New"
     },
     {
       "id": "GCI-20261228-ADP-RCPM",
@@ -543,27 +124,40 @@
       "country": "Canada",
       "location": "Etobicoke, Ontario",
       "url": "https://jobs.adp.com/en/jobs/6013162910272026/risk-and-compliance-program-manager-gestionnaire-de-programme-risque-et-conformite/",
-      "summary": "Lead enterprise risk/compliance governance, regulatory change, risk frameworks, executive reporting, transformation roadmaps and cross-functional remediation.",
-      "match_score": 88,
+      "summary": "Lead enterprise risk and compliance programmes, regulatory change, governance committees, executive reporting, KRIs and cross-functional transformation.",
+      "match_score": 86,
+      "match_level": "Strong",
+      "fit_category": "Strong",
       "status": "New",
-      "checked_at": "2026-12-28T11:53:19+05:00",
       "deadline": null,
-      "visa_status": "Unclear/unverified – sponsorship not stated; confirm Canadian work authorisation",
-      "eligibility": "Bachelor's in business/commerce/management/technology/law or related; 8+ years progressive risk, compliance, governance or regulatory transformation.",
+      "visa_status": "Unclear/unverified – no role-specific sponsorship statement; existing Canadian work authorisation may be required.",
+      "eligibility": "Official ADP career listing remains accessible. It requires a business/management or related degree and 8+ years of progressive risk, compliance, governance or regulatory transformation experience. Ontario posting does not require French; French is only stated for Quebec roles.",
       "gaps": [
-        "Canadian regulatory regime and enterprise-wide programme ownership should be evidenced."
+        "Canadian regulatory framework and formal enterprise-wide compliance programme ownership need to be evidenced carefully.",
+        "No role-specific sponsorship confirmation."
       ],
-      "cv_id": "CV-20261228-ADP-RCPM",
+      "cv_id": "GCI-CV-ADP-RCPM",
+      "language_requirements": {
+        "languages": [
+          "English",
+          "French"
+        ],
+        "requirement_level": "preferred",
+        "evidence": "Ontario role is in English; the advert's French requirement applies to Quebec-based roles, not this Etobicoke position.",
+        "screening_result": "pass"
+      },
       "application_verification": {
         "status": "verified",
         "paywall": false,
         "subscription_required": false,
         "source_url": "https://jobs.adp.com/en/jobs/6013162910272026/risk-and-compliance-program-manager-gestionnaire-de-programme-risque-et-conformite/",
         "application_host": "jobs.adp.com",
-        "application_type": "Employer careers / ATS / vacancy form",
-        "checked_at": "2026-12-28T11:53:19+05:00",
-        "notes": "Vacancy details and application route checked; no jobseeker subscription paywall identified."
-      }
+        "application_type": "Official ADP careers portal",
+        "checked_at": "2026-12-29T12:23:30+05:00",
+        "notes": "Employer-hosted vacancy remains accessible; no subscription or applicant fee."
+      },
+      "checked_at": "2026-12-29T12:23:30+05:00",
+      "application_status": "New"
     },
     {
       "id": "GCI-20261228-COLLINSON-GCM",
@@ -572,27 +166,37 @@
       "country": "United Kingdom",
       "location": "London, England",
       "url": "https://www.collinsongroup.com/en-GB/careers/jobs/group-compliance-manager-jr000613",
-      "summary": "Group compliance framework, risk assessments, monitoring/assurance, regulatory change, governance reporting, training and remediation challenge.",
-      "match_score": 88,
+      "summary": "Group compliance framework, compliance risk assessment, monitoring and assurance, regulatory change, governance reporting, training and remediation tracking.",
+      "match_score": 86,
+      "match_level": "Strong",
+      "fit_category": "Strong",
       "status": "New",
-      "checked_at": "2026-12-28T11:53:19+05:00",
       "deadline": null,
-      "visa_status": "Unclear/unverified – employer sponsorship not confirmed; Skilled Worker only if sponsor/occupation/salary conditions met",
-      "eligibility": "Significant second-line compliance/regulatory risk experience; framework, risk assessment, monitoring, controls and senior reporting.",
+      "visa_status": "Sponsorship unverified for this vacancy; do not assume general sponsor status equals role-specific Skilled Worker sponsorship.",
+      "eligibility": "Official Collinson careers page published the role on 17 Dec 2026 and remains live. Skilled Worker eligibility would depend on sponsor confirmation, eligible occupation code, salary and Certificate of Sponsorship.",
       "gaps": [
-        "Formal enterprise compliance ownership and ABC/ethics/financial-crime coverage need substantiation; sponsorship unknown."
+        "UK-specific compliance requirements, Three Lines Model and formal enterprise compliance framework ownership should be evidenced only where true.",
+        "No role-specific sponsorship confirmation."
       ],
-      "cv_id": "CV-20261228-COLLINSON-GCM",
+      "cv_id": "GCI-CV-COLLINSON-GCM",
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "none",
+        "evidence": "The full vacancy text reviewed does not state an additional language proficiency requirement.",
+        "screening_result": "pass"
+      },
       "application_verification": {
         "status": "verified",
         "paywall": false,
         "subscription_required": false,
         "source_url": "https://www.collinsongroup.com/en-GB/careers/jobs/group-compliance-manager-jr000613",
         "application_host": "www.collinsongroup.com",
-        "application_type": "Employer careers / ATS / vacancy form",
-        "checked_at": "2026-12-28T11:53:19+05:00",
-        "notes": "Vacancy details and application route checked; no jobseeker subscription paywall identified."
-      }
+        "application_type": "Official Collinson careers portal",
+        "checked_at": "2026-12-29T12:23:30+05:00",
+        "notes": "Employer-hosted role page and Apply now route remain live; no paywall."
+      },
+      "checked_at": "2026-12-29T12:23:30+05:00",
+      "application_status": "New"
     },
     {
       "id": "GCI-20261228-DFTO-CM",
@@ -600,80 +204,783 @@
       "employer": "Department for Transport Operator (DFTO)",
       "country": "United Kingdom",
       "location": "London Waterloo, Leeds or Birmingham",
-      "url": "https://railindustry.careers/jobs/compliance-manager/b4869518-d6e3-4237-89fb-76b18c906efa",
-      "summary": "Compliance monitoring, policy development, operational advice, regulatory change, risk escalation, assurance and compliance training.",
-      "match_score": 80,
+      "url": "https://dfto.recruitgenie.co.uk/compliance-manager-320903.htm",
+      "summary": "Compliance monitoring, policy development, operational compliance advice, regulatory change, risk escalation and assurance; fixed-term to March 2028, salary £50,527–£56,142 plus employer pension.",
+      "match_score": 79,
+      "match_level": "Moderate / strong",
+      "fit_category": "Moderate / strong",
       "status": "New",
-      "checked_at": "2026-12-28T11:53:19+05:00",
       "deadline": "2027-01-05",
-      "visa_status": "Existing UK work authorisation likely required unless employer confirms sponsorship",
-      "eligibility": "Degree or equivalent; compliance, regulatory, audit or governance experience; transport exposure beneficial.",
+      "visa_status": "Existing UK work authorisation required unless DFTO confirms Skilled Worker sponsorship for this vacancy.",
+      "eligibility": "Official DFTO RecruitGenie application page is live. Degree-level education or equivalent experience and compliance, audit, regulatory or governance experience are requested. UK visa sponsorship is not stated.",
       "gaps": [
-        "UK rail regulation not evidenced; third-party sector listing and application route not independently confirmed."
+        "UK rail regulation and public-sector transport context.",
+        "No role-specific sponsorship confirmation; salary alone does not establish Skilled Worker eligibility."
       ],
-      "cv_id": "CV-20261228-DFTO-CM",
+      "cv_id": "GCI-CV-DFTO-CM",
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "none",
+        "evidence": "The full vacancy text reviewed does not state an additional language proficiency requirement.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://dfto.recruitgenie.co.uk/compliance-manager-320903.htm",
+        "application_host": "dfto.recruitgenie.co.uk",
+        "application_type": "Employer-authorised recruitment portal",
+        "checked_at": "2026-12-29T12:23:30+05:00",
+        "notes": "Direct DFTO-branded recruitment portal identified; closing date 5 Jan 2027; no subscription paywall."
+      },
+      "checked_at": "2026-12-29T12:23:30+05:00",
+      "application_status": "New"
+    },
+    {
+      "id": "GCI-20261227-GREENLAND-STENO",
+      "title": "Administrative Employee – Finance, HR & Management Support",
+      "employer": "Steno Diabetes Center Greenland / Greenland Health Service",
+      "country": "Greenland",
+      "location": "Nuuk",
+      "url": "https://hireme.gl/en/jobs/20894-inuunerissaavik-steno-diabetes-center-kalaallit-nunaat-soger-en-administrativ-medarbejder",
+      "summary": "Management support, financial planning and budget follow-up, reporting, board materials, HR administration, meetings and organisational development.",
+      "match_score": 78,
+      "match_level": "Moderate / strong",
+      "fit_category": "Moderate / strong",
+      "status": "New",
+      "deadline": "2027-01-15",
+      "visa_status": "Potential/conditional – Greenland residence and work permit required; employer must support the employment documentation. Housing and relocation conditions are described in the advert.",
+      "eligibility": "The employer's full advert says Danish and preferably Greenlandic are an advantage, not a requirement. External applicants can apply; non-Nordic employment is conditional on a valid permit.",
+      "gaps": [
+        "Greenland healthcare context and local public-sector systems.",
+        "Danish and Greenlandic are preferred, not mandatory; no proficiency is evidenced."
+      ],
+      "cv_id": "GCI-CV-SDCG-ADMIN",
+      "language_requirements": {
+        "languages": [
+          "Danish",
+          "Greenlandic"
+        ],
+        "requirement_level": "preferred",
+        "evidence": "The advert says Danish and preferably Greenlandic are an advantage, but explicitly states this is not a requirement.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://hireme.gl/en/jobs/20894-inuunerissaavik-steno-diabetes-center-kalaallit-nunaat-soger-en-administrativ-medarbejder",
+        "application_host": "hireme.gl",
+        "application_type": "Employer-authorised HireMe vacancy portal",
+        "checked_at": "2026-12-29T12:23:30+05:00",
+        "notes": "Full job advert and application path remain live; free candidate profile only, no paid subscription."
+      },
+      "checked_at": "2026-12-29T12:23:30+05:00",
+      "application_status": "New"
+    },
+    {
+      "id": "GCI-20261228-GG-CONTROLLER",
+      "title": "Finance / Business Controller",
+      "employer": "Great Greenland A/S",
+      "country": "Greenland",
+      "location": "Qaqortoq",
+      "url": "https://hireme.gl/en/jobs/20608-finance-business-controller-til-great-greenland-as-i-qaqortoq",
+      "summary": "Internal controls and fraud management, payroll and bank reconciliations, accounts receivable/payable bookkeeping, financial controlling, system support and quality assurance.",
+      "match_score": 70,
+      "match_level": "Moderate / stretch",
+      "fit_category": "Moderate / stretch",
+      "status": "New",
+      "deadline": "2026-12-31",
+      "visa_status": "Potential/conditional – Greenland residence and work permit required; employer support and any municipal foreign-labour permit must be confirmed.",
+      "eligibility": "Employer's current advert is open through 31 Dec and invites applications by email. The advert requires a relevant economic/accounting background and practical bookkeeping/reconciliation experience.",
+      "gaps": [
+        "Specific bookkeeping, accounts payable/receivable and payroll reconciliation experience is not evidenced in the baseline CV.",
+        "No Greenlandic or Danish requirement is stated in the vacancy text."
+      ],
+      "cv_id": "GCI-CV-GG-CONTROLLER",
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "none",
+        "evidence": "The full vacancy text reviewed does not state an additional language proficiency requirement.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://hireme.gl/en/jobs/20608-finance-business-controller-til-great-greenland-as-i-qaqortoq",
+        "application_host": "hireme.gl",
+        "application_type": "Employer-published vacancy; application by email",
+        "checked_at": "2026-12-29T12:23:30+05:00",
+        "notes": "Full vacancy text specifies application to adm@great-greenland.gl; HireMe requires only a free candidate profile to use its own apply feature, no paid subscription."
+      },
+      "checked_at": "2026-12-29T12:23:30+05:00",
+      "application_status": "New"
+    },
+    {
+      "id": "GCI-20261229-TCF-RCM",
+      "title": "Risk and Compliance Manager",
+      "employer": "The Citizens Foundation (TCF)",
+      "country": "Pakistan",
+      "location": "Karachi",
+      "url": "https://careers.tcf.org.pk/job/risk-and-compliance-manager-3/",
+      "summary": "Lead enterprise risk and compliance across strategic, operational, financial, IT, HR and reputational risks; donor/grant compliance, internal controls, safeguarding, audit closure, training and Board reporting.",
+      "match_score": 82,
+      "match_level": "Strong / moderate",
+      "fit_category": "Strong / moderate",
+      "status": "New",
+      "deadline": null,
+      "visa_status": "Not applicable – Pakistan-based role",
+      "eligibility": "Official TCF careers page published the permanent vacancy on 21 Dec 2026 and provides an embedded employer application form. Degree in Finance, Accounting, Business Administration, Law or Risk Management; 6–8 years in risk, compliance, audit or governance.",
+      "gaps": [
+        "Non-profit statutory/EAD, tax and donor compliance; safeguarding/PSEAH frameworks.",
+        "Formal COSO ERM or ISO 31000 implementation is not explicit in the baseline CV."
+      ],
+      "cv_id": "GCI-CV-TCF-RCM",
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "none",
+        "evidence": "The full vacancy text reviewed does not state an additional language proficiency requirement.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://careers.tcf.org.pk/job/risk-and-compliance-manager-3/",
+        "application_host": "careers.tcf.org.pk",
+        "application_type": "Official TCF careers portal / embedded application form",
+        "checked_at": "2026-12-29T12:23:30+05:00",
+        "notes": "Employer page contains the full vacancy and application form; no applicant subscription or fee."
+      },
+      "checked_at": "2026-12-29T12:23:30+05:00",
+      "application_status": "New"
+    },
+    {
+      "id": "GCI-20261229-TCF-LOG",
+      "title": "Assistant Manager – Logistics & Administration",
+      "employer": "The Citizens Foundation (TCF)",
+      "country": "Pakistan",
+      "location": "Karachi",
+      "url": "https://careers.tcf.org.pk/job/assistant-manager-logistics-administration/",
+      "summary": "Coordinate nationwide assessment travel/logistics and field deployments; regional stakeholder coordination, vendor payments, operational risk, contingency planning, trackers, dashboards and process improvement.",
+      "match_score": 79,
+      "match_level": "Moderate / strong",
+      "fit_category": "Moderate / strong",
+      "status": "New",
+      "deadline": null,
+      "visa_status": "Not applicable – Pakistan-based role",
+      "eligibility": "Official TCF careers page published the permanent role on 21 Dec 2026. Bachelor's in Business Administration, Supply Chain, Logistics or related field; 4–5 years in travel, logistics, operations or administration.",
+      "gaps": [
+        "Direct travel/accommodation logistics and vendor quotation management are not explicit in the baseline CV.",
+        "Role is an assistant-manager level and may be below current seniority."
+      ],
+      "cv_id": "GCI-CV-TCF-LOG",
+      "language_requirements": {
+        "languages": [
+          "English",
+          "Urdu"
+        ],
+        "requirement_level": "mandatory",
+        "evidence": "Required skills explicitly include report writing and clear business communication in English and Urdu; both are evidenced in the baseline CV.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://careers.tcf.org.pk/job/assistant-manager-logistics-administration/",
+        "application_host": "careers.tcf.org.pk",
+        "application_type": "Official TCF careers portal / embedded application form",
+        "checked_at": "2026-12-29T12:23:30+05:00",
+        "notes": "Employer page contains the full vacancy and application form; no applicant subscription or fee."
+      },
+      "checked_at": "2026-12-29T12:23:30+05:00",
+      "application_status": "New"
+    },
+    {
+      "id": "GCI-20261229-TCF-COMM",
+      "title": "Manager – Community Engagement & Improvement Initiatives",
+      "employer": "The Citizens Foundation (TCF)",
+      "country": "Pakistan",
+      "location": "Karachi",
+      "url": "https://careers.tcf.org.pk/job/manager-community-engagement-improvement-initiatives/?form=apply",
+      "summary": "Lead community programme delivery and learning centres, field-team coordination, stakeholder partnerships, community data and impact reporting, programme budgets and procurement.",
+      "match_score": 72,
+      "match_level": "Moderate",
+      "fit_category": "Moderate",
+      "status": "New",
+      "deadline": null,
+      "visa_status": "Not applicable – Pakistan-based role",
+      "eligibility": "Official TCF careers page published the permanent role in Dec 2026. Bachelor's in Social Sciences or Business Administration and 5–6 years in programme management, operations, coordination, communication or data management/analysis.",
+      "gaps": [
+        "Direct community mobilisation and community-development programme experience is not evidenced.",
+        "Frequent field travel and community-facing delivery are central to the role."
+      ],
+      "cv_id": "GCI-CV-TCF-COMM",
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "none",
+        "evidence": "The full vacancy text reviewed does not state an additional language proficiency requirement.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://careers.tcf.org.pk/job/manager-community-engagement-improvement-initiatives/?form=apply",
+        "application_host": "careers.tcf.org.pk",
+        "application_type": "Official TCF careers portal / application form",
+        "checked_at": "2026-12-29T12:23:30+05:00",
+        "notes": "Employer-hosted job and application form remain available; no subscription or applicant fee."
+      },
+      "checked_at": "2026-12-29T12:23:30+05:00",
+      "application_status": "New"
+    },
+    {
+      "id": "GCI-20261229-HRSI-G2P",
+      "title": "Unit Head — G2P Operations & Governance",
+      "employer": "HRSI Careers (recruiting for an unnamed SBP-licensed microfinance bank)",
+      "country": "Pakistan",
+      "location": "Islamabad",
+      "url": "https://hrsi.careers-page.com/jobs/7a68dd4d-541f-4099-83bd-fc6cfb1d1830/apply",
+      "summary": "Lead Government-to-Person programme delivery, field operations, financial compliance, reconciliations and disbursements, dashboards, government/financial-institution stakeholders, governance and audit remediation.",
+      "match_score": 90,
+      "match_level": "Strong",
+      "fit_category": "Strong",
+      "status": "New",
+      "deadline": null,
+      "visa_status": "Not applicable – Pakistan-based role",
+      "eligibility": "Recruiter-hosted role page is live. Requires a Bachelor's/Master's in Business, Public Policy, Programme Management, Governance, Risk & Compliance or related field and 6–10 years of progressive operations/programme delivery experience.",
+      "gaps": [
+        "Direct G2P programme delivery experience is not evidenced; position is highly aligned on financial disbursement, operations governance, controls, audit remediation and reporting.",
+        "Client identity is not disclosed in the listing."
+      ],
+      "cv_id": "GCI-CV-HRSI-G2P",
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "none",
+        "evidence": "The full vacancy text reviewed does not state an additional language proficiency requirement.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://hrsi.careers-page.com/jobs/7a68dd4d-541f-4099-83bd-fc6cfb1d1830/apply",
+        "application_host": "hrsi.careers-page.com",
+        "application_type": "HRSI recruiter-authorised application portal",
+        "checked_at": "2026-12-29T12:23:30+05:00",
+        "notes": "HRSI's own job page links to this application path; no subscription paywall."
+      },
+      "checked_at": "2026-12-29T12:23:30+05:00",
+      "application_status": "New"
+    },
+    {
+      "id": "GCI-20261229-MASHREQ-ORM",
+      "title": "Assistant Manager, Operational Risk",
+      "employer": "Mashreq Bank",
+      "country": "Pakistan",
+      "location": "Pakistan (hybrid)",
+      "url": "https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6709",
+      "summary": "Manage the RCSA programme and ORM framework, quality assurance, remediation tracking, stakeholder training/change management and GRC tool administration.",
+      "match_score": 88,
+      "match_level": "Strong",
+      "fit_category": "Strong",
+      "status": "New",
+      "deadline": "2026-12-31",
+      "visa_status": "Not applicable – Pakistan-based role",
+      "eligibility": "Official Mashreq Oracle Cloud job page lists Pakistan (hybrid), full-time and apply-before date 31 Dec 2026. Requires 3+ years in risk management or related compliance/testing/audit work.",
+      "gaps": [
+        "Direct ownership of an RCSA programme and PRISM application/GRC tool administration is not explicit in the baseline CV."
+      ],
+      "cv_id": "GCI-CV-MASHREQ-ORM",
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "none",
+        "evidence": "The full vacancy text reviewed does not state an additional language proficiency requirement.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6709",
+        "application_host": "hcld.fa.em2.oraclecloud.com",
+        "application_type": "Official Mashreq Oracle Cloud ATS",
+        "checked_at": "2026-12-29T12:23:30+05:00",
+        "notes": "Official job identification 6709; apply-before date 31 Dec 2026; no paywall."
+      },
+      "checked_at": "2026-12-29T12:23:30+05:00",
+      "application_status": "New"
+    },
+    {
+      "id": "GCI-20261229-PAVAGO-RISK",
+      "title": "Risk Analyst",
+      "employer": "Pavago (recruiting for a client)",
+      "country": "Pakistan",
+      "location": "Remote – Pakistan",
+      "url": "https://jobs.workable.com/view/2rPv9RKJsiZPxHbfU2m6tU/remote-risk-analyst-in-pakistan-at-pavago",
+      "summary": "Remote risk role covering enterprise, financial, operational, compliance and technology risks; risk registers, internal controls, audit readiness, SQL/Python analysis and Power BI reporting.",
+      "match_score": 76,
+      "match_level": "Moderate",
+      "fit_category": "Moderate",
+      "status": "New",
+      "deadline": null,
+      "visa_status": "Not applicable – Pakistan-based remote role; confirm the client permits work from Pakistan and US business-hour availability.",
+      "eligibility": "Employer/recruiter Workable listing is live and explicitly accepts remote Pakistan-based candidates. Requires 3+ years in risk/compliance/audit/GRC, strong SQL, advanced Excel and English; US business hours.",
+      "gaps": [
+        "Archer, ServiceNow or similar GRC platform experience is requested but not evidenced.",
+        "VaR, stress testing and quantitative financial-risk modelling are not evidenced; avoid claiming these.",
+        "US business-hour schedule."
+      ],
+      "cv_id": "GCI-CV-PAVAGO-RISK",
+      "language_requirements": {
+        "languages": [
+          "English"
+        ],
+        "requirement_level": "mandatory",
+        "evidence": "The advert requires excellent written and verbal English communication.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://jobs.workable.com/view/2rPv9RKJsiZPxHbfU2m6tU/remote-risk-analyst-in-pakistan-at-pavago",
+        "application_host": "jobs.workable.com",
+        "application_type": "Workable employer/recruiter job application page",
+        "checked_at": "2026-12-29T12:23:30+05:00",
+        "notes": "Workable-hosted vacancy is live and accepts remote Pakistan candidates; no jobseeker subscription or application fee. Employer page does not publish a closing date."
+      },
+      "checked_at": "2026-12-29T12:23:30+05:00",
+      "application_status": "New"
+    },
+    {
+      "id": "GCI-20261229-FCC-RM",
+      "title": "Relationship Manager, Agriculture Business Financing",
+      "employer": "Farm Credit Canada (FCC)",
+      "country": "Canada",
+      "location": "Kindersley, Saskatchewan",
+      "url": "https://fccfac.wd3.myworkdayjobs.com/careers-carrieres/job/kindersley-saskatchewan/relationship-manager--agriculture-business-financing_r-1009066",
+      "summary": "Manage local producer relationships and a loan portfolio; structure and execute financing, prepare financial documentation, secure approvals, analyse customer finances and develop lending relationships.",
+      "match_score": 77,
+      "match_level": "Moderate",
+      "fit_category": "Moderate",
+      "status": "New",
+      "deadline": "2027-01-11",
+      "visa_status": "Unclear/unverified – FCC does not state role-specific sponsorship or LMIA support. Existing Canadian work rights may be required; ask FCC before applying.",
+      "eligibility": "Official FCC Workday listing requires English, a business/agriculture/commerce degree, at least one year in lending/credit/business development/sales, customer relationship skills and a valid driver's licence. French is an asset, not mandatory.",
+      "gaps": [
+        "Agriculture/agribusiness knowledge and passion are requested.",
+        "Valid driver's licence and ability to travel to farms are required; not evidenced in the baseline CV.",
+        "No employer-specific work-permit support confirmed; Kindersley has not been verified as an RCIP participating community/designated employer."
+      ],
+      "cv_id": "GCI-CV-FCC-RM",
+      "language_requirements": {
+        "languages": [
+          "English",
+          "French"
+        ],
+        "requirement_level": "mandatory",
+        "evidence": "Language(s) Required: English; French bilingualism is stated as an asset, not a requirement.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://fccfac.wd3.myworkdayjobs.com/careers-carrieres/job/kindersley-saskatchewan/relationship-manager--agriculture-business-financing_r-1009066",
+        "application_host": "fccfac.wd3.myworkdayjobs.com",
+        "application_type": "Official FCC Workday ATS",
+        "checked_at": "2026-12-29T12:23:30+05:00",
+        "notes": "Official FCC vacancy page lists the exact role, English as required language and 11 Jan 2027 closing date; no paywall."
+      },
+      "checked_at": "2026-12-29T12:23:30+05:00",
+      "application_status": "New"
+    },
+    {
+      "id": "GCI-20261229-GL-BUSMIN-FIN",
+      "title": "Financial Employee / Consultant – Department of Business and Minerals",
+      "employer": "Naalakkersuisut (Government of Greenland)",
+      "country": "Greenland",
+      "location": "Nuuk",
+      "url": "https://hireme.gl/en/jobs/20754-har-du-styr-pa-okonomien-og-kan-du-omsaette-tal-til-viden-og-beslutninger-departementet-for-erhverv-og-rastoffer-soger-en-okonomimedarbejderkonsulent-med",
+      "summary": "Financial analysis, internal accounting and budget follow-up, service-contract monitoring, financial reporting and support for policy/departmental work.",
+      "match_score": 65,
+      "match_level": "Moderate / stretch",
+      "fit_category": "Moderate / stretch",
+      "status": "New",
+      "deadline": "2026-12-30",
+      "visa_status": "Potential/conditional – Greenland residence/work permit required; employer support and any municipal permit must be confirmed.",
+      "eligibility": "Current Government of Greenland vacancy. Relevant education in finance, accounting or administration; experience with accounting/bookkeeping and financial follow-up; advanced Excel. Greenlandic and Danish are advantages; English is also an advantage.",
+      "gaps": [
+        "Practical bookkeeping and accounting-system experience (IRIS/Prisme) is not explicit in the baseline CV.",
+        "Greenlandic public-sector context; Greenlandic/Danish are preferred, not mandatory.",
+        "No staff housing is provided."
+      ],
+      "cv_id": "GCI-CV-GL-BUSMIN-FIN",
+      "language_requirements": {
+        "languages": [
+          "Greenlandic",
+          "Danish",
+          "English"
+        ],
+        "requirement_level": "preferred",
+        "evidence": "Greenlandic and Danish are described as an advantage; English skills are also an advantage.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://hireme.gl/en/jobs/20754-har-du-styr-pa-okonomien-og-kan-du-omsaette-tal-til-viden-og-beslutninger-departementet-for-erhverv-og-rastoffer-soger-en-okonomimedarbejderkonsulent-med",
+        "application_host": "hireme.gl",
+        "application_type": "Government of Greenland employer-authorised HireMe portal",
+        "checked_at": "2026-12-29T12:23:30+05:00",
+        "notes": "Full vacancy and application flow remain live; free candidate account only, no paid subscription."
+      },
+      "checked_at": "2026-12-29T12:23:30+05:00",
+      "application_status": "New"
+    },
+    {
+      "id": "GCI-20261229-RAL-TREASURY",
+      "title": "Treasury Manager",
+      "employer": "Royal Arctic Line A/S",
+      "country": "Greenland",
+      "location": "Nuuk",
+      "url": "https://hireme.gl/en/jobs/20864-treasury-manager",
+      "summary": "Lead the Treasury team and optimise accounts receivable/payable workflows, order-to-cash and request-to-pay, process manuals, working capital and finance reporting.",
+      "match_score": 60,
+      "match_level": "Stretch",
+      "fit_category": "Stretch",
+      "status": "New",
+      "deadline": "2027-01-18",
+      "visa_status": "Potential/conditional – Greenland residence/work permit required; employer support and any municipal permit must be confirmed.",
+      "eligibility": "Employer-hosted HireMe listing is live and open to applicants outside Greenland. Requires leadership experience, relevant financial education and several years in a similar role or audit industry; advanced Excel and process automation.",
+      "gaps": [
+        "Direct treasury, accounts receivable/payable and audit-industry experience are not evidenced.",
+        "Specific accounting/financial-management qualification may be expected; user's MBA is in HR and BA is Business Administration.",
+        "No language requirement stated in the full advert."
+      ],
+      "cv_id": "GCI-CV-RAL-TREASURY",
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "none",
+        "evidence": "The full vacancy text reviewed does not state an additional language proficiency requirement.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://hireme.gl/en/jobs/20864-treasury-manager",
+        "application_host": "hireme.gl",
+        "application_type": "Employer-authorised HireMe vacancy portal",
+        "checked_at": "2026-12-29T12:23:30+05:00",
+        "notes": "Royal Arctic Line role is listed with 18 Jan 2027 deadline; HireMe requires a free candidate profile, no paid subscription."
+      },
+      "checked_at": "2026-12-29T12:23:30+05:00",
+      "application_status": "New"
+    },
+    {
+      "id": "GCI-20261229-GL-TELCO-ACCOUNT",
+      "title": "Financial Employee / Accountant – Telecommunications Authority",
+      "employer": "Naalakkersuisut / Danish Agency for Telecommunications",
+      "country": "Greenland",
+      "location": "Nuuk",
+      "url": "https://hireme.gl/en/jobs/20908-okonomimedarbejder-bogholder-til-telestyrelsen-i-nuuk",
+      "summary": "Daily bookkeeping, invoice checking and posting, travel reimbursements, invoicing, account reconciliations, budget follow-up and year-end closing.",
+      "match_score": 58,
+      "match_level": "Stretch",
+      "fit_category": "Stretch",
+      "status": "New",
+      "deadline": "2027-01-17",
+      "visa_status": "Potential/conditional – Greenland residence/work permit required; employer support and any municipal permit must be confirmed.",
+      "eligibility": "The employer's advert says applicants living outside Greenland can apply from 29 Dec 2026. Full-time role with potential part-time arrangement. Bookkeeping, reconciliation, Excel and accounting-system experience required.",
+      "gaps": [
+        "Direct bookkeeping and accounting-system experience is not explicit in the baseline CV.",
+        "No language requirement is stated in the full English advert; confirm directly with the employer if needed."
+      ],
+      "cv_id": "GCI-CV-GL-TELCO-ACCOUNT",
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "none",
+        "evidence": "The full vacancy text reviewed does not state an additional language proficiency requirement.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://hireme.gl/en/jobs/20908-okonomimedarbejder-bogholder-til-telestyrelsen-i-nuuk",
+        "application_host": "hireme.gl",
+        "application_type": "Government of Greenland employer-authorised HireMe portal",
+        "checked_at": "2026-12-29T12:23:30+05:00",
+        "notes": "Full vacancy and free-profile application flow are live; external applicants may apply from 29 Dec; no paid subscription."
+      },
+      "checked_at": "2026-12-29T12:23:30+05:00",
+      "application_status": "New"
+    }
+  ],
+  "language_unclear": [
+    {
+      "id": "GCI-20261228-HBL-GL",
+      "title": "Officer GL Controls and Reconciliation",
+      "employer": "Habib Bank Limited (HBL)",
+      "country": "Pakistan",
+      "location": "Karachi / Lahore",
+      "url": "https://hdcs.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_13009/job/31966",
+      "deadline": "2026-12-29",
+      "status": "Unverified – deadline today",
+      "match_score": 76,
+      "match_level": "Moderate / strong",
+      "summary": "Monitor and reconcile GL balances across branches, identify discrepancies and maintain financial controls. HBL Oracle candidate page resolves, but the full advert text was not readable during this check.",
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "unclear",
+        "evidence": "The employer's Oracle candidate page was accessible but its full advert and language criteria were not readable; no mandatory foreign language could be confirmed.",
+        "screening_result": "unverified"
+      },
+      "visa_status": "Not applicable – Pakistan-based role",
+      "eligibility": "Direct HBL candidate portal resolves; deadline shown in the prior listing is 29 Dec 2026. Confirm portal acceptance today.",
+      "gaps": [
+        "Full advert and language criteria not retrievable; deadline is today."
+      ],
       "application_verification": {
         "status": "unverified",
         "paywall": false,
         "subscription_required": false,
-        "source_url": "https://railindustry.careers/jobs/compliance-manager/b4869518-d6e3-4237-89fb-76b18c906efa",
-        "application_host": "railindustry.careers",
-        "application_type": "Recruitment platform / sector listing",
-        "checked_at": "2026-12-28T11:53:19+05:00",
-        "notes": "Role and deadline visible on sector board; direct employer-authorised route not confirmed."
+        "source_url": "https://hdcs.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_13009/job/31966",
+        "application_host": "hdcs.fa.ap1.oraclecloud.com",
+        "application_type": "Official HBL Oracle ATS",
+        "checked_at": "2026-12-29T12:23:30+05:00",
+        "notes": "Direct employer portal resolves, but vacancy content could not be read in this check."
       }
+    },
+    {
+      "id": "GCI-20261228-GA-SEC-UNCLEAR",
+      "title": "Administrative Consultant – Airport Security",
+      "employer": "Greenland Airports A/S",
+      "country": "Greenland",
+      "location": "Nuuk",
+      "url": "https://suliffissat.gl/en/jobs/ede054a2-ab4e-4b3d-b742-4436a01316ef",
+      "deadline": "2027-01-14",
+      "status": "Unverified – language and current availability need confirmation",
+      "match_score": 65,
+      "match_level": "Moderate / stretch",
+      "summary": "Administrative support for security compliance, authority requirements, quality assurance, operational development and training coordination.",
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "unclear",
+        "evidence": "The full official language criteria could not be verified in this run; the Danish-language posting alone does not establish a mandatory Danish requirement.",
+        "screening_result": "unverified"
+      },
+      "visa_status": "Potential/conditional – Greenland residence/work permit required; employer support not confirmed.",
+      "eligibility": "Retained from the previous report; direct vacancy URL is available, but current language criteria need checking.",
+      "gaps": [
+        "Confirm whether Danish or Greenlandic is mandatory or merely preferred.",
+        "Security-sector and airport-specific compliance knowledge may be needed."
+      ],
+      "application_verification": {
+        "status": "unverified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://suliffissat.gl/en/jobs/ede054a2-ab4e-4b3d-b742-4436a01316ef",
+        "application_host": "suliffissat.gl",
+        "application_type": "Greenland job portal",
+        "checked_at": "2026-12-29T12:23:30+05:00",
+        "notes": "Direct vacancy URL retained; full language criteria and application availability not independently confirmed in this run."
+      }
+    },
+    {
+      "id": "GCI-20261228-GA-AR-UNCLEAR",
+      "title": "Accounts Receivable / Debtor Accountant",
+      "employer": "Greenland Airports A/S",
+      "country": "Greenland",
+      "location": "Nuuk",
+      "url": "https://www.airports.gl/vacancy-form/?vacancyId=198-2026",
+      "deadline": "2027-01-09",
+      "status": "Unverified – language requirement unclear",
+      "match_score": 70,
+      "match_level": "Moderate",
+      "summary": "Customer invoicing, receipt posting, reconciliations, ledger controls and ageing reports.",
+      "language_requirements": {
+        "languages": [
+          "Danish"
+        ],
+        "requirement_level": "unclear",
+        "evidence": "The previous listing was Danish-language, but the current official application form did not expose a readable language requirement; Danish has not been confirmed as mandatory.",
+        "screening_result": "unverified"
+      },
+      "visa_status": "Potential/conditional – Greenland residence/work permit required; employer support not confirmed.",
+      "eligibility": "Retained from the previous report; the direct employer application form URL is available, but language requirement needs confirmation.",
+      "gaps": [
+        "Specific bookkeeping and accounts-receivable ownership.",
+        "Confirm whether Danish is required, preferred or not specified."
+      ],
+      "application_verification": {
+        "status": "unverified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://www.airports.gl/vacancy-form/?vacancyId=198-2026",
+        "application_host": "www.airports.gl",
+        "application_type": "Official Greenland Airports vacancy form",
+        "checked_at": "2026-12-29T12:23:30+05:00",
+        "notes": "Official form URL retained; full job description and language criteria not readable in this run."
+      }
+    },
+    {
+      "id": "GCI-20261228-GA-RECEPTION-UNCLEAR",
+      "title": "Administrative Employee – Reception and Office Coordination",
+      "employer": "Greenland Airports A/S",
+      "country": "Greenland",
+      "location": "Nuuk headquarters",
+      "url": "https://www.airports.gl/vacancy-form/?vacancyId=208-2026",
+      "deadline": "2027-01-15",
+      "status": "Unverified – language requirement unclear",
+      "match_score": 62,
+      "match_level": "Stretch",
+      "summary": "Office administration, reception, coordination, accommodation and supplier management.",
+      "language_requirements": {
+        "languages": [
+          "Danish"
+        ],
+        "requirement_level": "unclear",
+        "evidence": "The previous listing was Danish-language, but the current official application form did not expose a readable language requirement; Danish has not been confirmed as mandatory.",
+        "screening_result": "unverified"
+      },
+      "visa_status": "Potential/conditional – Greenland residence/work permit required; employer support not confirmed.",
+      "eligibility": "Retained from the previous report; direct employer application form URL is available, but language requirement needs confirmation.",
+      "gaps": [
+        "Reception and local office coordination experience.",
+        "Confirm whether Danish is required, preferred or not specified."
+      ],
+      "application_verification": {
+        "status": "unverified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://www.airports.gl/vacancy-form/?vacancyId=208-2026",
+        "application_host": "www.airports.gl",
+        "application_type": "Official Greenland Airports vacancy form",
+        "checked_at": "2026-12-29T12:23:30+05:00",
+        "notes": "Official form URL retained; full job description and language criteria not readable in this run."
+      }
+    }
+  ],
+  "language_excluded": [
+    {
+      "title": "Administration & Operations Manager",
+      "employer": "Visit Greenland",
+      "location": "Nuuk, Greenland",
+      "url": "https://suliffissat.gl/en/jobs/8486e3ce-b4ea-4906-b314-27cc51f8638c",
+      "reason": "Official advert explicitly requires fluent Greenlandic, Danish and English; user has evidenced English and Urdu only.",
+      "languages": [
+        "Greenlandic",
+        "Danish"
+      ],
+      "requirement_level": "mandatory"
+    },
+    {
+      "title": "Operations Coordinator",
+      "employer": "Pisiffik A/S",
+      "location": "Nuuk, Greenland",
+      "url": "https://hireme.gl/en/jobs/20805-driftskoordinator-til-pisiffik-i-nuuk",
+      "reason": "Official advert states Danish is required; this is not a preferred-language gap.",
+      "languages": [
+        "Danish"
+      ],
+      "requirement_level": "mandatory"
+    },
+    {
+      "title": "Office Officer / Tax Consultant – Employer Control",
+      "employer": "Government of Greenland – Tax Agency",
+      "location": "Nuuk, Greenland",
+      "url": "https://hireme.gl/en/jobs/20812-kontorfuldmaegtigskattekonsulent-til-arbejdsgiverkontrol-ved-hovedkontoret-i-nuuk",
+      "reason": "Prior official vacancy review identified Greenlandic/Danish bilingual ability as a requirement; excluded pending any official correction.",
+      "languages": [
+        "Greenlandic",
+        "Danish"
+      ],
+      "requirement_level": "mandatory"
+    }
+  ],
+  "upcoming": [
+    {
+      "id": "GCI-20261229-GL-EDU-FIN",
+      "title": "Economic Consultant or AC Officer – Department of Education, Culture, Sports and Church",
+      "employer": "Naalakkersuisut",
+      "country": "Greenland",
+      "location": "Nuuk",
+      "url": "https://hireme.gl/en/jobs/20959-okonomisk-konsulent-eller-ac-fuldmaegtig-til-departementet-for-uddannelse-kultur-idraet-og-kirke",
+      "deadline": "2027-01-08",
+      "opens_to_non_local_applicants": "2026-12-31",
+      "status": "Upcoming – overseas applicants can apply from 31 Dec 2026",
+      "match_score": 73,
+      "match_level": "Moderate",
+      "language_requirements": {
+        "languages": [
+          "Greenlandic",
+          "English"
+        ],
+        "requirement_level": "preferred",
+        "evidence": "The advert asks for good language skills, preferably Greenlandic and English; not stated as mandatory.",
+        "screening_result": "pass"
+      },
+      "notes": "Finance, course-funding administration, budget management, controlling and process optimisation. User's financial-sector experience is relevant; gaps include Greenlandic public-sector context and bookkeeping/IRIS. Not counted as open to overseas applicants before 31 Dec."
     }
   ],
   "visa": [
     {
       "country": "Canada",
+      "pathway": "Employer-specific work permit / LMIA-supported offer",
+      "type": "Job-linked",
+      "assessment": "FCC has not confirmed support for this vacancy. An employer-specific work permit requires a qualifying job offer and usually an LMIA unless an exemption applies; the employer must be willing to complete the process. Do not assume Kindersley/FCC is eligible for RCIP."
+    },
+    {
+      "country": "Canada",
       "pathway": "Rural Community Immigration Program (RCIP)",
       "type": "Employer/community-led permanent residence",
-      "assessment": "IRCC announced the rural pilot is becoming permanent and the new program opens 1 Jan 2027. Requires a job with a designated employer in a participating community and a community recommendation; occupation, community and TEER eligibility must be checked. The prior pilot closes 1 Jan 2027."
+      "assessment": "IRCC's permanent RCIP is scheduled to open 1 Jan 2027. It requires an eligible job offer from a designated employer in a participating community and a community recommendation; a job in a rural town alone is not sufficient. Check each employer/community list and occupation/TEER criteria."
     },
     {
       "country": "Canada",
       "pathway": "Express Entry – Federal Skilled Worker / Provincial Nominee Program",
       "type": "Independent skilled migration",
-      "assessment": "IELTS General Training L8/R8/W8/S8 is favourable, but age 37 reduces CRS points. ECA, qualifying skilled work classification, proof of funds, current CRS and province-specific criteria are required; no PR guarantee."
-    },
-    {
-      "country": "Canada",
-      "pathway": "Employer-specific work permit / LMIA-supported offer",
-      "type": "Job-linked",
-      "assessment": "No employer in this report confirms sponsorship for a specific vacancy. TD and ADP roles may require existing Canadian work authorisation; ask before investing in an application."
+      "assessment": "IELTS General Training L8/R8/W8/S8 is favourable, but age 37 reduces CRS points. An ECA, NOC/TEER classification, proof of funds, current CRS score and provincial criteria must be assessed; no PR guarantee."
     },
     {
       "country": "United Kingdom",
       "pathway": "Skilled Worker",
       "type": "Job-linked",
-      "assessment": "Requires an approved sponsor, eligible occupation code, applicable salary threshold and Certificate of Sponsorship. Sponsorship is not confirmed for Collinson or DFTO roles; sponsor licence alone does not mean a specific vacancy will be sponsored."
+      "assessment": "Requires an approved sponsor, eligible occupation code, salary at or above the applicable threshold/going rate and a Certificate of Sponsorship. No role-specific sponsorship has been confirmed for TD? (not UK), Collinson or DFTO; existing UK work rights may be required. Employer sponsor status alone is insufficient."
     },
     {
       "country": "Greenland",
       "pathway": "Residence and work permit via SIRI / Government of Greenland",
       "type": "Job-linked",
-      "assessment": "Non-Nordic nationals require a Greenland residence/work permit based on an employment offer; Greenland is outside EU free movement. Official normal processing time is about 3 months and work cannot start before approval. Employer support, local language and local-applicant priority matter."
+      "assessment": "Non-Nordic nationals need a Greenland residence/work permit based on employment. SIRI states normal processing is about 3 months, potentially 6 months if further information is needed; work cannot start before approval. Employer must provide the job offer/contract and may need a municipal permit for foreign labour. Greenland is outside EU free movement."
     },
     {
       "country": "Australia",
-      "pathway": "Skills in Demand 482 / Employer Nomination 186 / regional 494; skilled 189/190/491",
+      "pathway": "Skills in Demand subclass 482 / Employer Nomination subclass 186 / regional subclass 494; independent 189/190/491",
       "type": "Job-linked and independent/state-nominated",
-      "assessment": "482 requires approved sponsor and nomination; Core Skills stream also requires eligible occupation, salary threshold and at least one year relevant experience. Independent routes require occupation/skills assessment, points and invitation. No role-specific Australian vacancy verified this run."
+      "assessment": "No suitable, role-specific Australian vacancy was verified this run. Employer routes require an approved sponsor, eligible occupation, nomination and salary threshold; 2026–27 Core Skills threshold is AUD 79,423. Independent/state routes require eligible occupation, skills assessment, points and invitation."
     },
     {
       "country": "New Zealand",
       "pathway": "Accredited Employer Work Visa / Skilled Migrant Category",
       "type": "Job-linked and residence pathway",
-      "assessment": "AEWV requires a full-time offer from an accredited employer with approved job check and applicable skill/qualification or experience criteria. It can lead to residence in some cases; no role-specific NZ vacancy verified this run."
+      "assessment": "No suitable, role-specific New Zealand vacancy was verified this run. AEWV requires a full-time offer from an accredited employer with an approved job check and the required skills/experience; it may lead to residence in some cases."
     },
     {
       "country": "Pakistan",
       "pathway": "Domestic employment",
       "type": "Not applicable",
-      "assessment": "No immigration permission required for Pakistan-based vacancies."
+      "assessment": "No immigration permission required for Pakistan-based roles; remote role must still permit Pakistan-based work."
     }
   ],
   "cvs": [],
-  "notice": "Public PWA report contains no CVs or personal contact details. Private role-specific CV content is prepared separately. Newly verified roles added after current-source checks; prior roles retained unless confirmed expired. UNOPS Administration Officer expired 27 Dec 2026 and is marked Closed. External ATS links are published when genuine and no subscription paywall was found. DFTO application route is unverified. No applications submitted."
+  "notice": "Public report contains no CVs or personal contact details. Ten newly verified open vacancies were added this run; previously open roles were deduplicated and retained where current employer/ATS evidence was found. Four roles with unresolved language criteria are kept in language_unclear and are not counted as eligible vacancies. Three roles with mandatory non-English/non-Urdu language requirements were excluded. The Steno Diabetes Center Greenland role is correctly treated as preferred-language only, not a Danish-language hard exclusion. No applications were submitted. The PWA's current UI may not render the new language_unclear/upcoming arrays until its display code is updated; these arrays are present in this public JSON."
 }
