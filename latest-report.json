@@ -282,7 +282,7 @@
       "employer": "Great Greenland A/S",
       "country": "Greenland",
       "location": "Qaqortoq",
-      "url": "https://hireme.gl/en/jobs/20608-finance-business-controller-til-great-greenland-as-i-qaqortoq",
+      "url": "https://www.sjob.gl/job-dk/finance-/-business-controller-til-great-greenland-a/s-i-qaqortoq/2453485",
       "summary": "Internal controls and fraud management, payroll and bank reconciliations, accounts receivable/payable bookkeeping, financial controlling, system support and quality assurance.",
       "match_score": 70,
       "match_level": "Moderate / stretch",
@@ -306,11 +306,11 @@
         "status": "verified",
         "paywall": false,
         "subscription_required": false,
-        "source_url": "https://hireme.gl/en/jobs/20608-finance-business-controller-til-great-greenland-as-i-qaqortoq",
-        "application_host": "hireme.gl",
-        "application_type": "Employer-published vacancy; application by email",
+        "source_url": "https://www.sjob.gl/job-dk/finance-/-business-controller-til-great-greenland-a/s-i-qaqortoq/2453485",
+        "application_host": "www.sjob.gl",
+        "application_type": "Employer vacancy listing; apply directly by email to adm@great-greenland.gl",
         "checked_at": "2026-12-29T12:23:30+05:00",
-        "notes": "Full vacancy text specifies application to adm@great-greenland.gl; HireMe requires only a free candidate profile to use its own apply feature, no paid subscription."
+        "notes": "Full vacancy advert instructs applicants to email their CV and application to the employer's official address adm@great-greenland.gl; no subscription or applicant fee."
       },
       "checked_at": "2026-12-29T12:23:30+05:00",
       "application_status": "New"
@@ -402,7 +402,7 @@
       "employer": "The Citizens Foundation (TCF)",
       "country": "Pakistan",
       "location": "Karachi",
-      "url": "https://careers.tcf.org.pk/job/manager-community-engagement-improvement-initiatives/?form=apply",
+      "url": "https://careers.tcf.org.pk/job/manager-community-engagement-improvement-initiatives/",
       "summary": "Lead community programme delivery and learning centres, field-team coordination, stakeholder partnerships, community data and impact reporting, programme budgets and procurement.",
       "match_score": 72,
       "match_level": "Moderate",
@@ -426,11 +426,11 @@
         "status": "verified",
         "paywall": false,
         "subscription_required": false,
-        "source_url": "https://careers.tcf.org.pk/job/manager-community-engagement-improvement-initiatives/?form=apply",
+        "source_url": "https://careers.tcf.org.pk/job/manager-community-engagement-improvement-initiatives/",
         "application_host": "careers.tcf.org.pk",
         "application_type": "Official TCF careers portal / application form",
         "checked_at": "2026-12-29T12:23:30+05:00",
-        "notes": "Employer-hosted job and application form remain available; no subscription or applicant fee."
+        "notes": "Official TCF employer page contains the full vacancy and embedded Apply Online form; no subscription or applicant fee."
       },
       "checked_at": "2026-12-29T12:23:30+05:00",
       "application_status": "New"
