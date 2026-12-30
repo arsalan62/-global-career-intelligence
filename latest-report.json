@@ -1,6 +1,6 @@
 {
-  "report_date": "2026-12-29",
-  "generated_at": "2026-12-29T12:23:30+05:00",
+  "report_date": "2026-12-30",
+  "generated_at": "2026-12-30T11:37:10+05:00",
   "vacancies": [
     {
       "id": "GCI-20261227-KMBL-ORA",
@@ -719,6 +719,279 @@
       },
       "checked_at": "2026-12-29T12:23:30+05:00",
       "application_status": "New"
+    },
+    {
+      "id": "GCI-20261230-IFC-COA",
+      "title": "Country & Operations Analyst, Pakistan (req39970)",
+      "employer": "International Finance Corporation (World Bank Group)",
+      "country": "Pakistan",
+      "location": "Islamabad",
+      "url": "https://worldbankgroup.csod.com/ux/ats/careersite/1/home/requisition/39970?c=worldbankgroup",
+      "summary": "Country programme and portfolio coordination, management reporting and dashboards, senior-level missions and stakeholder engagement, office operations and business continuity. Strong match to HBL analytics, governance, operations and stakeholder leadership.",
+      "match_score": 89,
+      "match_level": "Strong",
+      "fit_category": "Strong",
+      "status": "New",
+      "deadline": "2026-12-30",
+      "visa_status": "Not applicable – local Pakistan recruitment; work rights not an issue.",
+      "eligibility": "Official IFC vacancy is local recruitment in Islamabad; MBA and 12+ years exceed minimum experience. English required; Urdu preferred. AI-enabled workflow and agent creation experience are explicitly requested and must be evidenced.",
+      "gaps": [
+        "Professional experience creating and managing AI agents and redesigning advisory workflows with LLMs is explicitly requested; this is not established in the baseline CV.",
+        "Development-finance and IFC internal systems exposure are not established."
+      ],
+      "cv_id": "GCI-CV-20261230-IFC-COA",
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "none",
+        "evidence": "The reviewed vacancy advert specifies English or does not state another language as a requirement.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://worldbankgroup.csod.com/ux/ats/careersite/1/home/requisition/39970?c=worldbankgroup",
+        "application_host": "worldbankgroup.csod.com",
+        "application_type": "Official World Bank Group / IFC CSOD ATS",
+        "checked_at": "2026-12-30T11:37:10+05:00",
+        "notes": "Employer requisition req39970; full advert and deadline 30 Dec 2026 11:59pm UTC. English required, Urdu preferred. Apply before 4:59pm Pakistan time today."
+      },
+      "checked_at": "2026-12-30T11:37:10+05:00",
+      "application_status": "New"
+    },
+    {
+      "id": "GCI-20261230-NBP-UHPL",
+      "title": "Unit Head – Personal Loan (OG-I)",
+      "employer": "National Bank of Pakistan",
+      "country": "Pakistan",
+      "location": "Gujrat",
+      "url": "https://www.sidathyder.com.pk/jobs/",
+      "summary": "Review and supervise personal-loan proposals, coordinate branch documentation corrections, support loan portfolio growth, lead portfolio MIS and reconciliation, monitor audit observations, compliance and customer complaints, and coordinate training.",
+      "match_score": 93,
+      "match_level": "Strong",
+      "fit_category": "Strong",
+      "status": "New",
+      "deadline": "2027-01-08",
+      "visa_status": "Not applicable – Pakistan-based role.",
+      "eligibility": "Official NBP recruitment advertisement hosted by its authorised recruitment partner Sidat Hyder. Minimum four years commercial-bank experience; two years loan/credit processing or asset product management preferred. User has extensive consumer finance/disbursement and banking leadership experience.",
+      "gaps": [
+        "Confirm direct personal-loan proposal assessment/recommendation and asset-product management depth.",
+        "Three-year renewable contract; posting is Gujrat."
+      ],
+      "cv_id": "GCI-CV-20261230-NBP-UHPL",
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "none",
+        "evidence": "The reviewed vacancy advert specifies English or does not state another language as a requirement.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://www.sidathyder.com.pk/jobs/",
+        "application_host": "www.sidathyder.com.pk",
+        "application_type": "NBP-authorised recruitment portal / Sidat Hyder",
+        "checked_at": "2026-12-30T11:37:10+05:00",
+        "notes": "Official Sidat Hyder careers page lists the NBP vacancy and application deadline; linked NBP PDF confirms duties and eligibility. No applicant subscription or fee stated."
+      },
+      "checked_at": "2026-12-30T11:37:10+05:00",
+      "application_status": "New"
+    },
+    {
+      "id": "GCI-20261230-NBP-RSMIC",
+      "title": "Regional Support Manager – Internal Control (OG-I)",
+      "employer": "National Bank of Pakistan",
+      "country": "Pakistan",
+      "location": "Karachi, Lahore, Islamabad or Peshawar",
+      "url": "https://www.sidathyder.com.pk/jobs/",
+      "summary": "Regional internal-control oversight, branch inspections and testing, audit follow-up, compliance monitoring, risk reviews, AML/CFT and SBP regulatory coordination, training and reporting.",
+      "match_score": 91,
+      "match_level": "Strong",
+      "fit_category": "Strong",
+      "status": "New",
+      "deadline": "2027-01-04",
+      "visa_status": "Not applicable – Pakistan-based role.",
+      "eligibility": "NBP vacancy advertised through authorised recruitment partner Sidat Hyder. Minimum four years of banking experience in compliance and/or internal control and/or internal audit; user's governance, technology risk, audit remediation and bank leadership are relevant.",
+      "gaps": [
+        "Confirm depth of hands-on branch internal-control testing and AML/CFT inspection work.",
+        "Commerce or Islamic banking qualification is preferred; not evidenced as a separate qualification."
+      ],
+      "cv_id": "GCI-CV-20261230-NBP-RSMIC",
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "none",
+        "evidence": "The reviewed vacancy advert specifies English or does not state another language as a requirement.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://www.sidathyder.com.pk/jobs/",
+        "application_host": "www.sidathyder.com.pk",
+        "application_type": "NBP-authorised recruitment portal / Sidat Hyder",
+        "checked_at": "2026-12-30T11:37:10+05:00",
+        "notes": "Official Sidat Hyder listing gives 4 Jan 2027 deadline; linked NBP advertisement image confirms requirements and responsibilities. No applicant subscription or fee stated."
+      },
+      "checked_at": "2026-12-30T11:37:10+05:00",
+      "application_status": "New"
+    },
+    {
+      "id": "GCI-20261230-NBP-APBCM",
+      "title": "Associate – Payment, Budget & Contract Management (OG-II / OG-I)",
+      "employer": "National Bank of Pakistan",
+      "country": "Pakistan",
+      "location": "Karachi",
+      "url": "https://www.sidathyder.com.pk/jobs/",
+      "summary": "Oversee payments, vendor invoices and service contracts; check authorisations and compliance, reconcile payment accounts, maintain contract records, coordinate with procurement/legal/finance, support audits and improve payment controls.",
+      "match_score": 76,
+      "match_level": "Moderate",
+      "fit_category": "Moderate",
+      "status": "New",
+      "deadline": "2027-01-08",
+      "visa_status": "Not applicable – Pakistan-based role.",
+      "eligibility": "Official NBP advertisement requires at least three years in payments and/or budgeting and/or contract management, preferably in a bank. Banking disbursement and controls are transferable, but direct vendor payment and contract administration are not established.",
+      "gaps": [
+        "Direct contract management, vendor invoice processing and payment-account reconciliation experience is not explicit in the baseline CV.",
+        "Role may be below current seniority; three-year renewable contract."
+      ],
+      "cv_id": "GCI-CV-20261230-NBP-APBCM",
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "none",
+        "evidence": "The reviewed vacancy advert specifies English or does not state another language as a requirement.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://www.sidathyder.com.pk/jobs/",
+        "application_host": "www.sidathyder.com.pk",
+        "application_type": "NBP-authorised recruitment portal / Sidat Hyder",
+        "checked_at": "2026-12-30T11:37:10+05:00",
+        "notes": "Official Sidat Hyder listing and linked NBP PDF identify vacancy and application window; no paid application membership indicated."
+      },
+      "checked_at": "2026-12-30T11:37:10+05:00",
+      "application_status": "New"
+    },
+    {
+      "id": "GCI-20261230-MCB-MOITC",
+      "title": "Manager Overseas IT Compliance",
+      "employer": "MCB Bank Limited",
+      "country": "Pakistan",
+      "location": "Lahore",
+      "url": "https://mcb.rozee.pk/jobs/detail/jid/2029638",
+      "summary": "Lead overseas IT compliance, regulatory monitoring, audit tracking and remediation, compliance reporting, policy repositories and a five-person team across international technology units.",
+      "match_score": 87,
+      "match_level": "Strong",
+      "fit_category": "Strong",
+      "status": "New",
+      "deadline": "2027-01-23",
+      "visa_status": "Not applicable – Pakistan-based role.",
+      "eligibility": "MCB's current openings page links to its Rozee recruitment portal, which lists this role as an active MCB opening. Four years' experience required. User's LEX, IT audit remediation, technology governance, regulatory monitoring and team leadership are relevant.",
+      "gaps": [
+        "Direct overseas multi-jurisdiction IT compliance and mandatory IT certification management are not established.",
+        "Specific technical frameworks/certification oversight may be expected; do not claim CISA/CISM/CISSP."
+      ],
+      "cv_id": "GCI-CV-20261230-MCB-MOITC",
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "none",
+        "evidence": "The reviewed vacancy advert specifies English or does not state another language as a requirement.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://mcb.rozee.pk/jobs/detail/jid/2029638",
+        "application_host": "mcb.rozee.pk",
+        "application_type": "MCB employer-authorised Rozee recruitment portal",
+        "checked_at": "2026-12-30T11:37:10+05:00",
+        "notes": "MCB current openings page includes Manager Overseas IT Compliance; employer-branded Rozee page gives responsibilities and 23 Jan 2027 deadline. No jobseeker subscription required."
+      },
+      "checked_at": "2026-12-30T11:37:10+05:00",
+      "application_status": "New"
+    },
+    {
+      "id": "GCI-20261230-SC-BOM-SIALKOT",
+      "title": "Branch Operations Manager – Sialkot (Requisition 66156)",
+      "employer": "Standard Chartered Bank",
+      "country": "Pakistan",
+      "location": "Sialkot",
+      "url": "https://jobs.standardchartered.com/job/Branch-Operations-Manager-Sialkot/66156-en_GB/",
+      "summary": "Lead branch operations, transaction processing, customer service, staff allocation, operational risk, reconciliations, AML/KYC compliance, audit readiness and service improvement.",
+      "match_score": 84,
+      "match_level": "Strong",
+      "fit_category": "Strong",
+      "status": "New",
+      "deadline": "2027-01-03",
+      "visa_status": "Not applicable – Pakistan-based role.",
+      "eligibility": "Official Standard Chartered careers page lists permanent Sialkot vacancy. User's banking leadership, 109-branch regional oversight, consumer operations, compliance and controls align.",
+      "gaps": [
+        "Practical branch cash/cheque/clearing/foreign-currency operations and ATM/locker oversight are not explicit in current role evidence.",
+        "Confirm whether role requires hands-on branch operations rather than regional oversight."
+      ],
+      "cv_id": "GCI-CV-20261230-SC-BOM-SIALKOT",
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "none",
+        "evidence": "The reviewed vacancy advert specifies English or does not state another language as a requirement.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://jobs.standardchartered.com/job/Branch-Operations-Manager-Sialkot/66156-en_GB/",
+        "application_host": "jobs.standardchartered.com",
+        "application_type": "Official Standard Chartered careers ATS",
+        "checked_at": "2026-12-30T11:37:10+05:00",
+        "notes": "Employer page confirms posting 21 Dec 2026 and closing 3 Jan 2027; no language requirement beyond general communication is specified; no fee or paywall."
+      },
+      "checked_at": "2026-12-30T11:37:10+05:00",
+      "application_status": "New"
+    },
+    {
+      "id": "GCI-20261230-SC-OSM-HK",
+      "title": "Manager, Operations & Service Management (Requisition 64488)",
+      "employer": "Standard Chartered Bank",
+      "country": "Hong Kong",
+      "location": "Kwun Tong, Hong Kong",
+      "url": "https://jobs.standardchartered.com/job/Manager%2C-Operations-%26amp%3B-Service-Management/64488-en_GB/",
+      "summary": "Lead SME client-service management across onboarding, account maintenance, due diligence, lending fulfilment and transaction support; own service standards, escalations, performance insight, process simplification and cross-functional change.",
+      "match_score": 86,
+      "match_level": "Strong",
+      "fit_category": "Strong",
+      "status": "New",
+      "deadline": "2027-02-28",
+      "visa_status": "Unclear/unverified – role-specific sponsorship not stated; Hong Kong work authorisation may be required. Do not assume employer sponsorship.",
+      "eligibility": "Official Standard Chartered career page lists permanent Band 7 role in Kwun Tong. Banking operations, governance, customer journeys, controls, transformation and stakeholder coordination are relevant.",
+      "gaps": [
+        "Hong Kong regulatory and SME banking context; specific client service management ownership should be evidenced.",
+        "No role-specific visa sponsorship confirmation."
+      ],
+      "cv_id": "GCI-CV-20261230-SC-OSM-HK",
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "none",
+        "evidence": "The reviewed vacancy advert specifies English or does not state another language as a requirement.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://jobs.standardchartered.com/job/Manager%2C-Operations-%26amp%3B-Service-Management/64488-en_GB/",
+        "application_host": "jobs.standardchartered.com",
+        "application_type": "Official Standard Chartered careers ATS",
+        "checked_at": "2026-12-30T11:37:10+05:00",
+        "notes": "Employer page confirms posting 16 Dec 2026 and closing 28 Feb 2027; duties and qualifications reviewed. No paid application requirement."
+      },
+      "checked_at": "2026-12-30T11:37:10+05:00",
+      "application_status": "New"
     }
   ],
   "language_unclear": [
@@ -979,5 +1252,82 @@
     }
   ],
   "cvs": [],
-  "notice": "Public report contains no CVs or personal contact details. Ten newly verified open vacancies were added this run; previously open roles were deduplicated and retained where current employer/ATS evidence was found. Four roles with unresolved language criteria are kept in language_unclear and are not counted as eligible vacancies. Three roles with mandatory non-English/non-Urdu language requirements were excluded. The Steno Diabetes Center Greenland role is correctly treated as preferred-language only, not a Danish-language hard exclusion. No applications were submitted. The PWA's current UI may not render the new language_unclear/upcoming arrays until its display code is updated; these arrays are present in this public JSON."
+  "notice": "Public report contains no CVs or personal contact details. Ten newly verified open vacancies were added this run; previously open roles were deduplicated and retained where current employer/ATS evidence was found. Four roles with unresolved language criteria are kept in language_unclear and are not counted as eligible vacancies. Three roles with mandatory non-English/non-Urdu language requirements were excluded. The Steno Diabetes Center Greenland role is correctly treated as preferred-language only, not a Danish-language hard exclusion. No applications were submitted. The PWA's current UI may not render the new language_unclear/upcoming arrays until its display code is updated; these arrays are present in this public JSON. Updated 30 Dec 2026: seven newly verified roles added after an expanded second-pass sweep of customer experience, contact centre, workforce management, general operations, NBP and MCB employer-authorised portals. Two Mashreq customer-experience roles are shown separately in availability_unclear due to uncertain application status and/or explicit contact-centre experience gaps. IFC Country & Operations Analyst closes 30 Dec 2026 at 11:59pm UTC. Public cvs remains empty.",
+  "availability_unclear": [
+    {
+      "id": "GCI-20261230-MASHREQ-HCC",
+      "title": "Head of Contact Center- CXCG (Job 6764)",
+      "employer": "Mashreq Bank of Pakistan",
+      "country": "Pakistan",
+      "location": "Pakistan (full-time office; Karachi shown in third-party listings)",
+      "url": "https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6764",
+      "match_score": 74,
+      "match_level": "Stretch / eligibility uncertain",
+      "status": "Official vacancy page remains accessible, but live application acceptance is not conclusively verified.",
+      "deadline": null,
+      "checked_at": "2026-12-30T11:37:10+05:00",
+      "summary": "Contact-centre strategy and daily voice/chat operations, service KPIs/SLAs, workforce planning, customer journey improvement, compliance, CRM/telephony integration and team development.",
+      "eligibility": "A fuller syndicated version states minimum 9–10 years of contact-centre management experience and strong CRM/telephony/chat knowledge. This direct contact-centre tenure is not established in the user's CV. The shorter employer page provided does not show that experience criterion.",
+      "gaps": [
+        "9–10 years' direct contact-centre management experience appears in the fuller syndicated advert and may be a hard screening criterion.",
+        "Direct CRM, telephony, call routing, voice/chat platform, AHT and first-contact-resolution ownership are not evidenced."
+      ],
+      "language_requirements": {
+        "languages": [
+          "English",
+          "Urdu"
+        ],
+        "requirement_level": "none",
+        "evidence": "A fuller listing specifies English and Urdu; other regional languages are only an advantage.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "unverified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6764",
+        "application_host": "hcld.fa.em2.oraclecloud.com",
+        "application_type": "Official Mashreq Oracle ATS",
+        "checked_at": "2026-12-30T11:37:10+05:00",
+        "notes": "Employer job page remains accessible and appears in current career search index, but application acceptance could not be confirmed; third-party reports conflict on status."
+      },
+      "warning": "Visible for transparency, but verify that Apply Now is still accepting submissions and confirm the direct contact-centre experience requirement before investing in an application."
+    },
+    {
+      "id": "GCI-20261230-MASHREQ-WFM",
+      "title": "Manager Workforce Management- CXCG MBP (Job 7321)",
+      "employer": "Mashreq Bank of Pakistan",
+      "country": "Pakistan",
+      "location": "Pakistan (full-time office)",
+      "url": "https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7321",
+      "match_score": 69,
+      "match_level": "Stretch / mandatory experience gap",
+      "status": "Official employer ATS listing remains indexed; live application acceptance not conclusively verified.",
+      "deadline": null,
+      "checked_at": "2026-12-30T11:37:10+05:00",
+      "summary": "Contact-centre forecasting, capacity planning, scheduling, real-time staffing, service-level assurance, workforce dashboards, risk/BCP planning and cost optimisation.",
+      "eligibility": "Official advert requires 3–5 years of Workforce Management experience in a contact-centre environment. The user's general workforce planning and analytics are transferable but do not establish this specific experience.",
+      "gaps": [
+        "Mandatory 3–5 years of contact-centre Workforce Management experience is not evidenced.",
+        "Hands-on WFM tools, intraday queue management, shrinkage/occupancy/adherence and contact-centre forecasting are not evidenced."
+      ],
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "none",
+        "evidence": "The accessible employer vacancy text does not specify a separate foreign-language requirement.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "unverified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7321",
+        "application_host": "hcld.fa.em2.oraclecloud.com",
+        "application_type": "Official Mashreq Oracle ATS",
+        "checked_at": "2026-12-30T11:37:10+05:00",
+        "notes": "Employer ATS page indexed in current search; application acceptance not independently confirmed."
+      },
+      "warning": "Do not count as eligible without confirming that the employer will accept transferable workforce-planning experience in place of the stated contact-centre WFM tenure."
+    }
+  ]
 }
