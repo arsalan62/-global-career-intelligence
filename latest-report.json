@@ -1,6 +1,6 @@
 {
   "report_date": "2026-12-31",
-  "generated_at": "2026-12-31T12:02:55+05:00",
+  "generated_at": "2026-12-31T16:31:00+05:00",
   "vacancies": [
     {
       "id": "GCI-20261227-KMBL-ORA",
@@ -1644,6 +1644,163 @@
       },
       "checked_at": "2026-12-31T12:02:55+05:00",
       "application_status": "New"
+    },
+    {
+      "id": "GCI-20261231-MUNICHRE-COMP-MLT",
+      "title": "Compliance Analyst",
+      "employer": "Munich Re of Malta",
+      "country": "Malta",
+      "location": "Ta' Xbiex, Malta",
+      "url": "https://careers.munichre.com/en/job/malta/compliance-analyst/3342/47867937856",
+      "summary": "Support compliance-risk monitoring, regulatory change, internal controls, compliance monitoring plans, remediation follow-up, Board reporting and governance committee documentation.",
+      "match_score": 88,
+      "match_level": "Strong",
+      "fit_category": "Strong",
+      "status": "New",
+      "deadline": null,
+      "visa_status": "Potential/conditional – Malta Single Permit allows a non-EU national with a Maltese job offer to be employed if the employer applies. Munich Re does not explicitly confirm sponsorship for this vacancy; ask HR before proceeding.",
+      "eligibility": "Official Munich Re careers page live at check time. Requires at least 2 years in compliance, regulatory affairs, risk management, corporate governance or related financial-services work. Solvency II/MFSA familiarity is an advantage, not mandatory.",
+      "gaps": [
+        "Maltese MFSA and Solvency II specifics are not evidenced; listed as advantage.",
+        "No role-specific visa sponsorship commitment is published."
+      ],
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "none",
+        "evidence": "The full employer advert does not state a non-English language requirement.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://careers.munichre.com/en/job/malta/compliance-analyst/3342/47867937856",
+        "application_host": "careers.munichre.com",
+        "application_type": "Official Munich Re careers portal",
+        "checked_at": "2026-12-31T16:31:00+05:00",
+        "notes": "Employer career page is live and includes an Apply Now route to the official SAP SuccessFactors ATS."
+      },
+      "checked_at": "2026-12-31T16:31:00+05:00",
+      "application_status": "New"
+    },
+    {
+      "id": "GCI-20261231-RIZZO-COMPAML-MLT",
+      "title": "Compliance and AML Executive",
+      "employer": "Rizzo, Farrugia & Co. (Stockbrokers) Ltd",
+      "country": "Malta",
+      "location": "Malta",
+      "url": "https://rizzofarrugia.com/job-opportunities/compliance-and-aml-executive/",
+      "summary": "Support the compliance framework, governance and internal controls; conduct compliance monitoring and thematic reviews; assist with transaction surveillance, CDD, sanctions checks, client reviews and Board/committee reporting.",
+      "match_score": 75,
+      "match_level": "Moderate / stretch",
+      "fit_category": "Moderate / stretch",
+      "status": "New",
+      "deadline": "2027-01-31",
+      "visa_status": "Potential/conditional – Maltese Single Permit is available for a non-EU hire if the employer submits the application. This employer has not expressly confirmed sponsorship.",
+      "eligibility": "Employer's own careers page lists full-time and an application deadline of 31 Jan 2027. Relevant compliance experience is requested, particularly MFSA rules, EU regulations and/or AML requirements.",
+      "gaps": [
+        "Hands-on AML/CFT, CDD, sanctions screening, transaction surveillance and MiFID/MFSA experience are not established.",
+        "This may be a step down in seniority."
+      ],
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "none",
+        "evidence": "The employer advert does not state a foreign-language requirement; English is the advert language, not a separately stated condition.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://rizzofarrugia.com/job-opportunities/compliance-and-aml-executive/",
+        "application_host": "rizzofarrugia.com",
+        "application_type": "Employer's own careers page",
+        "checked_at": "2026-12-31T16:31:00+05:00",
+        "notes": "Employer page displays 31 January 2027 closing date and full vacancy description."
+      },
+      "checked_at": "2026-12-31T16:31:00+05:00",
+      "application_status": "New"
+    },
+    {
+      "id": "GCI-20261231-SAXO-CREDITRISK-DK",
+      "title": "Credit, Liquidity & Capital Risk Specialist (R-19529)",
+      "employer": "Saxo Bank",
+      "country": "Denmark",
+      "location": "Hellerup / Copenhagen",
+      "url": "https://saxobank.wd3.myworkdayjobs.com/CareeratSaxoBank/job/Headquarters/Compliance-Officer-for-Financial-and-Non-Financial-Risk-Areas_R-19529",
+      "summary": "Second-line prudential oversight within Group Compliance across capital, market, liquidity, credit, ICT, operational, model and data-governance risks. Employer explicitly encourages international applicants and asks applicants abroad to outline relocation plans.",
+      "match_score": 73,
+      "match_level": "Moderate / stretch",
+      "fit_category": "Moderate / stretch",
+      "status": "New",
+      "deadline": null,
+      "visa_status": "Potential/conditional – international applicants are explicitly encouraged, but this advert does not promise sponsorship. A Danish work permit would need to meet a qualifying scheme (e.g. salary/occupation requirements); confirm with HR. No evidence yet that Saxo is currently certified under SIRI Fast-Track.",
+      "eligibility": "Official Saxo Workday vacancy appears live, posted 27 days before check. It accepts backgrounds in credit, liquidity, capital, finance, audit or another financial-risk function; traditional compliance background is not required.",
+      "gaps": [
+        "The user's CV establishes consumer lending and operational/technology risk, but not direct credit-risk portfolio, liquidity or capital adequacy management.",
+        "No salary or explicit work-permit support statement is published.",
+        "Language requirement is not separately specified in the indexed advert; confirm with recruiter."
+      ],
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "unclear",
+        "evidence": "The indexed advert is in English and welcomes international applicants, but no complete language clause was available in the retrieved text.",
+        "screening_result": "unverified"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://saxobank.wd3.myworkdayjobs.com/CareeratSaxoBank/job/Headquarters/Compliance-Officer-for-Financial-and-Non-Financial-Risk-Areas_R-19529",
+        "application_host": "saxobank.wd3.myworkdayjobs.com",
+        "application_type": "Official Saxo Bank Workday ATS",
+        "checked_at": "2026-12-31T16:31:00+05:00",
+        "notes": "Official employer vacancy and Apply link indexed today; application requires free candidate account."
+      },
+      "checked_at": "2026-12-31T16:31:00+05:00",
+      "application_status": "New"
+    },
+    {
+      "id": "GCI-20261231-ASCENSION-IMMIGADMIN",
+      "title": "Immigration and Police Administration Coordinator",
+      "employer": "Ascension Island Government / Royal St Helena Police Service",
+      "country": "Ascension Island (Saint Helena, Ascension and Tristan da Cunha territory)",
+      "location": "Georgetown, Ascension Island",
+      "url": "https://ascensionisland.recruitee.com/o/immigration-and-police-administration-coordinator/c/new",
+      "summary": "Immigration administration, e-visa/passport processing, frontline public enquiries, officer rostering, flight-manifest coordination, overtime monitoring, training records, SOPs and risk assessments. Salary £15,137; official recruitment package for Ascension roles advertises accommodation, food allowance, travel and relocation benefits.",
+      "match_score": 78,
+      "match_level": "Moderate / strong transferable fit",
+      "fit_category": "Moderate / strong",
+      "status": "New",
+      "deadline": null,
+      "visa_status": "Employer-linked temporary island employment route; confirm work authorisation and entry permission with AIG. This is not a permanent-residence pathway. Role is single-status and does not permit accompanying family.",
+      "eligibility": "Official AIG application form remains live at check time. Essential requirements include 3 years office administration, frontline customer care, roster planning, recordkeeping, budget awareness and a valid Class A driving licence. User has extensive banking operations and team coordination, but driving licence must be confirmed.",
+      "gaps": [
+        "Valid Class A driving licence is essential and not confirmed.",
+        "Direct police/immigration administration is desirable but not established.",
+        "Single-status: no spouse/partner/dependants can relocate under this post.",
+        "Remote island medical clearance and practical living conditions must be considered."
+      ],
+      "language_requirements": {
+        "languages": [
+          "English"
+        ],
+        "requirement_level": "mandatory",
+        "evidence": "Advert requires GCSE-level English or equivalent; user has IELTS General Training scores of 8 in all four skills.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://ascensionisland.recruitee.com/o/immigration-and-police-administration-coordinator/c/new",
+        "application_host": "ascensionisland.recruitee.com",
+        "application_type": "Official Ascension Island Government Recruitee application form",
+        "checked_at": "2026-12-31T16:31:00+05:00",
+        "notes": "Official application form visible with required fields and CV/supporting-statement upload."
+      },
+      "checked_at": "2026-12-31T16:31:00+05:00",
+      "application_status": "New"
     }
   ],
   "language_unclear": [
@@ -2160,7 +2317,7 @@
     }
   ],
   "cvs": [],
-  "notice": "Fresh 31 Dec 2026 run. Five newly verified vacancies appended: HFM Cyprus Commercial Operations Manager – Onboarding & Payments (employer-stated visa sponsorship/relocation), HFM Commercial Operations Manager – Affiliates (same sponsorship wording, stretch fit), Ascension Island Government Immigration and Police Administration Coordinator (Class A driving licence is essential), MCB Manager Overseas IT Compliance, and Standard Chartered Branch Operations Manager – Sialkot. One HSBC Luxembourg Regulatory Compliance Manager is separated in language_unclear because the full language section could not be retrieved. Canada immigration-first search did not yield a new, currently open vacancy that could be verified as a genuine match with an exact live employer application route; this is not evidence that Canada has no opportunities. RCIP transition and designated-employer constraints are summarised in the briefing. Older report entries remain carried forward pending a full revalidation sweep; do not interpret their prior checked_at as a fresh 31 Dec verification. No applications were submitted. Public cvs remains empty.\n\nIMMIGRATION-FIRST EXPANDED SECOND PASS (31 Dec 2026): At least 30 targeted source/query checks were completed, including Canadian LMIA/RCIP/AIP routes, smaller European labour markets and remote island territories. Ten new vacancies were added: payabl QA Monitoring & Testing Compliance Officer; payabl Junior Regulatory Compliance Officer; Exness Risk Analyst; Malta Credit Risk Data Analyst (Grow-Talent); Avarda Gdansk Credit Risk Management & Performance Analyst; Big Way Group Financial Manager (LMIA requested); BMO Branch Manager Moose Jaw (no sponsor evidence); BDO Jersey Manager Management Consulting (permit unverified); Algoma Technology Services Client Services Coordinator and McDougall Energy Revenue Support Coordinator (RCIP watchlist only). The Canadian RCIP leads are not confirmed immigration routes: 2027 community priorities are pending and recent TEER matching may prevent eligibility. The only new Canadian LMIA-pending role found that explicitly accepts applicants without a work permit is Big Way Group, but fit is stretch. New language-unclear roles are separately listed; mandatory foreign-language roles were excluded. Tristan da Cunha has no suitable current vacancy; Ascension's AIG role is temporary and not a PR route. HFM Cyprus listings now carry a sponsorship caveat because their advert also says applicants must already be legally authorised to work in the country. No applications submitted. Public cvs remains empty.\n\nCANADA LMIA CORRECTION (31 Dec 2026): Big Way Group Financial Manager is in Richmond, BC (not Surrey), Job Bank #3689618, and is advertised until 5 Jan 2027 (not 12 Jan). A further current LMIA-requested role was found: UNI-ONE FOOD GROUP Inc. Warehouse Operations Manager in Delta, BC, advertised until 10 Jan 2027. Both accept applicants with or without a Canadian work permit; both LMIA applications are pending, and the warehouse role is a stretch because direct facilities/warehouse experience is not established.",
+  "notice": "Fresh 31 Dec 2026 run. Five newly verified vacancies appended: HFM Cyprus Commercial Operations Manager – Onboarding & Payments (employer-stated visa sponsorship/relocation), HFM Commercial Operations Manager – Affiliates (same sponsorship wording, stretch fit), Ascension Island Government Immigration and Police Administration Coordinator (Class A driving licence is essential), MCB Manager Overseas IT Compliance, and Standard Chartered Branch Operations Manager – Sialkot. One HSBC Luxembourg Regulatory Compliance Manager is separated in language_unclear because the full language section could not be retrieved. Canada immigration-first search did not yield a new, currently open vacancy that could be verified as a genuine match with an exact live employer application route; this is not evidence that Canada has no opportunities. RCIP transition and designated-employer constraints are summarised in the briefing. Older report entries remain carried forward pending a full revalidation sweep; do not interpret their prior checked_at as a fresh 31 Dec verification. No applications were submitted. Public cvs remains empty.\n\nIMMIGRATION-FIRST EXPANDED SECOND PASS (31 Dec 2026): At least 30 targeted source/query checks were completed, including Canadian LMIA/RCIP/AIP routes, smaller European labour markets and remote island territories. Ten new vacancies were added: payabl QA Monitoring & Testing Compliance Officer; payabl Junior Regulatory Compliance Officer; Exness Risk Analyst; Malta Credit Risk Data Analyst (Grow-Talent); Avarda Gdansk Credit Risk Management & Performance Analyst; Big Way Group Financial Manager (LMIA requested); BMO Branch Manager Moose Jaw (no sponsor evidence); BDO Jersey Manager Management Consulting (permit unverified); Algoma Technology Services Client Services Coordinator and McDougall Energy Revenue Support Coordinator (RCIP watchlist only). The Canadian RCIP leads are not confirmed immigration routes: 2027 community priorities are pending and recent TEER matching may prevent eligibility. The only new Canadian LMIA-pending role found that explicitly accepts applicants without a work permit is Big Way Group, but fit is stretch. New language-unclear roles are separately listed; mandatory foreign-language roles were excluded. Tristan da Cunha has no suitable current vacancy; Ascension's AIG role is temporary and not a PR route. HFM Cyprus listings now carry a sponsorship caveat because their advert also says applicants must already be legally authorised to work in the country. No applications submitted. Public cvs remains empty.\n\nCANADA LMIA CORRECTION (31 Dec 2026): Big Way Group Financial Manager is in Richmond, BC (not Surrey), Job Bank #3689618, and is advertised until 5 Jan 2027 (not 12 Jan). A further current LMIA-requested role was found: UNI-ONE FOOD GROUP Inc. Warehouse Operations Manager in Delta, BC, advertised until 10 Jan 2027. Both accept applicants with or without a Canadian work permit; both LMIA applications are pending, and the warehouse role is a stretch because direct facilities/warehouse experience is not established.\n\n16:31 update (31 Dec 2026): Added current Malta Compliance Analyst (Munich Re) and Compliance & AML Executive (Rizzo Farrugia), Denmark Saxo Bank Credit/Liquidity/Capital Risk Specialist (international applicants encouraged; sponsorship unconfirmed), and Ascension Island Government Immigration and Police Administration Coordinator (Class A driving licence essential; single-status, temporary). Added Cyprus Exness Risk Analyst and two Canadian LMIA-requested listings to availability_unclear because live application or full requirements could not be verified. Confirmed HFM Cyprus IT Risk and fraud vacancies are no longer available; PwC Malta risk associate is no longer available; Swedbank ESG Risk Expert requires a Baltic language and is excluded; Tristan da Cunha has no current suitable vacancy. Malta permit rules require employer application. No application submitted; public cvs remains empty.",
   "availability_unclear": [
     {
       "id": "GCI-20261230-MASHREQ-HCC",
@@ -2348,6 +2505,112 @@
         "checked_at": "2026-12-31T11:58:48+05:00",
         "notes": "Direct page did not provide a readable active application state; posting window may have expired. Not counted as open."
       }
+    },
+    {
+      "id": "GCI-20261231-CYPRUS-EXNESS-RISK",
+      "title": "Risk Analyst",
+      "employer": "Exness",
+      "country": "Cyprus",
+      "location": "Limassol",
+      "url": "https://exness-careers.com/jobs/5016129101/?gh_jid=5016129101&gh_src=insidefx",
+      "match_score": 76,
+      "match_level": "Moderate / stretch",
+      "status": "Availability unclear – indexed role page mentions relocation support, but live application state could not be independently confirmed.",
+      "deadline": null,
+      "checked_at": "2026-12-31T16:31:00+05:00",
+      "summary": "Risk and anti-fraud rules, suspicious-behaviour analysis, payment-risk data, KPI analysis and process improvement. Employer advert indexed recently says relocation support for employee and family.",
+      "eligibility": "Relevant banking risk and analytics background, but direct fraud/payment-risk experience is not established. Employer page search result confirms relocation support, not a specific work-visa promise.",
+      "gaps": [
+        "Direct fraud analytics, payment-fraud typologies and investigation casework are not evidenced.",
+        "Role page's live apply status and exact work-permit sponsorship need confirmation."
+      ],
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "unclear",
+        "evidence": "Full language clause not available in the retrieved employer page.",
+        "screening_result": "unverified"
+      },
+      "application_verification": {
+        "status": "unverified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://exness-careers.com/jobs/5016129101/?gh_jid=5016129101&gh_src=insidefx",
+        "application_host": "exness-careers.com",
+        "application_type": "Employer careers listing",
+        "checked_at": "2026-12-31T16:31:00+05:00",
+        "notes": "Search-indexed vacancy includes relocation-support wording; live application state not independently confirmed."
+      }
+    },
+    {
+      "id": "GCI-20261231-CANADA-TOPRATED-ASM",
+      "title": "Administrative Services Manager",
+      "employer": "Top Rated Staffing Ltd",
+      "country": "Canada",
+      "location": "Abbotsford, British Columbia",
+      "url": "https://bc.jobbank.gc.ca/jobsearch/jobposting/50487195",
+      "match_score": 67,
+      "match_level": "Stretch",
+      "status": "Availability unclear – LMIA requested listing surfaced but current acceptance and full language criteria not verified.",
+      "deadline": null,
+      "checked_at": "2026-12-31T16:31:00+05:00",
+      "summary": "Administrative-services leadership, department operations, records, finance/purchasing/HR support, staff hiring and training. Job Bank search result showed CAD 50.13/hour, 40 hours/week and LMIA requested.",
+      "eligibility": "LMIA application is pending, not approved. Posting is through a licensed third-party; employer and current availability require verification. Not counted as confirmed immigration-linked vacancy.",
+      "gaps": [
+        "Only 2–3 years of experience requested, likely below user's seniority.",
+        "Employer is a staffing intermediary; verify actual end employer and job duties.",
+        "Full advert language and outside-Canada application acceptance were not verified."
+      ],
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "unclear",
+        "evidence": "Full job posting could not be retrieved to verify language requirements.",
+        "screening_result": "unverified"
+      },
+      "application_verification": {
+        "status": "unverified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://bc.jobbank.gc.ca/jobsearch/jobposting/50487195",
+        "application_host": "bc.jobbank.gc.ca",
+        "application_type": "Job Bank listing",
+        "checked_at": "2026-12-31T16:31:00+05:00",
+        "notes": "Search index identifies LMIA requested; page could not be fully opened. Not counted among verified eligible roles."
+      }
+    },
+    {
+      "id": "GCI-20261231-CANADA-INSTITUTIONAL-MORTGAGE",
+      "title": "Finance and Credit Administrator",
+      "employer": "Institutional Mortgage Capital",
+      "country": "Canada",
+      "location": "Toronto, Ontario",
+      "url": "https://www.jobbank.gc.ca/jobsearch/jobpostingtfw/50595522",
+      "match_score": 61,
+      "match_level": "Stretch",
+      "status": "Availability unclear – LMIA requested listing surfaced; full advert and live status not verified.",
+      "deadline": null,
+      "checked_at": "2026-12-31T16:31:00+05:00",
+      "summary": "Credit-file review, financial-services administration, client financial records and trust/investment administration. Job Bank search result showed LMIA requested.",
+      "eligibility": "LMIA pending only; no confirmed approval or employer sponsorship commitment. Education and full language conditions require verification.",
+      "gaps": [
+        "Role includes trust accounting/investment administration not evidenced in CV.",
+        "Full language requirements and current application route could not be verified."
+      ],
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "unclear",
+        "evidence": "Full advert could not be retrieved.",
+        "screening_result": "unverified"
+      },
+      "application_verification": {
+        "status": "unverified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://www.jobbank.gc.ca/jobsearch/jobpostingtfw/50595522",
+        "application_host": "www.jobbank.gc.ca",
+        "application_type": "Job Bank listing",
+        "checked_at": "2026-12-31T16:31:00+05:00",
+        "notes": "Search index shows LMIA requested; full page not accessible during this check."
+      }
     }
   ],
   "immigration_watchlist": [
@@ -2388,11 +2651,41 @@
       "region": "Remote islands and overseas territories",
       "checked": "Tristan da Cunha, Saint Helena, Ascension Island, Falkland Islands, Pitcairn and selected Crown Dependencies",
       "result": "Ascension has an AIG Immigration and Police Administration Coordinator vacancy already present in the main report; employment eVisa is temporary, not PR. No suitable open vacancy was verified in Tristan da Cunha, Saint Helena, Falklands or Pitcairn."
+    },
+    {
+      "region": "Malta",
+      "checked": "Munich Re official careers, Rizzo Farrugia employer careers, Identità Single Permit, Jobsplus TCN hiring guidance",
+      "result": "Two current employer-hosted vacancies found: Munich Re Compliance Analyst (good fit, visa support not confirmed) and Rizzo Farrugia Compliance & AML Executive (moderate/stretch, deadline 31 Jan 2027). Malta's Single Permit requires employer-submitted application; it is not automatic sponsorship."
+    },
+    {
+      "region": "Cyprus",
+      "checked": "Exness official careers and HFM employer ATS",
+      "result": "Exness Risk Analyst advert surfaced with relocation support, but live apply status and visa sponsorship remain unverified. HFM IT Risk Officer and Onboardings Fraud Prevention Analyst links now report job posting unavailable; excluded."
+    },
+    {
+      "region": "Denmark",
+      "checked": "Saxo Bank official Workday vacancies, SIRI Fast-Track scheme and certified-company information",
+      "result": "Saxo Bank Credit, Liquidity & Capital Risk Specialist is currently indexed and explicitly welcomes international applicants; no role-specific sponsorship commitment found. Direct credit/liquidity experience is a gap. PwC/Danske older results were expired and excluded."
+    },
+    {
+      "region": "Baltic states",
+      "checked": "Swedbank official ESG Risk Expert listing",
+      "result": "Vacancy across Tallinn, Riga and Vilnius closes 3 Jan 2027 but requires English and one Baltic language, so excluded from eligible roles under user's English/Urdu-only rule."
+    },
+    {
+      "region": "Ascension Island / Tristan da Cunha",
+      "checked": "Ascension Island Government official Recruitee and Tristan da Cunha official jobs page",
+      "result": "Ascension Immigration and Police Administration Coordinator remains open on official application form and is a moderate transferable fit, subject to essential Class A driving licence; temporary single-status contract, not PR. Tristan da Cunha has no matching current suitable vacancy; last locum medical expression-of-interest closed 31 Dec 2026 and is not relevant to user's profile."
+    },
+    {
+      "region": "Canada",
+      "checked": "Job Bank LMIA requested searches, official IRCC RCIP/AIP pages and community portals",
+      "result": "Big Way Group Financial Manager remains a pending-LMIA lead, not approved sponsorship; role has financial-accounting/budget/payroll duties and is a stretch. Top Rated Staffing Administrative Services Manager and Institutional Mortgage Capital Finance & Credit Administrator surfaced but full adverts/live application/language requirements could not be verified, so placed in availability_unclear and not counted. RCIP/AIP require designated-employer offer and community/provincial endorsement; no new clearly matching RCIP offer with all conditions verified in this pass."
     }
   ],
   "search_depth": {
-    "targeted_query_and_source_checks": 35,
-    "second_pass": "Dedicated Canada immigration-first and small-jurisdiction pass completed",
-    "note": "The expanded research effort was at least twice the prior standard run; queries covered official employer portals, government immigration pages, designated-employer lists, direct ATS routes and language/work-authorisation checks. Additional Job Bank LMIA sweep identified a second currently open overseas-applicant vacancy: UNI-ONE FOOD GROUP Inc. Warehouse Operations Manager, Delta, LMIA requested."
+    "targeted_query_and_source_checks": 52,
+    "second_pass": "Expanded Canada immigration, Malta/Cyprus/Denmark/Baltics and remote-island second pass; direct employer pages and official immigration rules checked.",
+    "note": "Search expanded to 52 targeted query/source checks. Several tempting hits were deliberately excluded after direct-page verification: HFM Cyprus vacancies no longer available; PwC Malta and Danske Bank results expired; Swedbank requires a Baltic language; Tristan da Cunha has no current suitable vacancy."
   }
 }
