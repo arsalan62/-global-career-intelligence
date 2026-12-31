@@ -1,6 +1,6 @@
 {
   "report_date": "2026-12-31",
-  "generated_at": "2026-12-31T11:58:48+05:00",
+  "generated_at": "2026-12-31T12:02:55+05:00",
   "vacancies": [
     {
       "id": "GCI-20261227-KMBL-ORA",
@@ -1405,16 +1405,16 @@
       "title": "Financial Manager",
       "employer": "Big Way Group Inc.",
       "country": "Canada",
-      "location": "Surrey, British Columbia",
+      "location": "Richmond, British Columbia",
       "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50435180",
-      "summary": "Financial management role involving financial planning, budgeting, reporting and payroll/financial administration. Job Bank shows LMIA requested and says other candidates, with or without a valid Canadian work permit, may apply.",
+      "summary": "Financial Manager role involving financial operations, budgets, expenditure control, financial reports, financial-control systems, policies/procedures and payroll oversight. Job Bank #3689618 shows LMIA requested and accepts candidates with or without a valid Canadian work permit. Advertised until 5 Jan 2027.",
       "match_score": 58,
       "match_level": "Stretch",
       "fit_category": "Stretch",
       "status": "New – verified open",
-      "deadline": "2027-01-12",
-      "visa_status": "LMIA requested/pending, not approved. If ESDC issues a positive LMIA and the employer proceeds, an employer-specific work permit may be possible; this is not direct PR or confirmed sponsorship.",
-      "eligibility": "This is the only newly verified Canadian vacancy in the user's broad target families that explicitly shows an LMIA request and permits applications from candidates without a Canadian work permit.",
+      "deadline": "2027-01-05",
+      "visa_status": "LMIA requested/pending, not approved. If ESDC issues a positive LMIA and the employer proceeds, an employer-specific work permit may be possible. This is not direct PR.",
+      "eligibility": "Job Bank confirms LMIA is requested and applications are accepted from candidates without Canadian work permits. The user's banking operations, consumer finance, analytics and governance are transferable, but this role's core corporate budgeting, payroll and financial-management duties are not established.",
       "gaps": [
         "Direct corporate financial management, budgeting ownership, payroll administration and accounting/financial-statement responsibility are not established in the baseline CV.",
         "The user's banking operations, consumer finance, analytics and governance background is transferable but not a close match to the advert's core finance-controller duties."
@@ -1435,10 +1435,10 @@
         "source_url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50435180",
         "application_host": "jobbank.gc.ca",
         "application_type": "Government Job Bank vacancy with employer application instructions",
-        "checked_at": "2026-12-31T11:58:48+05:00",
-        "notes": "Current Job Bank listing checked 31 Dec 2026; status shows LMIA requested and applicants with or without Canadian work permits may apply. LMIA is pending, not approved. No jobseeker subscription or fee encountered."
+        "checked_at": "2026-12-31T12:02:55+05:00",
+        "notes": "Job Bank #3689618. Posted 6 Oct 2026; advertised until 5 Jan 2027. LMIA is requested and currently under review. Employer accepts other candidates with or without a valid Canadian work permit. No applicant subscription or fee encountered."
       },
-      "checked_at": "2026-12-31T11:58:48+05:00",
+      "checked_at": "2026-12-31T12:02:55+05:00",
       "application_status": "New"
     },
     {
@@ -1601,6 +1601,48 @@
         "notes": "Current local employment-centre listing and employer careers portal checked. Salary CAD 24.50/hour. Exact job detail page is not separately indexed on the employer site; search the exact title. No applicant fee encountered."
       },
       "checked_at": "2026-12-31T11:58:48+05:00",
+      "application_status": "New"
+    },
+    {
+      "id": "GCI-20261231-UNIONE-WOM",
+      "title": "Warehouse Operations Manager",
+      "employer": "UNI-ONE FOOD GROUP INC.",
+      "country": "Canada",
+      "location": "Delta, British Columbia",
+      "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50411447",
+      "summary": "Manage warehouse/facility operations, supervise and train staff, oversee maintenance and equipment, coordinate leasing and facilities activities, and manage the operating budget. Full-time permanent, CAD 50/hour, 40 hours/week; Job Bank shows LMIA requested and accepts candidates with or without a Canadian work permit.",
+      "match_score": 62,
+      "match_level": "Stretch",
+      "fit_category": "Stretch",
+      "status": "New – verified open",
+      "deadline": "2027-01-10",
+      "visa_status": "LMIA requested/pending, not approved. A positive LMIA and employer-specific work permit may be possible; no direct PR is attached.",
+      "eligibility": "Transferable leadership evidence includes 10 direct and 29 indirect reports, regional oversight across 109 branches, workforce planning, operational governance, performance reporting and process improvement. The job is a stretch because it is specifically warehouse/facilities management.",
+      "gaps": [
+        "Warehouse operations and logistics management are not established.",
+        "Facilities/property management, equipment maintenance, leasing, safety inspections and real-estate operations are not established.",
+        "No direct supply-chain or warehouse systems experience is evidenced."
+      ],
+      "cv_id": "GCI-CV-20261231-UNIONE-WOM",
+      "language_requirements": {
+        "languages": [
+          "English"
+        ],
+        "requirement_level": "mandatory",
+        "evidence": "English is listed as the language requirement in the Job Bank advert.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50411447",
+        "application_host": "jobbank.gc.ca",
+        "application_type": "Government Job Bank listing posted by an employer representative",
+        "checked_at": "2026-12-31T12:02:55+05:00",
+        "notes": "Job Bank #3687411. Posted 2 Oct 2026; advertised until 10 Jan 2027. LMIA requested and employer accepts candidates with or without a valid Canadian work permit. No subscription or fee encountered."
+      },
+      "checked_at": "2026-12-31T12:02:55+05:00",
       "application_status": "New"
     }
   ],
@@ -2118,7 +2160,7 @@
     }
   ],
   "cvs": [],
-  "notice": "Fresh 31 Dec 2026 run. Five newly verified vacancies appended: HFM Cyprus Commercial Operations Manager – Onboarding & Payments (employer-stated visa sponsorship/relocation), HFM Commercial Operations Manager – Affiliates (same sponsorship wording, stretch fit), Ascension Island Government Immigration and Police Administration Coordinator (Class A driving licence is essential), MCB Manager Overseas IT Compliance, and Standard Chartered Branch Operations Manager – Sialkot. One HSBC Luxembourg Regulatory Compliance Manager is separated in language_unclear because the full language section could not be retrieved. Canada immigration-first search did not yield a new, currently open vacancy that could be verified as a genuine match with an exact live employer application route; this is not evidence that Canada has no opportunities. RCIP transition and designated-employer constraints are summarised in the briefing. Older report entries remain carried forward pending a full revalidation sweep; do not interpret their prior checked_at as a fresh 31 Dec verification. No applications were submitted. Public cvs remains empty.\n\nIMMIGRATION-FIRST EXPANDED SECOND PASS (31 Dec 2026): At least 30 targeted source/query checks were completed, including Canadian LMIA/RCIP/AIP routes, smaller European labour markets and remote island territories. Ten new vacancies were added: payabl QA Monitoring & Testing Compliance Officer; payabl Junior Regulatory Compliance Officer; Exness Risk Analyst; Malta Credit Risk Data Analyst (Grow-Talent); Avarda Gdansk Credit Risk Management & Performance Analyst; Big Way Group Financial Manager (LMIA requested); BMO Branch Manager Moose Jaw (no sponsor evidence); BDO Jersey Manager Management Consulting (permit unverified); Algoma Technology Services Client Services Coordinator and McDougall Energy Revenue Support Coordinator (RCIP watchlist only). The Canadian RCIP leads are not confirmed immigration routes: 2027 community priorities are pending and recent TEER matching may prevent eligibility. The only new Canadian LMIA-pending role found that explicitly accepts applicants without a work permit is Big Way Group, but fit is stretch. New language-unclear roles are separately listed; mandatory foreign-language roles were excluded. Tristan da Cunha has no suitable current vacancy; Ascension's AIG role is temporary and not a PR route. HFM Cyprus listings now carry a sponsorship caveat because their advert also says applicants must already be legally authorised to work in the country. No applications submitted. Public cvs remains empty.",
+  "notice": "Fresh 31 Dec 2026 run. Five newly verified vacancies appended: HFM Cyprus Commercial Operations Manager – Onboarding & Payments (employer-stated visa sponsorship/relocation), HFM Commercial Operations Manager – Affiliates (same sponsorship wording, stretch fit), Ascension Island Government Immigration and Police Administration Coordinator (Class A driving licence is essential), MCB Manager Overseas IT Compliance, and Standard Chartered Branch Operations Manager – Sialkot. One HSBC Luxembourg Regulatory Compliance Manager is separated in language_unclear because the full language section could not be retrieved. Canada immigration-first search did not yield a new, currently open vacancy that could be verified as a genuine match with an exact live employer application route; this is not evidence that Canada has no opportunities. RCIP transition and designated-employer constraints are summarised in the briefing. Older report entries remain carried forward pending a full revalidation sweep; do not interpret their prior checked_at as a fresh 31 Dec verification. No applications were submitted. Public cvs remains empty.\n\nIMMIGRATION-FIRST EXPANDED SECOND PASS (31 Dec 2026): At least 30 targeted source/query checks were completed, including Canadian LMIA/RCIP/AIP routes, smaller European labour markets and remote island territories. Ten new vacancies were added: payabl QA Monitoring & Testing Compliance Officer; payabl Junior Regulatory Compliance Officer; Exness Risk Analyst; Malta Credit Risk Data Analyst (Grow-Talent); Avarda Gdansk Credit Risk Management & Performance Analyst; Big Way Group Financial Manager (LMIA requested); BMO Branch Manager Moose Jaw (no sponsor evidence); BDO Jersey Manager Management Consulting (permit unverified); Algoma Technology Services Client Services Coordinator and McDougall Energy Revenue Support Coordinator (RCIP watchlist only). The Canadian RCIP leads are not confirmed immigration routes: 2027 community priorities are pending and recent TEER matching may prevent eligibility. The only new Canadian LMIA-pending role found that explicitly accepts applicants without a work permit is Big Way Group, but fit is stretch. New language-unclear roles are separately listed; mandatory foreign-language roles were excluded. Tristan da Cunha has no suitable current vacancy; Ascension's AIG role is temporary and not a PR route. HFM Cyprus listings now carry a sponsorship caveat because their advert also says applicants must already be legally authorised to work in the country. No applications submitted. Public cvs remains empty.\n\nCANADA LMIA CORRECTION (31 Dec 2026): Big Way Group Financial Manager is in Richmond, BC (not Surrey), Job Bank #3689618, and is advertised until 5 Jan 2027 (not 12 Jan). A further current LMIA-requested role was found: UNI-ONE FOOD GROUP Inc. Warehouse Operations Manager in Delta, BC, advertised until 10 Jan 2027. Both accept applicants with or without a Canadian work permit; both LMIA applications are pending, and the warehouse role is a stretch because direct facilities/warehouse experience is not established.",
   "availability_unclear": [
     {
       "id": "GCI-20261230-MASHREQ-HCC",
@@ -2349,8 +2391,8 @@
     }
   ],
   "search_depth": {
-    "targeted_query_and_source_checks": 30,
+    "targeted_query_and_source_checks": 35,
     "second_pass": "Dedicated Canada immigration-first and small-jurisdiction pass completed",
-    "note": "The expanded research effort was at least twice the prior standard run; queries covered official employer portals, government immigration pages, designated-employer lists, direct ATS routes and language/work-authorisation checks."
+    "note": "The expanded research effort was at least twice the prior standard run; queries covered official employer portals, government immigration pages, designated-employer lists, direct ATS routes and language/work-authorisation checks. Additional Job Bank LMIA sweep identified a second currently open overseas-applicant vacancy: UNI-ONE FOOD GROUP Inc. Warehouse Operations Manager, Delta, LMIA requested."
   }
 }
