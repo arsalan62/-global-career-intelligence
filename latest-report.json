@@ -1,6 +1,6 @@
 {
   "report_date": "2026-12-31",
-  "generated_at": "2026-12-31T11:43:03+05:00",
+  "generated_at": "2026-12-31T11:58:48+05:00",
   "vacancies": [
     {
       "id": "GCI-20261227-KMBL-ORA",
@@ -1007,8 +1007,8 @@
       "status": "New",
       "checked_at": "2026-12-31T11:43:03+05:00",
       "deadline": null,
-      "visa_status": "Confirmed employer-stated visa sponsorship and relocation assistance; Cyprus work/residence permit still required and individual eligibility must be confirmed.",
-      "eligibility": "Employer-authorised HFM Zoho ATS posting dated 23 Dec 2026. English fluency is required. The advert lists related fintech/financial-services onboarding, payments or product-operations experience as an advantage and expressly advertises visa sponsorship and relocation assistance.",
+      "visa_status": "Unclear/contradictory — the advert lists visa sponsorship/relocation support but also states applicants must be eligible or already legally authorised to work in Cyprus. Obtain written confirmation that HFM will sponsor a Pakistani applicant for this specific role before applying.",
+      "eligibility": "Employer-authorised HFM Zoho ATS posting dated 23 Dec 2026. English fluency is required. The advert lists related fintech/financial-services onboarding, payments or product-operations experience as an advantage and expressly advertises visa sponsorship and relocation assistance. Sponsorship caveat: the same advert includes an existing-work-authorisation statement; do not assume visa sponsorship is available for this specific vacancy without written HR confirmation.",
       "gaps": [
         "Direct digital KYC/AML screening, payment gateway, FX/CFD and CRM workflow expertise is not fully evidenced.",
         "Jira, business requirements and UAT experience should be substantiated if present."
@@ -1030,7 +1030,7 @@
         "application_host": "hfeu.zohorecruit.eu",
         "application_type": "Employer-authorised HFM Zoho Recruit ATS",
         "checked_at": "2026-12-31T11:43:03+05:00",
-        "notes": "Exact employer ATS vacancy is live and provides a direct application path. No jobseeker subscription or applicant fee encountered."
+        "notes": "Exact employer ATS vacancy is live and provides a direct application path. No jobseeker subscription or applicant fee encountered. Important: advert contains conflicting work-authorisation wording (visa support listed, but applicants also said to need legal authorisation). Confirm role-specific sponsorship."
       },
       "application_status": "New"
     },
@@ -1048,8 +1048,8 @@
       "status": "New",
       "checked_at": "2026-12-31T11:43:03+05:00",
       "deadline": null,
-      "visa_status": "Employer advert states visa sponsorship and relocation assistance; Cyprus work/residence permit required. Confirm support for this exact role during recruitment.",
-      "eligibility": "Employer-hosted HFM vacancy opened 23 Dec 2026. English fluency required. The advert seeks affiliate/partner or commercial product operations experience; it lists relevant financial-services experience as an advantage.",
+      "visa_status": "Unclear/contradictory — the advert lists visa sponsorship/relocation support but also states applicants must be eligible or already legally authorised to work in Cyprus. Obtain written confirmation that HFM will sponsor a Pakistani applicant for this specific role before applying.",
+      "eligibility": "Employer-hosted HFM vacancy opened 23 Dec 2026. English fluency required. The advert seeks affiliate/partner or commercial product operations experience; it lists relevant financial-services experience as an advantage. Sponsorship caveat: the same advert includes an existing-work-authorisation statement; do not assume visa sponsorship is available for this specific vacancy without written HR confirmation.",
       "gaps": [
         "Affiliate/introducing-broker attribution, commissions/rebates and partner-platform workflows are not evidenced.",
         "CRM workflow and Jira/UAT experience are not established."
@@ -1071,7 +1071,7 @@
         "application_host": "positions.careers-hfm.com",
         "application_type": "Official HFM careers portal",
         "checked_at": "2026-12-31T11:43:03+05:00",
-        "notes": "Employer job page live; direct apply path present. No subscription or applicant fee encountered."
+        "notes": "Employer job page live; direct apply path present. No subscription or applicant fee encountered. Important: advert contains conflicting work-authorisation wording (visa support listed, but applicants also said to need legal authorisation). Confirm role-specific sponsorship."
       },
       "application_status": "New"
     },
@@ -1089,8 +1089,8 @@
       "status": "New",
       "checked_at": "2026-12-31T11:43:03+05:00",
       "deadline": null,
-      "visa_status": "Potential/conditional employer-supported relocation; the official recruitment portal advertises accommodation, travel and relocation benefits for Ascension roles generally, but the exact work-permit process and sponsorship terms need confirmation.",
-      "eligibility": "Current Ascension Island Government Recruitee application page, dated December 2026. Requires at least three years' office administration, customer-facing service, staff roster planning, records, budget awareness and a clean valid Class A driving licence. User's relevant management, customer operations, training, controls and reporting experience transfer; licence and public-sector/immigration experience need confirmation.",
+      "visa_status": "Temporary employer-linked employment eVisa is a credible route for a local AIG contract, subject to Administrator approval; this is not a PR or permanent-settlement pathway.",
+      "eligibility": "Current Ascension Island Government Recruitee application page, dated December 2026. Requires at least three years' office administration, customer-facing service, staff roster planning, records, budget awareness and a clean valid Class A driving licence. User's relevant management, customer operations, training, controls and reporting experience transfer; licence and public-sector/immigration experience need confirmation. Critical gate: current valid Class A driving licence is required; confirm the Pakistani licence category is accepted before applying.",
       "gaps": [
         "A valid Class A driving licence is an explicit essential requirement and is not evidenced in the CV.",
         "Immigration/border-control or police administration experience is not evidenced.",
@@ -1192,6 +1192,415 @@
         "checked_at": "2026-12-31T11:43:03+05:00",
         "notes": "Official employer vacancy and apply link live; closing date 3 Jan 2027; no subscription or applicant fee."
       },
+      "application_status": "New"
+    },
+    {
+      "id": "GCI-20261231-PAYABL-QA",
+      "title": "Quality Assurance – Monitoring & Testing Compliance Officer",
+      "employer": "payabl.",
+      "country": "Cyprus",
+      "location": "Limassol (on-site)",
+      "url": "https://jobs.workable.com/view/s18qSpPxYTxbm5gv6FpMF5/quality-assurance---monitoring-%26-testing-compliance-officer-in-limassol-at-payabl.",
+      "summary": "Perform compliance monitoring and testing, review control evidence, document exceptions and findings, support regulatory reviews and internal audit, and track remediation. The advert seeks 3+ years in compliance monitoring, QA, internal controls or audit within financial services.",
+      "match_score": 92,
+      "match_level": "Strong",
+      "fit_category": "Strong",
+      "status": "New – verified open",
+      "deadline": null,
+      "visa_status": "Potential/conditional employer sponsorship. payabl's official careers information says visa sponsorship and relocation support are available depending on the role; role-specific approval is not confirmed.",
+      "eligibility": "Strong alignment with HBL audit remediation, IT Audit Controls Committee, internal controls, regulatory compliance monitoring, LEX risk reduction, reporting and cross-functional remediation. Employer confirmation is needed that this specific vacancy is eligible for visa support.",
+      "gaps": [
+        "Hands-on compliance testing plans, sampling and audit-style working papers are not explicitly established in the baseline CV.",
+        "Direct payments/EMI, AML/CFT, CDD/EDD, transaction monitoring, sanctions and DORA experience are not established; do not claim these."
+      ],
+      "cv_id": "GCI-CV-20261231-PAYABL-QA",
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "none",
+        "evidence": "The full advert does not specify a language proficiency requirement or require a local language; it refers to written and verbal communication.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://jobs.workable.com/view/s18qSpPxYTxbm5gv6FpMF5/quality-assurance---monitoring-%26-testing-compliance-officer-in-limassol-at-payabl.",
+        "application_host": "jobs.workable.com",
+        "application_type": "Employer-authorised Workable vacancy and application page",
+        "checked_at": "2026-12-31T11:58:48+05:00",
+        "notes": "Current payabl Workable vacancy; employer careers page states visa sponsorship/relocation support may be available depending on role. Free application route; no jobseeker subscription or fee encountered."
+      },
+      "checked_at": "2026-12-31T11:58:48+05:00",
+      "application_status": "New"
+    },
+    {
+      "id": "GCI-20261231-PAYABL-JRCO",
+      "title": "Junior Regulatory Compliance Officer",
+      "employer": "payabl.",
+      "country": "Cyprus",
+      "location": "Limassol (hybrid)",
+      "url": "https://jobs.workable.com/view/8GEG8HcqfCbBWRuTRuRVV5/hybrid-junior-regulatory-compliance-officer-in-limassol-at-payabl.",
+      "summary": "Support compliance monitoring, regulatory documentation, policies and procedures, reporting, issue follow-up and regulatory change activity within a payment/e-money institution.",
+      "match_score": 86,
+      "match_level": "Strong (seniority mismatch)",
+      "fit_category": "Strong (seniority mismatch)",
+      "status": "New – verified open",
+      "deadline": null,
+      "visa_status": "Potential/conditional employer sponsorship. payabl states visa sponsorship and relocation support may be available depending on role; confirm this junior vacancy qualifies.",
+      "eligibility": "The user's banking compliance monitoring, governance, audit remediation, policy/control oversight and management reporting exceed the stated experience level. This could be an entry route to Cyprus if the user is comfortable accepting a junior title and compensation.",
+      "gaps": [
+        "The position is junior and may be substantially below the user's seniority and compensation level.",
+        "Cyprus payment-institution/e-money regulatory frameworks would need to be learned; direct CBC/PSD2/EMI experience is not established."
+      ],
+      "cv_id": "GCI-CV-20261231-PAYABL-JRCO",
+      "language_requirements": {
+        "languages": [
+          "English"
+        ],
+        "requirement_level": "mandatory",
+        "evidence": "The advert requires strong English communication; no additional local language is stated as mandatory.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://jobs.workable.com/view/8GEG8HcqfCbBWRuTRuRVV5/hybrid-junior-regulatory-compliance-officer-in-limassol-at-payabl.",
+        "application_host": "jobs.workable.com",
+        "application_type": "Employer-authorised Workable vacancy and application page",
+        "checked_at": "2026-12-31T11:58:48+05:00",
+        "notes": "Current Workable vacancy posted within the last week; direct employer-authorised application route. payabl's careers page says visa sponsorship/relocation may be available depending on role. No paywall encountered."
+      },
+      "checked_at": "2026-12-31T11:58:48+05:00",
+      "application_status": "New"
+    },
+    {
+      "id": "GCI-20261231-EXNESS-RA",
+      "title": "Risk Analyst",
+      "employer": "Exness",
+      "country": "Cyprus",
+      "location": "Limassol",
+      "url": "https://exness-careers.com",
+      "summary": "Analyse risk and potentially fraudulent behaviour, investigate patterns across payments and customer activity, improve risk controls and produce analytical insights for operational decision-making.",
+      "match_score": 84,
+      "match_level": "Strong",
+      "fit_category": "Strong",
+      "status": "New – verified open",
+      "deadline": null,
+      "visa_status": "Employer-stated relocation and visa support. The advert describes relocation assistance including visas and legal support; approval remains subject to Cyprus immigration authorities.",
+      "eligibility": "The advert accepts 2–4 years in risk, fraud, payments or analytical roles. The user's banking risk governance, technology/operational controls, audit remediation, consumer finance analytics and SQL/Power BI/Python experience are transferable.",
+      "gaps": [
+        "Direct fraud analytics, payment-fraud typologies and suspicious-activity investigations are not established.",
+        "The role is an individual-contributor analyst position and may be below the user's current seniority."
+      ],
+      "cv_id": "GCI-CV-20261231-EXNESS-RA",
+      "language_requirements": {
+        "languages": [
+          "English"
+        ],
+        "requirement_level": "mandatory",
+        "evidence": "English is required for business communication; no other language is stated as mandatory.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://exness-careers.com",
+        "application_host": "exness-careers.com",
+        "application_type": "Official employer careers page with embedded ATS application",
+        "checked_at": "2026-12-31T11:58:48+05:00",
+        "notes": "Official Exness careers page lists the live Risk Analyst vacancy and relocation support including visa/legal assistance. The application control is embedded; exact ATS URL was not exposed in the page crawl, so use the employer careers page and search the exact title. No paywall encountered."
+      },
+      "checked_at": "2026-12-31T11:58:48+05:00",
+      "application_status": "New"
+    },
+    {
+      "id": "GCI-20261231-GROWTALENT-MALTA-DA",
+      "title": "Data Analyst – Credit Risk / Financial Analytics",
+      "employer": "Grow-Talent (client: confidential banking and credit institution)",
+      "country": "Malta",
+      "location": "Malta (on-site)",
+      "url": "https://careers-page.com/grow-talentcom/job/Y6773985",
+      "summary": "Analyse credit-risk and financial data, develop reporting and dashboards, support business decision-making and work with Excel, SQL and analytical tools. Recruiter states visa sponsorship and relocation support are available.",
+      "match_score": 89,
+      "match_level": "Strong",
+      "fit_category": "Strong",
+      "status": "New – verified open",
+      "deadline": null,
+      "visa_status": "Recruiter-stated visa sponsorship and relocation support. The client employer is not named; Malta Single Permit remains an employer-led approval process.",
+      "eligibility": "Strong alignment with HBL consumer-finance operations, business analytics, MIS/KPIs, Power BI, Cognos, Excel, Python and SQL. The advert requires fluent English; German is an advantage rather than a requirement.",
+      "gaps": [
+        "The client employer is confidential until recruiter engagement.",
+        "A formal quantitative degree is described as ideal/preferred; the user's BA is Business Administration and MBA is HR, not a quantitative degree.",
+        "Direct credit-risk modelling/IFRS9 ownership is not established."
+      ],
+      "cv_id": "GCI-CV-20261231-MT-DA",
+      "language_requirements": {
+        "languages": [
+          "English",
+          "German"
+        ],
+        "requirement_level": "mandatory",
+        "evidence": "Fluent English is required; German is described as an advantage/preferred, not mandatory.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://careers-page.com/grow-talentcom/job/Y6773985",
+        "application_host": "careers-page.com",
+        "application_type": "Recruiter-authorised vacancy page and application form",
+        "checked_at": "2026-12-31T11:58:48+05:00",
+        "notes": "Current Grow-Talent vacancy with an active application form. Recruiter explicitly advertises visa sponsorship and relocation support. Client identity is withheld at this stage; no applicant subscription or fee encountered."
+      },
+      "checked_at": "2026-12-31T11:58:48+05:00",
+      "application_status": "New"
+    },
+    {
+      "id": "GCI-20261231-AVARDA-CRPA-GDANSK",
+      "title": "Credit Risk Management & Performance Analyst",
+      "employer": "Avarda",
+      "country": "Poland",
+      "location": "Gdańsk",
+      "url": "https://career.avardagroup.com/jobs/8486020-credit-risk-management-performance-analyst",
+      "summary": "Analyse credit-risk and portfolio performance, work with large datasets and SQL, produce performance insights and support consumer-finance risk decisions. The application form explicitly asks whether the candidate needs employer sponsorship.",
+      "match_score": 76,
+      "match_level": "Moderate",
+      "fit_category": "Moderate",
+      "status": "New – verified open",
+      "deadline": null,
+      "visa_status": "Potential/conditional. The official application form allows applicants to state that they require employer sponsorship, but this does not confirm that Avarda will sponsor this particular hire.",
+      "eligibility": "Relevant consumer-finance and banking operations experience, business analytics, reporting, SQL and Python provide transferable alignment. English professional proficiency is required.",
+      "gaps": [
+        "The advert prefers a quantitative degree; the user's BA is Business Administration and MBA is HR.",
+        "Advanced SQL, portfolio analytics and hands-on credit-risk modelling are not fully evidenced.",
+        "IFRS 9, PD/LGD/EAD and specialist credit-risk modelling should not be claimed unless separately evidenced."
+      ],
+      "cv_id": "GCI-CV-20261231-AVARDA-CRPA",
+      "language_requirements": {
+        "languages": [
+          "English"
+        ],
+        "requirement_level": "mandatory",
+        "evidence": "Professional English proficiency is explicitly required; no local language is stated as mandatory.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://career.avardagroup.com/jobs/8486020-credit-risk-management-performance-analyst",
+        "application_host": "career.avardagroup.com",
+        "application_type": "Official Avarda careers portal and application form",
+        "checked_at": "2026-12-31T11:58:48+05:00",
+        "notes": "Exact employer vacancy and application form verified. The form asks whether employer sponsorship is required and permits that answer; no subscription or fee encountered. Sponsorship is not promised."
+      },
+      "checked_at": "2026-12-31T11:58:48+05:00",
+      "application_status": "New"
+    },
+    {
+      "id": "GCI-20261231-BIGWAY-FM",
+      "title": "Financial Manager",
+      "employer": "Big Way Group Inc.",
+      "country": "Canada",
+      "location": "Surrey, British Columbia",
+      "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50435180",
+      "summary": "Financial management role involving financial planning, budgeting, reporting and payroll/financial administration. Job Bank shows LMIA requested and says other candidates, with or without a valid Canadian work permit, may apply.",
+      "match_score": 58,
+      "match_level": "Stretch",
+      "fit_category": "Stretch",
+      "status": "New – verified open",
+      "deadline": "2027-01-12",
+      "visa_status": "LMIA requested/pending, not approved. If ESDC issues a positive LMIA and the employer proceeds, an employer-specific work permit may be possible; this is not direct PR or confirmed sponsorship.",
+      "eligibility": "This is the only newly verified Canadian vacancy in the user's broad target families that explicitly shows an LMIA request and permits applications from candidates without a Canadian work permit.",
+      "gaps": [
+        "Direct corporate financial management, budgeting ownership, payroll administration and accounting/financial-statement responsibility are not established in the baseline CV.",
+        "The user's banking operations, consumer finance, analytics and governance background is transferable but not a close match to the advert's core finance-controller duties."
+      ],
+      "cv_id": "GCI-CV-20261231-BIGWAY-FM",
+      "language_requirements": {
+        "languages": [
+          "English"
+        ],
+        "requirement_level": "mandatory",
+        "evidence": "English is required in the Job Bank advertisement.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50435180",
+        "application_host": "jobbank.gc.ca",
+        "application_type": "Government Job Bank vacancy with employer application instructions",
+        "checked_at": "2026-12-31T11:58:48+05:00",
+        "notes": "Current Job Bank listing checked 31 Dec 2026; status shows LMIA requested and applicants with or without Canadian work permits may apply. LMIA is pending, not approved. No jobseeker subscription or fee encountered."
+      },
+      "checked_at": "2026-12-31T11:58:48+05:00",
+      "application_status": "New"
+    },
+    {
+      "id": "GCI-20261231-BMO-BRANCH-MOOSEJAW",
+      "title": "Branch Manager",
+      "employer": "BMO",
+      "country": "Canada",
+      "location": "Moose Jaw, Saskatchewan",
+      "url": "https://jobs.bmo.com/ca/en/job/BOMOGLOBALR260034391EXTERNALENCA/Branch-Manager",
+      "summary": "Lead branch sales, customer experience, operational performance, team development, compliance and business growth. Salary range reported as CAD 65,000–130,000; application deadline 24 Jan 2027.",
+      "match_score": 93,
+      "match_level": "Strong",
+      "fit_category": "Strong",
+      "status": "New – verified open",
+      "deadline": "2027-01-24",
+      "visa_status": "No employer sponsorship, LMIA or designated-employer immigration support was verified. BMO was not found on the Moose Jaw RCIP designated-employer list; a SINP or LMIA route would require separate employer agreement.",
+      "eligibility": "Strong transferable match to 12+ years in banking, regional oversight across 109 branches, consumer finance leadership, 10 direct/29 indirect reports, KPIs, customer/business performance, controls and staff development.",
+      "gaps": [
+        "Canadian retail-banking products, provincial regulatory context and BMO-specific branch operating model.",
+        "Direct branch P&L and full branch cash/operations ownership should not be overstated.",
+        "No job-linked immigration support is stated."
+      ],
+      "cv_id": "GCI-CV-20261231-BMO-BM",
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "none",
+        "evidence": "The full advert does not state a specific language proficiency requirement.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://jobs.bmo.com/ca/en/job/BOMOGLOBALR260034391EXTERNALENCA/Branch-Manager",
+        "application_host": "jobs.bmo.com",
+        "application_type": "Official BMO careers portal",
+        "checked_at": "2026-12-31T11:58:48+05:00",
+        "notes": "Current direct employer vacancy page and deadline verified. No applicant subscription or fee encountered; no sponsorship statement found."
+      },
+      "checked_at": "2026-12-31T11:58:48+05:00",
+      "application_status": "New"
+    },
+    {
+      "id": "GCI-20261231-BDO-JERSEY-MC",
+      "title": "Manager – Management Consulting",
+      "employer": "BDO Jersey",
+      "country": "Jersey (Crown Dependency)",
+      "location": "Jersey",
+      "url": "https://careers.c5alliance.com/en/postings/ac8070c1-7524-494b-8cd6-284f15e18c4c",
+      "summary": "Management consulting role covering business transformation, process improvement, risk, data/privacy and client delivery. Jersey Government listing says five-year residency is not required; employer work-permit sponsorship is not stated.",
+      "match_score": 65,
+      "match_level": "Stretch",
+      "fit_category": "Stretch",
+      "status": "New – verified open",
+      "deadline": "2027-01-08",
+      "visa_status": "Unclear/unverified. The listing's 'five-year residency not required' wording is not the same as immigration work authorisation. No explicit employer work-permit commitment was found; BDO would need to confirm and obtain any required permit.",
+      "eligibility": "Transferable strengths include banking governance, technology risk, audit remediation, cross-functional transformation, stakeholder management, analytics and management reporting.",
+      "gaps": [
+        "The advert requests 5+ years of consulting experience; external consulting engagements are not established.",
+        "Privacy, data protection and GDPR subject-matter expertise are not established.",
+        "No work-permit sponsorship confirmation."
+      ],
+      "cv_id": "GCI-CV-20261231-BDO-JERSEY-MC",
+      "language_requirements": {
+        "languages": [
+          "English"
+        ],
+        "requirement_level": "mandatory",
+        "evidence": "English is required for client-facing consulting work; no other language is stated as mandatory.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://careers.c5alliance.com/en/postings/ac8070c1-7524-494b-8cd6-284f15e18c4c",
+        "application_host": "careers.c5alliance.com",
+        "application_type": "Employer-authorised recruitment/ATS portal",
+        "checked_at": "2026-12-31T11:58:48+05:00",
+        "notes": "Employer ATS vacancy page is live and free to apply. Government job board deadline is 8 Jan 2027; use this earlier date. No subscription or fee encountered."
+      },
+      "checked_at": "2026-12-31T11:58:48+05:00",
+      "application_status": "New"
+    },
+    {
+      "id": "GCI-20261231-ATS-CLIENT-SERVICES",
+      "title": "Client Services Coordinator",
+      "employer": "Algoma Technology Services",
+      "country": "Canada",
+      "location": "Sault Ste. Marie, Ontario",
+      "url": "https://saultcareercentre.ca/job/client-services-coordinator-algoma-technology-services/",
+      "summary": "Coordinate client-service operations, reporting, presentations, onboarding material, client communications, follow-up and process improvements. Full-time permanent; closes 7 Jan 2027. Employer appears on the Sault Ste. Marie RCIP designated-employer list; the vacancy is classified by the local employment board as NOC 13100 Administrative Officers (TEER 3).",
+      "match_score": 90,
+      "match_level": "Strong",
+      "fit_category": "Strong",
+      "status": "New – verified open",
+      "deadline": "2027-01-07",
+      "visa_status": "RCIP watchlist only, not confirmed sponsorship. Employer designation is verified, but 2027 community priority sectors/occupations and employer willingness to recommend this specific vacancy are not confirmed. Under current RCIP rules, a TEER 3 offer requires recent qualifying TEER 2–4 work experience; the user's current CV appears managerial/professional (likely TEER 0/1), so eligibility is doubtful unless a formal NOC assessment shows otherwise.",
+      "eligibility": "Strong role fit through business administration, client/stakeholder management, analytics, executive reporting, operational coordination, presentation development, technology governance and process improvement. Application is by employer email via a public employment-centre listing.",
+      "gaps": [
+        "The user's recent work-experience TEER category must be formally assessed; current CV does not establish the TEER 2–4 experience needed for a TEER 3 offer under current RCIP criteria.",
+        "Employer must confirm its designated sector and whether it will support a 2027 RCIP recommendation for this job.",
+        "Salary is not stated in the advert."
+      ],
+      "cv_id": "GCI-CV-20261231-ATS-CSC",
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "none",
+        "evidence": "The advert requires strong written and verbal communication but does not name a language or require a local language.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://saultcareercentre.ca/job/client-services-coordinator-algoma-technology-services/",
+        "application_host": "saultcareercentre.ca",
+        "application_type": "Public employment-centre vacancy listing; application by employer email",
+        "checked_at": "2026-12-31T11:58:48+05:00",
+        "notes": "Current public vacancy listing, deadline 7 Jan 2027; employer appears on the official Sault RCIP designated-employer list. No subscription or fee encountered. RCIP eligibility is conditional, not promised."
+      },
+      "checked_at": "2026-12-31T11:58:48+05:00",
+      "application_status": "New"
+    },
+    {
+      "id": "GCI-20261231-MCDOUGALL-REVENUE",
+      "title": "Revenue Support Coordinator",
+      "employer": "McDougall Energy",
+      "country": "Canada",
+      "location": "Sault Ste. Marie, Ontario",
+      "url": "https://www.mcdougallenergy.com/careers",
+      "summary": "Support revenue/pricing data, reporting, billing and reconciliation workflows, data quality, cross-functional coordination and process improvement. Full-time permanent; listed salary CAD 24.50/hour. Employer appears on the Sault Ste. Marie RCIP designated-employer list; local employment board maps the role to NOC 13100 Administrative Officers (TEER 3).",
+      "match_score": 82,
+      "match_level": "Moderate",
+      "fit_category": "Moderate",
+      "status": "New – verified open",
+      "deadline": null,
+      "visa_status": "RCIP watchlist only, not confirmed sponsorship. Employer designation is verified, but the 2027 priority sector/occupation and employer willingness to recommend this specific role are not confirmed. Current RCIP TEER rules for a TEER 3 offer require recent TEER 2–4 experience, which the user's current CV does not establish.",
+      "eligibility": "Transferable strengths include analytics, MIS, KPI reporting, data accuracy, operational controls, consumer-finance operations, stakeholder coordination and process improvement. Apply through the employer's careers portal and search the exact title.",
+      "gaps": [
+        "Direct energy pricing, ERP pricing tools, fuel/propane revenue processes and billing administration are not established.",
+        "Recent TEER 2–4 work experience for a TEER 3 RCIP offer is not demonstrated.",
+        "Employer sector allocation and willingness to support RCIP must be confirmed."
+      ],
+      "cv_id": "GCI-CV-20261231-MCDOUGALL-RSC",
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "none",
+        "evidence": "The advert does not specify a language proficiency requirement or require a local language.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://www.mcdougallenergy.com/careers",
+        "application_host": "mcdougallenergy.com",
+        "application_type": "Employer careers portal",
+        "checked_at": "2026-12-31T11:58:48+05:00",
+        "notes": "Current local employment-centre listing and employer careers portal checked. Salary CAD 24.50/hour. Exact job detail page is not separately indexed on the employer site; search the exact title. No applicant fee encountered."
+      },
+      "checked_at": "2026-12-31T11:58:48+05:00",
       "application_status": "New"
     }
   ],
@@ -1374,6 +1783,142 @@
         "checked_at": "2026-12-31T11:43:03+05:00",
         "notes": "Official listing surfaced with live Apply Now and 8 Jan 2027 deadline, but full advert text could not be retrieved; do not count as eligible until language criteria are checked."
       }
+    },
+    {
+      "id": "GCI-20261231-JERSEY-RISK-FINTECH",
+      "title": "Manager – Risk, Regulation & FinTech (relocation/permit available)",
+      "employer": "Confidential client via Firstcall Recruitment",
+      "country": "Jersey (Crown Dependency)",
+      "location": "Jersey",
+      "url": "https://jobs.guernseypress.com/moreinfo/20641596/",
+      "status": "Open – recruiter listing checked",
+      "deadline": null,
+      "match_score": 73,
+      "match_level": "Moderate",
+      "summary": "Risk, regulatory change and FinTech compliance management; recruiter advertises relocation/permit availability.",
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "unclear",
+        "evidence": "The full recruiter advert does not specify whether English alone is sufficient or whether another local language is required; verify language before applying.",
+        "screening_result": "unverified"
+      },
+      "visa_status": "Potential/conditional – recruiter explicitly states permit available; employer and permit eligibility must be confirmed.",
+      "eligibility": "Transferable banking risk, governance, technology risk, audit remediation and compliance experience. Direct AML/KYC/CDD and Jersey regulatory experience are not established.",
+      "gaps": [
+        "Direct AML/KYC/CDD/financial-crime framework experience.",
+        "Jersey regulatory/FinTech rulebook knowledge and professional qualifications are not established."
+      ],
+      "checked_at": "2026-12-31T11:58:48+05:00",
+      "warning": "Verify language requirement and work-permit sponsorship before applying."
+    },
+    {
+      "id": "GCI-20261231-GUERNSEY-COMPLIANCE",
+      "title": "Compliance Manager – relocation & work-permit support available",
+      "employer": "Confidential client via Blink Recruitment",
+      "country": "Guernsey (Crown Dependency)",
+      "location": "Guernsey",
+      "url": "https://www.spotajob.com/jobs/compliance-manager-guernsey-relocation-work-permit-support-available/e1c093df-f3ea-49e3-814b-cf21ffec2487",
+      "status": "Open – recruiter listing checked",
+      "deadline": null,
+      "match_score": 64,
+      "match_level": "Stretch",
+      "summary": "Compliance management in a regulated Guernsey environment; recruiter advertises relocation and work-permit support.",
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "unclear",
+        "evidence": "The recruiter advert does not clearly state whether English alone is sufficient; verify language before applying.",
+        "screening_result": "unverified"
+      },
+      "visa_status": "Potential/conditional – recruiter states work-permit support is available; client employer and role-specific sponsorship need confirmation.",
+      "eligibility": "Transferable financial-services compliance, governance, audit remediation, internal controls and stakeholder management.",
+      "gaps": [
+        "GFSC regulatory framework and local fiduciary/insurance compliance experience are not established.",
+        "ICA Diploma or equivalent compliance qualification is requested/expected and is not held."
+      ],
+      "checked_at": "2026-12-31T11:58:48+05:00",
+      "warning": "Verify language, ICA qualification flexibility and the employer's permit commitment before applying."
+    },
+    {
+      "id": "GCI-20261231-AVARDA-SCA-RIGA",
+      "title": "Senior Commercial Analyst",
+      "employer": "Avarda",
+      "country": "Latvia",
+      "location": "Riga",
+      "url": "https://career.avardagroup.com/jobs/8522169-senior-commercial-analyst",
+      "status": "Open – employer careers page checked",
+      "deadline": null,
+      "match_score": 75,
+      "match_level": "Moderate",
+      "summary": "Commercial performance analytics, SQL/Python, reporting and business intelligence in consumer finance.",
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "unclear",
+        "evidence": "The advert does not specify a language proficiency requirement; English is the advert language only. Verify the working-language requirement before applying.",
+        "screening_result": "unverified"
+      },
+      "visa_status": "Unclear/unverified – no role-specific sponsorship commitment found.",
+      "eligibility": "Relevant analytics, reporting, consumer-finance and stakeholder experience; quantitative-degree and advanced SQL requirements may be gaps.",
+      "gaps": [
+        "Quantitative degree is preferred/requested; user's qualifications are Business Administration and HR.",
+        "Advanced SQL/Python and commercial analytics depth should be evidenced."
+      ],
+      "checked_at": "2026-12-31T11:58:48+05:00",
+      "warning": "Verify language and work authorisation/sponsorship before applying."
+    },
+    {
+      "id": "GCI-20261231-AVARDA-SCA-TALLINN",
+      "title": "Senior Commercial Analyst",
+      "employer": "Avarda",
+      "country": "Estonia",
+      "location": "Tallinn",
+      "url": "https://career.avardagroup.com/jobs/8521163-senior-commercial-analyst",
+      "status": "Open – employer careers page checked",
+      "deadline": null,
+      "match_score": 75,
+      "match_level": "Moderate",
+      "summary": "Commercial performance analytics, SQL/Python, reporting and business intelligence in consumer finance.",
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "unclear",
+        "evidence": "The advert does not specify a language proficiency requirement; English is the advert language only. Verify the working-language requirement before applying.",
+        "screening_result": "unverified"
+      },
+      "visa_status": "Unclear/unverified – no role-specific sponsorship commitment found.",
+      "eligibility": "Relevant analytics, reporting, consumer-finance and stakeholder experience; quantitative-degree and advanced SQL requirements may be gaps.",
+      "gaps": [
+        "Quantitative degree is preferred/requested; user's qualifications are Business Administration and HR.",
+        "Advanced SQL/Python and commercial analytics depth should be evidenced."
+      ],
+      "checked_at": "2026-12-31T11:58:48+05:00",
+      "warning": "Verify language and work authorisation/sponsorship before applying."
+    },
+    {
+      "id": "GCI-20261231-TRU-MEMBER-ENDERBY",
+      "title": "Member Advisor",
+      "employer": "Tru Cooperative Bank",
+      "country": "Canada",
+      "location": "Enderby, British Columbia",
+      "url": "https://fa-eomj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/3979",
+      "status": "Open – official employer portal checked",
+      "deadline": "2027-01-02",
+      "match_score": 82,
+      "match_level": "Moderate",
+      "summary": "Full-time permanent member-advisory/customer service role; salary CAD 46,900–50,200. Employer is designated under North Okanagan-Shuswap RCIP, but this role likely falls under a secondary NOC and the 2027 community criteria are pending.",
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "unclear",
+        "evidence": "The full advert does not state a language requirement; verify the working-language requirement before applying.",
+        "screening_result": "unverified"
+      },
+      "visa_status": "Conditional RCIP watchlist only. Employer designation is verified, but the likely NOC is not confirmed as a priority NOC, secondary-NOC recommendations are limited, and current TEER experience rules may not fit the user's recent managerial/professional experience.",
+      "eligibility": "Banking, consumer finance, customer service, financial products and stakeholder experience transfer well; role is materially below the user's current seniority.",
+      "gaps": [
+        "Confirm exact NOC/TEER and whether employer will request a secondary-NOC recommendation.",
+        "Under current rules a TEER 3/4 job offer requires recent TEER 2–4 work experience; user's recent CV appears TEER 0/1.",
+        "2027 RCIP priorities and intake dates are not yet published."
+      ],
+      "checked_at": "2026-12-31T11:58:48+05:00",
+      "warning": "Verify language, NOC/TEER and employer's written willingness to support the 2027 RCIP before applying."
     }
   ],
   "language_excluded": [
@@ -1411,6 +1956,42 @@
         "Danish"
       ],
       "requirement_level": "mandatory"
+    },
+    {
+      "id": "GCI-EXCL-20261231-DESJARDINS",
+      "title": "Advisory Agent – Desjardins",
+      "employer": "Desjardins",
+      "country": "Canada",
+      "reason": "French and English proficiency are explicitly mandatory; French is not evidenced for the user.",
+      "url": null,
+      "checked_at": "2026-12-31T11:58:48+05:00"
+    },
+    {
+      "id": "GCI-EXCL-20261231-F24-QUANT",
+      "title": "Quantitative Risk Analyst",
+      "employer": "Freedom24",
+      "country": "Cyprus",
+      "reason": "Russian is explicitly required; not evidenced for the user.",
+      "url": null,
+      "checked_at": "2026-12-31T11:58:48+05:00"
+    },
+    {
+      "id": "GCI-EXCL-20261231-F24-CUST",
+      "title": "Customer Support Officer",
+      "employer": "Freedom24",
+      "country": "Cyprus",
+      "reason": "German is explicitly required; not evidenced for the user.",
+      "url": null,
+      "checked_at": "2026-12-31T11:58:48+05:00"
+    },
+    {
+      "id": "GCI-EXCL-20261231-LIBERTEX-ASSIST",
+      "title": "Assistant Regulatory Compliance Officer / Head of Depositary",
+      "employer": "Libertex",
+      "country": "Cyprus",
+      "reason": "Greek is mandatory and the advert requires a CySEC Advanced Certificate and Cyprus Bar membership; not evidenced.",
+      "url": null,
+      "checked_at": "2026-12-31T11:58:48+05:00"
     }
   ],
   "upcoming": [
@@ -1486,10 +2067,58 @@
       "pathway": "Domestic employment",
       "type": "Not applicable",
       "assessment": "No immigration permission required for Pakistan-based roles; remote role must still permit Pakistan-based work."
+    },
+    {
+      "country": "Canada",
+      "pathway": "LMIA-supported employer-specific work permit",
+      "type": "Job-linked",
+      "assessment": "Big Way Group's Financial Manager vacancy shows LMIA requested and permits applicants without a Canadian work permit. LMIA is pending, not approved; a positive LMIA and employer-specific work permit would be required. It is not direct PR."
+    },
+    {
+      "country": "Canada",
+      "pathway": "Rural Community Immigration Pilot (permanent programme transition)",
+      "type": "Job-linked PR pathway",
+      "assessment": "The permanent RCIP programme opens 1 Jan 2027, but local 2027 priorities/intakes were not yet published at this check. Designated-employer status alone is insufficient. The user's recent NOC/TEER experience must match the offered job; under current rules a TEER 3/4 offer requires recent TEER 2–4 experience. Several Sault/North Okanagan vacancies are watchlist leads only, not confirmed eligible routes."
+    },
+    {
+      "country": "Malta",
+      "pathway": "Single Permit for third-country nationals",
+      "type": "Employer-sponsored work/residence",
+      "assessment": "Grow-Talent advertises visa sponsorship and relocation for the Data Analyst role. Employer must submit the Single Permit application and obtain approval; client is confidential. This is not an automatic permanent-residence route."
+    },
+    {
+      "country": "Cyprus",
+      "pathway": "Employer-supported work/residence permit",
+      "type": "Employer-sponsored work/residence",
+      "assessment": "Exness explicitly advertises relocation support including visas and legal assistance for its Risk Analyst vacancy. payabl states visa sponsorship and relocation support may be available depending on the role; obtain written confirmation for the specific vacancy. Work/residence approval is not PR."
+    },
+    {
+      "country": "Poland",
+      "pathway": "Employer-supported national work permit / possible EU Blue Card if eligible",
+      "type": "Potential job-linked work route",
+      "assessment": "Avarda's application form asks whether the applicant requires employer sponsorship and allows that answer, but the employer has not promised sponsorship. Work permit and salary/qualification thresholds must be confirmed; no PR guarantee."
+    },
+    {
+      "country": "Jersey and Guernsey",
+      "pathway": "Employer-led work permit / local employment permission",
+      "type": "Potential job-linked work route",
+      "assessment": "Firstcall and Blink recruiter adverts state permit/work-permit support is available for specific risk/compliance roles. These are Crown Dependencies, not EU member states; confirm language, employer identity, permit eligibility and contract terms. No settlement guarantee."
+    },
+    {
+      "country": "Ascension Island",
+      "pathway": "Employment eVisa for local contract with Ascension Island Government",
+      "type": "Temporary employer-linked permission",
+      "assessment": "AIG is an eligible local employer for employment eVisa purposes. This is a fixed-term expatriate work route, not a permanent-residence pathway; the role requires a valid Class A driving licence and employer/Administrator approval."
+    },
+    {
+      "country": "Canada",
+      "pathway": "Express Entry / Federal Skilled Worker",
+      "type": "Independent skilled migration",
+      "assessment": "Separate from job sponsorship. User would need a current language test (IELTS results are valid for two years), an ECA for foreign qualifications and a CRS/FSW eligibility calculation. No guarantee of invitation or PR."
     }
   ],
   "cvs": [],
-  "notice": "Fresh 31 Dec 2026 run. Five newly verified vacancies appended: HFM Cyprus Commercial Operations Manager – Onboarding & Payments (employer-stated visa sponsorship/relocation), HFM Commercial Operations Manager – Affiliates (same sponsorship wording, stretch fit), Ascension Island Government Immigration and Police Administration Coordinator (Class A driving licence is essential), MCB Manager Overseas IT Compliance, and Standard Chartered Branch Operations Manager – Sialkot. One HSBC Luxembourg Regulatory Compliance Manager is separated in language_unclear because the full language section could not be retrieved. Canada immigration-first search did not yield a new, currently open vacancy that could be verified as a genuine match with an exact live employer application route; this is not evidence that Canada has no opportunities. RCIP transition and designated-employer constraints are summarised in the briefing. Older report entries remain carried forward pending a full revalidation sweep; do not interpret their prior checked_at as a fresh 31 Dec verification. No applications were submitted. Public cvs remains empty.",
+  "notice": "Fresh 31 Dec 2026 run. Five newly verified vacancies appended: HFM Cyprus Commercial Operations Manager – Onboarding & Payments (employer-stated visa sponsorship/relocation), HFM Commercial Operations Manager – Affiliates (same sponsorship wording, stretch fit), Ascension Island Government Immigration and Police Administration Coordinator (Class A driving licence is essential), MCB Manager Overseas IT Compliance, and Standard Chartered Branch Operations Manager – Sialkot. One HSBC Luxembourg Regulatory Compliance Manager is separated in language_unclear because the full language section could not be retrieved. Canada immigration-first search did not yield a new, currently open vacancy that could be verified as a genuine match with an exact live employer application route; this is not evidence that Canada has no opportunities. RCIP transition and designated-employer constraints are summarised in the briefing. Older report entries remain carried forward pending a full revalidation sweep; do not interpret their prior checked_at as a fresh 31 Dec verification. No applications were submitted. Public cvs remains empty.\n\nIMMIGRATION-FIRST EXPANDED SECOND PASS (31 Dec 2026): At least 30 targeted source/query checks were completed, including Canadian LMIA/RCIP/AIP routes, smaller European labour markets and remote island territories. Ten new vacancies were added: payabl QA Monitoring & Testing Compliance Officer; payabl Junior Regulatory Compliance Officer; Exness Risk Analyst; Malta Credit Risk Data Analyst (Grow-Talent); Avarda Gdansk Credit Risk Management & Performance Analyst; Big Way Group Financial Manager (LMIA requested); BMO Branch Manager Moose Jaw (no sponsor evidence); BDO Jersey Manager Management Consulting (permit unverified); Algoma Technology Services Client Services Coordinator and McDougall Energy Revenue Support Coordinator (RCIP watchlist only). The Canadian RCIP leads are not confirmed immigration routes: 2027 community priorities are pending and recent TEER matching may prevent eligibility. The only new Canadian LMIA-pending role found that explicitly accepts applicants without a work permit is Big Way Group, but fit is stretch. New language-unclear roles are separately listed; mandatory foreign-language roles were excluded. Tristan da Cunha has no suitable current vacancy; Ascension's AIG role is temporary and not a PR route. HFM Cyprus listings now carry a sponsorship caveat because their advert also says applicants must already be legally authorised to work in the country. No applications submitted. Public cvs remains empty.",
   "availability_unclear": [
     {
       "id": "GCI-20261230-MASHREQ-HCC",
@@ -1565,6 +2194,163 @@
         "notes": "Employer ATS page indexed in current search; application acceptance not independently confirmed."
       },
       "warning": "Do not count as eligible without confirming that the employer will accept transferable workforce-planning experience in place of the stated contact-centre WFM tenure."
+    },
+    {
+      "id": "GCI-20261231-SCOTIA-FA-SSM",
+      "title": "Financial Advisor – Sault Ste. Marie – Business Banking Centre",
+      "employer": "Scotiabank",
+      "country": "Canada",
+      "location": "Location conflict: listing title says Sault Ste. Marie; individual advert metadata says North York",
+      "url": "https://jobs.scotiabank.com/go/Retail-Banking-Jobs/2298217/",
+      "match_score": 82,
+      "match_level": "Moderate / strong",
+      "status": "Location unclear – not counted as an Sault RCIP vacancy",
+      "deadline": null,
+      "checked_at": "2026-12-31T11:58:48+05:00",
+      "summary": "Financial-advisor role with banking, lending, relationship and investment-product responsibilities. The employer is on the Sault Ste. Marie designated-employer list, but the individual job page's location field says North York, contradicting the title/search listing.",
+      "eligibility": "Could be relevant if the position is genuinely in Sault Ste. Marie and the employer is willing to support a 2027 RCIP recommendation. The individual page currently points to North York, so do not rely on a rural pathway until HR confirms.",
+      "gaps": [
+        "Location discrepancy must be resolved.",
+        "Canadian mutual-funds licence and CIFP Diploma are required; the user's Pakistan IFMP certificate may not be accepted as equivalent.",
+        "2027 RCIP sector/occupation rules and employer recommendation are not confirmed."
+      ],
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "none",
+        "evidence": "The job advert does not state a specific language proficiency requirement.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "unverified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://jobs.scotiabank.com/go/Retail-Banking-Jobs/2298217/",
+        "application_host": "jobs.scotiabank.com",
+        "application_type": "Official Scotiabank careers search page",
+        "checked_at": "2026-12-31T11:58:48+05:00",
+        "notes": "Employer careers search listing and direct detail page were compared; direct detail page says North York while listing title says Sault Ste. Marie. Confirm location before applying."
+      }
+    },
+    {
+      "id": "GCI-20261231-FREEDOM24-RM",
+      "title": "Relationship Manager",
+      "employer": "Freedom24",
+      "country": "Cyprus",
+      "location": "Limassol",
+      "url": "https://apply.workable.com/freedomfinanceeu/j/8FED8D0C2C/",
+      "match_score": 79,
+      "match_level": "Moderate",
+      "status": "Availability unclear – direct Workable page returns not found",
+      "deadline": null,
+      "checked_at": "2026-12-31T11:58:48+05:00",
+      "summary": "Recent listing described relationship management in financial services and English-language client engagement. Employer's general Cyprus benefits information refers to visa support and relocation, but the specific application link no longer resolves.",
+      "eligibility": "Banking, relationship management, financial-product distribution and consultative-selling experience are relevant; direct brokerage/trading-instrument knowledge is a gap.",
+      "gaps": [
+        "Direct brokerage/investment trading products and European client network are not established.",
+        "The exact job application page is not currently resolving; do not treat as open."
+      ],
+      "language_requirements": {
+        "languages": [
+          "English"
+        ],
+        "requirement_level": "mandatory",
+        "evidence": "The recent listing specifies English; no additional language was established as mandatory.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "unverified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://apply.workable.com/freedomfinanceeu/j/8FED8D0C2C/",
+        "application_host": "apply.workable.com",
+        "application_type": "Employer-authorised Workable ATS (currently not resolving)",
+        "checked_at": "2026-12-31T11:58:48+05:00",
+        "notes": "Direct URL returned not found during this check; vacancy not counted as verified open."
+      }
+    },
+    {
+      "id": "GCI-20261231-FREEDOM24-AML",
+      "title": "AML Officer",
+      "employer": "Freedom24",
+      "country": "Cyprus",
+      "location": "Limassol",
+      "url": "https://apply.workable.com/freedomfinanceeu/j/83E4D7A0B9/",
+      "match_score": 65,
+      "match_level": "Stretch",
+      "status": "Availability unclear – likely expired; not counted as open",
+      "deadline": "2026-12-18 (estimated from 45-day posting window; verify with employer)",
+      "checked_at": "2026-12-31T11:58:48+05:00",
+      "summary": "AML/CFT, KYC/CDD, source-of-funds and transaction-monitoring role. English required; Greek/Russian described as advantageous in the listing.",
+      "eligibility": "Banking compliance monitoring, operational controls and audit remediation transfer, but direct AML/CFT, KYC/CDD and suspicious-activity work are not established.",
+      "gaps": [
+        "Hands-on AML/CFT, KYC/CDD, source-of-funds and transaction monitoring are not evidenced.",
+        "The posting's stated 45-day window appears to have elapsed; current acceptance is not verified."
+      ],
+      "language_requirements": {
+        "languages": [
+          "English",
+          "Greek",
+          "Russian"
+        ],
+        "requirement_level": "mandatory",
+        "evidence": "English is required; Greek/Russian were described as advantages, not mandatory.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "unverified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://apply.workable.com/freedomfinanceeu/j/83E4D7A0B9/",
+        "application_host": "apply.workable.com",
+        "application_type": "Employer-authorised Workable ATS (current status not confirmed)",
+        "checked_at": "2026-12-31T11:58:48+05:00",
+        "notes": "Direct page did not provide a readable active application state; posting window may have expired. Not counted as open."
+      }
     }
-  ]
+  ],
+  "immigration_watchlist": [
+    {
+      "id": "GCI-WATCH-20261231-ATS",
+      "vacancy_id": "GCI-20261231-ATS-CLIENT-SERVICES",
+      "pathway": "RCIP 2027",
+      "status": "Conditional / not confirmed",
+      "reason": "Employer is designated and NOC 13100 is relevant to the community's earlier priority list, but 2027 priorities and sector eligibility are pending; current CV does not establish the TEER 2–4 experience required for a TEER 3 offer under current rules."
+    },
+    {
+      "id": "GCI-WATCH-20261231-MCDOUGALL",
+      "vacancy_id": "GCI-20261231-MCDOUGALL-REVENUE",
+      "pathway": "RCIP 2027",
+      "status": "Conditional / not confirmed",
+      "reason": "Employer is designated; job is mapped to NOC 13100 TEER 3. Confirm the employer's selected sector, 2027 community criteria and recent TEER work-experience requirement."
+    },
+    {
+      "id": "GCI-WATCH-20261231-TRU",
+      "vacancy_id": "GCI-20261231-TRU-MEMBER-ENDERBY",
+      "pathway": "RCIP 2027 secondary-NOC possibility",
+      "status": "Conditional / not confirmed",
+      "reason": "Tru is a designated employer in North Okanagan-Shuswap, but Business/Finance is not a priority sector under the earlier guide; secondary-NOC allocations are limited and the user's recent TEER 2–4 experience is not established."
+    }
+  ],
+  "country_coverage": [
+    {
+      "region": "Canada",
+      "checked": "Official Job Bank, RCIP community pages and designated-employer lists, AIP information and employer career portals",
+      "result": "One current LMIA-requested vacancy accepting applicants without Canadian work permits (Big Way Group; weak fit). Two Sault designated-employer roles and one Enderby role are RCIP watchlist leads only; 2027 criteria are pending and TEER/sector issues remain. BMO Moose Jaw is a strong job fit but no immigration support was found."
+    },
+    {
+      "region": "Small European markets",
+      "checked": "Malta, Cyprus, Poland, Estonia, Latvia, Jersey and Guernsey employer portals/recruiters and work-permit information",
+      "result": "New verified opportunities include payabl compliance roles, Exness Risk Analyst, Malta Credit Risk Data Analyst and Avarda Gdansk Credit Risk Analyst. Sponsorship ranges from employer-stated to conditional; local-language-unclear roles are separated."
+    },
+    {
+      "region": "Remote islands and overseas territories",
+      "checked": "Tristan da Cunha, Saint Helena, Ascension Island, Falkland Islands, Pitcairn and selected Crown Dependencies",
+      "result": "Ascension has an AIG Immigration and Police Administration Coordinator vacancy already present in the main report; employment eVisa is temporary, not PR. No suitable open vacancy was verified in Tristan da Cunha, Saint Helena, Falklands or Pitcairn."
+    }
+  ],
+  "search_depth": {
+    "targeted_query_and_source_checks": 30,
+    "second_pass": "Dedicated Canada immigration-first and small-jurisdiction pass completed",
+    "note": "The expanded research effort was at least twice the prior standard run; queries covered official employer portals, government immigration pages, designated-employer lists, direct ATS routes and language/work-authorisation checks."
+  }
 }
