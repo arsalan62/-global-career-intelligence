@@ -1,6 +1,6 @@
 {
-  "report_date": "2026-12-30",
-  "generated_at": "2026-12-30T11:37:10+05:00",
+  "report_date": "2026-12-31",
+  "generated_at": "2026-12-31T11:43:03+05:00",
   "vacancies": [
     {
       "id": "GCI-20261227-KMBL-ORA",
@@ -992,6 +992,207 @@
       },
       "checked_at": "2026-12-30T11:37:10+05:00",
       "application_status": "New"
+    },
+    {
+      "id": "GCI-20261231-HFM-COMOPS-ONBOARD",
+      "title": "Commercial Operations Manager, Onboarding & Payments",
+      "employer": "HFM",
+      "country": "Cyprus",
+      "location": "Larnaca",
+      "url": "https://hfeu.zohorecruit.eu/jobs/careers/50710000035103450/Commercial-Operations-Manager-Onboarding-Payments?source=CareerSite",
+      "summary": "Owns client onboarding, verification, activation and funding journeys; tracks conversion, approval time, backlogs and payment success; coordinates product, payments, back office and compliance; leads UAT, SOPs and process improvement.",
+      "match_score": 82,
+      "match_level": "Strong / moderate",
+      "fit_category": "Strong / moderate",
+      "status": "New",
+      "checked_at": "2026-12-31T11:43:03+05:00",
+      "deadline": null,
+      "visa_status": "Confirmed employer-stated visa sponsorship and relocation assistance; Cyprus work/residence permit still required and individual eligibility must be confirmed.",
+      "eligibility": "Employer-authorised HFM Zoho ATS posting dated 23 Dec 2026. English fluency is required. The advert lists related fintech/financial-services onboarding, payments or product-operations experience as an advantage and expressly advertises visa sponsorship and relocation assistance.",
+      "gaps": [
+        "Direct digital KYC/AML screening, payment gateway, FX/CFD and CRM workflow expertise is not fully evidenced.",
+        "Jira, business requirements and UAT experience should be substantiated if present."
+      ],
+      "cv_id": "GCI-CV-HFM-COMOPS-ONBOARD",
+      "language_requirements": {
+        "languages": [
+          "English"
+        ],
+        "requirement_level": "mandatory",
+        "evidence": "The advert requires fluency in English; no other language is stated as mandatory.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://hfeu.zohorecruit.eu/jobs/careers/50710000035103450/Commercial-Operations-Manager-Onboarding-Payments?source=CareerSite",
+        "application_host": "hfeu.zohorecruit.eu",
+        "application_type": "Employer-authorised HFM Zoho Recruit ATS",
+        "checked_at": "2026-12-31T11:43:03+05:00",
+        "notes": "Exact employer ATS vacancy is live and provides a direct application path. No jobseeker subscription or applicant fee encountered."
+      },
+      "application_status": "New"
+    },
+    {
+      "id": "GCI-20261231-HFM-COMOPS-AFFILIATES",
+      "title": "Commercial Operations Manager, Affiliates",
+      "employer": "HFM",
+      "country": "Cyprus",
+      "location": "Larnaca",
+      "url": "https://positions.careers-hfm.com/jobs/Careers/50710000035103415/Commercial-Operations-Manager-Affiliates",
+      "summary": "Partner onboarding and affiliate operations, performance reporting, commission discrepancy resolution, operational requirements, dashboards, product launches, training and process improvement.",
+      "match_score": 72,
+      "match_level": "Moderate / stretch",
+      "fit_category": "Moderate / stretch",
+      "status": "New",
+      "checked_at": "2026-12-31T11:43:03+05:00",
+      "deadline": null,
+      "visa_status": "Employer advert states visa sponsorship and relocation assistance; Cyprus work/residence permit required. Confirm support for this exact role during recruitment.",
+      "eligibility": "Employer-hosted HFM vacancy opened 23 Dec 2026. English fluency required. The advert seeks affiliate/partner or commercial product operations experience; it lists relevant financial-services experience as an advantage.",
+      "gaps": [
+        "Affiliate/introducing-broker attribution, commissions/rebates and partner-platform workflows are not evidenced.",
+        "CRM workflow and Jira/UAT experience are not established."
+      ],
+      "cv_id": "GCI-CV-HFM-COMOPS-AFFILIATES",
+      "language_requirements": {
+        "languages": [
+          "English"
+        ],
+        "requirement_level": "mandatory",
+        "evidence": "The advert requires fluency in English; no other language is stated as mandatory.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://positions.careers-hfm.com/jobs/Careers/50710000035103415/Commercial-Operations-Manager-Affiliates",
+        "application_host": "positions.careers-hfm.com",
+        "application_type": "Official HFM careers portal",
+        "checked_at": "2026-12-31T11:43:03+05:00",
+        "notes": "Employer job page live; direct apply path present. No subscription or applicant fee encountered."
+      },
+      "application_status": "New"
+    },
+    {
+      "id": "GCI-20261231-AIG-IMM-ADMIN-COORD",
+      "title": "Immigration and Police Administration Coordinator",
+      "employer": "Ascension Island Government",
+      "country": "Saint Helena, Ascension and Tristan da Cunha",
+      "location": "Georgetown, Ascension Island",
+      "url": "https://ascensionisland.recruitee.com/o/immigration-and-police-administration-coordinator/c/new",
+      "summary": "Public-service administration, immigration case records, duty-roster planning, staff onboarding/training, overtime cost monitoring, risk assessments, SOPs and public-facing service support.",
+      "match_score": 75,
+      "match_level": "Moderate",
+      "fit_category": "Moderate",
+      "status": "New",
+      "checked_at": "2026-12-31T11:43:03+05:00",
+      "deadline": null,
+      "visa_status": "Potential/conditional employer-supported relocation; the official recruitment portal advertises accommodation, travel and relocation benefits for Ascension roles generally, but the exact work-permit process and sponsorship terms need confirmation.",
+      "eligibility": "Current Ascension Island Government Recruitee application page, dated December 2026. Requires at least three years' office administration, customer-facing service, staff roster planning, records, budget awareness and a clean valid Class A driving licence. User's relevant management, customer operations, training, controls and reporting experience transfer; licence and public-sector/immigration experience need confirmation.",
+      "gaps": [
+        "A valid Class A driving licence is an explicit essential requirement and is not evidenced in the CV.",
+        "Immigration/border-control or police administration experience is not evidenced.",
+        "Salary is £15,137 per year; assess cost-of-living and contract terms before applying."
+      ],
+      "cv_id": "GCI-CV-AIG-IMM-ADMIN-COORD",
+      "language_requirements": {
+        "languages": [
+          "English"
+        ],
+        "requirement_level": "none",
+        "evidence": "The role requires English-language literacy/communication and does not state any other language as mandatory.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://ascensionisland.recruitee.com/o/immigration-and-police-administration-coordinator/c/new",
+        "application_host": "ascensionisland.recruitee.com",
+        "application_type": "Official Ascension Island Government Recruitee application portal",
+        "checked_at": "2026-12-31T11:43:03+05:00",
+        "notes": "Exact application form is live. No paid subscription or applicant fee. Portal includes mandatory driving-licence and medical-clearance questions."
+      },
+      "application_status": "New"
+    },
+    {
+      "id": "GCI-20261231-MCB-MOITC",
+      "title": "Manager Overseas IT Compliance",
+      "employer": "MCB Bank Limited",
+      "country": "Pakistan",
+      "location": "Lahore",
+      "url": "https://mcb.rozee.pk/jobs/detail/jid/2029638",
+      "summary": "Overseas IT compliance, SBP and host-country regulatory tracking, audit remediation, compliance KPI consolidation, policy and audit repositories, team leadership and senior-management reporting.",
+      "match_score": 91,
+      "match_level": "Strong",
+      "fit_category": "Strong",
+      "status": "New",
+      "checked_at": "2026-12-31T11:43:03+05:00",
+      "deadline": "2027-01-23",
+      "visa_status": "Not applicable – Pakistan-based role",
+      "eligibility": "MCB-authorised recruitment listing posted 22 Dec 2026; four years' minimum experience. Responsibilities align closely with user's IT governance, LEX risk reduction, audit burndown, controls, reporting and stakeholder leadership.",
+      "gaps": [
+        "Overseas host-country IT compliance exposure and any specific certification requirements should be checked against the full advert."
+      ],
+      "cv_id": "GCI-CV-MCB-MOITC",
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "none",
+        "evidence": "The reviewed vacancy text does not state any additional language requirement.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://mcb.rozee.pk/jobs/detail/jid/2029638",
+        "application_host": "mcb.rozee.pk",
+        "application_type": "MCB employer-authorised recruitment portal",
+        "checked_at": "2026-12-31T11:43:03+05:00",
+        "notes": "Exact employer recruitment listing is live with an apply action; no subscription or applicant fee encountered."
+      },
+      "application_status": "New"
+    },
+    {
+      "id": "GCI-20261231-SCB-BOM-SIALKOT",
+      "title": "Branch Operations Manager – Sialkot (Req 66156)",
+      "employer": "Standard Chartered Bank",
+      "country": "Pakistan",
+      "location": "Sialkot",
+      "url": "https://jobs.standardchartered.com/job/Branch-Operations-Manager-Sialkot/66156-en_GB/",
+      "summary": "Branch operations, customer service, transaction processing, operational risk and controls, CDD/AML, workflow/resource allocation and team coaching.",
+      "match_score": 85,
+      "match_level": "Strong / moderate",
+      "fit_category": "Strong / moderate",
+      "status": "New",
+      "checked_at": "2026-12-31T11:43:03+05:00",
+      "deadline": "2027-01-03",
+      "visa_status": "Not applicable – Pakistan-based role",
+      "eligibility": "Official Standard Chartered careers posting, 21 Dec 2026 to 3 Jan 2027. Direct fit with regional banking operations, customer service, team leadership, compliance and control experience. Cash, cheque, clearing, FX and daily reconciliation operations are specifically requested and not all are evidenced.",
+      "gaps": [
+        "Direct cash management, cheque/clearing and branch reconciliations need substantiation.",
+        "Local branch operational processes and AML/CDD practical experience should be detailed only if accurate."
+      ],
+      "cv_id": "GCI-CV-SCB-BOM-SIALKOT",
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "none",
+        "evidence": "The full advert does not state a non-English/Urdu language requirement.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://jobs.standardchartered.com/job/Branch-Operations-Manager-Sialkot/66156-en_GB/",
+        "application_host": "jobs.standardchartered.com",
+        "application_type": "Official Standard Chartered careers ATS",
+        "checked_at": "2026-12-31T11:43:03+05:00",
+        "notes": "Official employer vacancy and apply link live; closing date 3 Jan 2027; no subscription or applicant fee."
+      },
+      "application_status": "New"
     }
   ],
   "language_unclear": [
@@ -1137,6 +1338,42 @@
         "checked_at": "2026-12-29T12:23:30+05:00",
         "notes": "Official form URL retained; full job description and language criteria not readable in this run."
       }
+    },
+    {
+      "id": "GCI-20261231-HSBC-RCM-UNCLEAR",
+      "title": "Regulatory Compliance Manager (Job 70688)",
+      "employer": "HSBC Investment Funds (Luxembourg) S.A.",
+      "country": "Luxembourg",
+      "location": "Luxembourg City",
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612809205-regulatory-compliance-manager-luxembourg-letzebuerg-luxembourg?domain=hsbc.com",
+      "match_score": 78,
+      "match_level": "Moderate / strong",
+      "deadline": "2027-01-08",
+      "status": "Unverified – verify language and sponsorship before applying",
+      "checked_at": "2026-12-31T11:43:03+05:00",
+      "summary": "Regulatory compliance for a Luxembourg UCITS/AIFM business; cross-border fund-management compliance. Salary listed EUR 87,200–110,000.",
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "unclear",
+        "evidence": "The official posting details were indexed but the complete job description and language section could not be retrieved in readable form. No language requirement can be safely inferred.",
+        "screening_result": "unverified"
+      },
+      "visa_status": "Unclear/unverified – no role-specific third-country sponsorship statement found; Luxembourg work authorisation would be required.",
+      "eligibility": "Official HSBC posting dated 15 Dec 2026, deadline 8 Jan 2027. The full role and language requirements need direct verification.",
+      "gaps": [
+        "Specific Luxembourg UCITS/AIFM and investment-fund regulatory expertise may be required.",
+        "Language requirement and employer sponsorship need confirmation."
+      ],
+      "application_verification": {
+        "status": "unverified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://portal.careers.hsbc.com/careers/job/563774612809205-regulatory-compliance-manager-luxembourg-letzebuerg-luxembourg?domain=hsbc.com",
+        "application_host": "portal.careers.hsbc.com",
+        "application_type": "Official HSBC careers portal",
+        "checked_at": "2026-12-31T11:43:03+05:00",
+        "notes": "Official listing surfaced with live Apply Now and 8 Jan 2027 deadline, but full advert text could not be retrieved; do not count as eligible until language criteria are checked."
+      }
     }
   ],
   "language_excluded": [
@@ -1252,7 +1489,7 @@
     }
   ],
   "cvs": [],
-  "notice": "Public report contains no CVs or personal contact details. Ten newly verified open vacancies were added this run; previously open roles were deduplicated and retained where current employer/ATS evidence was found. Four roles with unresolved language criteria are kept in language_unclear and are not counted as eligible vacancies. Three roles with mandatory non-English/non-Urdu language requirements were excluded. The Steno Diabetes Center Greenland role is correctly treated as preferred-language only, not a Danish-language hard exclusion. No applications were submitted. The PWA's current UI may not render the new language_unclear/upcoming arrays until its display code is updated; these arrays are present in this public JSON. Updated 30 Dec 2026: seven newly verified roles added after an expanded second-pass sweep of customer experience, contact centre, workforce management, general operations, NBP and MCB employer-authorised portals. Two Mashreq customer-experience roles are shown separately in availability_unclear due to uncertain application status and/or explicit contact-centre experience gaps. IFC Country & Operations Analyst closes 30 Dec 2026 at 11:59pm UTC. Public cvs remains empty.",
+  "notice": "Fresh 31 Dec 2026 run. Five newly verified vacancies appended: HFM Cyprus Commercial Operations Manager – Onboarding & Payments (employer-stated visa sponsorship/relocation), HFM Commercial Operations Manager – Affiliates (same sponsorship wording, stretch fit), Ascension Island Government Immigration and Police Administration Coordinator (Class A driving licence is essential), MCB Manager Overseas IT Compliance, and Standard Chartered Branch Operations Manager – Sialkot. One HSBC Luxembourg Regulatory Compliance Manager is separated in language_unclear because the full language section could not be retrieved. Canada immigration-first search did not yield a new, currently open vacancy that could be verified as a genuine match with an exact live employer application route; this is not evidence that Canada has no opportunities. RCIP transition and designated-employer constraints are summarised in the briefing. Older report entries remain carried forward pending a full revalidation sweep; do not interpret their prior checked_at as a fresh 31 Dec verification. No applications were submitted. Public cvs remains empty.",
   "availability_unclear": [
     {
       "id": "GCI-20261230-MASHREQ-HCC",
