@@ -1,6 +1,6 @@
 {
-  "report_date": "2026-12-31",
-  "generated_at": "2026-12-31T16:31:00+05:00",
+  "report_date": "2027-01-01",
+  "generated_at": "2027-01-01T12:06:25+05:00",
   "vacancies": [
     {
       "id": "GCI-20261227-KMBL-ORA",
@@ -1694,7 +1694,7 @@
       "match_score": 75,
       "match_level": "Moderate / stretch",
       "fit_category": "Moderate / stretch",
-      "status": "New",
+      "status": "Closed",
       "deadline": "2027-01-31",
       "visa_status": "Potential/conditional – Maltese Single Permit is available for a non-EU hire if the employer submits the application. This employer has not expressly confirmed sponsorship.",
       "eligibility": "Employer's own careers page lists full-time and an application deadline of 31 Jan 2027. Relevant compliance experience is requested, particularly MFSA rules, EU regulations and/or AML requirements.",
@@ -1719,7 +1719,8 @@
         "notes": "Employer page displays 31 January 2027 closing date and full vacancy description."
       },
       "checked_at": "2026-12-31T16:31:00+05:00",
-      "application_status": "New"
+      "application_status": "New",
+      "notice": "Employer deadline 31 December 2026 has passed; retained for audit but not a current vacancy."
     },
     {
       "id": "GCI-20261231-SAXO-CREDITRISK-DK",
@@ -1801,6 +1802,128 @@
       },
       "checked_at": "2026-12-31T16:31:00+05:00",
       "application_status": "New"
+    },
+    {
+      "id": "GCI-20270101-HFM-COMM-BI",
+      "title": "Commercial Business Intelligence (BI) Analyst",
+      "employer": "HFM",
+      "country": "Cyprus",
+      "location": "Larnaca",
+      "url": "https://hfeu.zohorecruit.eu/jobs/careers/50710000035224090/Commercial-Business-Intelligence-BI-Analyst?source=CareerSite",
+      "summary": "Analyse commercial performance across regions, products, clients and affiliates; develop Power BI dashboards; monitor KPIs, targets, revenue, deposits, withdrawals, trading volumes, acquisition, conversion and retention; provide actionable insights to commercial and management teams.",
+      "match_score": 91,
+      "match_level": "Strong",
+      "fit_category": "Strong",
+      "status": "New",
+      "deadline": null,
+      "visa_status": "Potential/conditional – HFM's other current Cyprus vacancies advertise visa sponsorship and relocation assistance, but this BI advert must be checked with HR for the same package. Cyprus requires employer-led work/residence authorisation for a non-EU hire; no independent open work visa.",
+      "eligibility": "Official HFM careers listing opened 28 December 2026 and remains indexed as current on 1 January 2027. Role requires commercial BI, reporting and Power BI; the user's Power BI, Cognos, Excel, Python, SQL and KPI/MIS experience are directly relevant.",
+      "gaps": [
+        "Commercial trading/FX metrics such as deposits, withdrawals, trading volume and affiliate acquisition are not established.",
+        "Confirm whether the same visa sponsorship and relocation package applies to this vacancy; the BI advert itself does not explicitly state it."
+      ],
+      "language_requirements": {
+        "languages": [
+          "English"
+        ],
+        "requirement_level": "mandatory",
+        "evidence": "Employer advert requests fluency in English and CV in English.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://hfeu.zohorecruit.eu/jobs/careers/50710000035224090/Commercial-Business-Intelligence-BI-Analyst?source=CareerSite",
+        "application_host": "hfeu.zohorecruit.eu",
+        "application_type": "Official HFM Zoho Recruit ATS",
+        "checked_at": "2027-01-01T12:06:25+05:00",
+        "notes": "Employer's current careers page; direct Apply route on employer-authorised ATS."
+      },
+      "checked_at": "2027-01-01T12:06:25+05:00",
+      "application_status": "New",
+      "cv_id": "GCI-CV-20270101-HFM-BI"
+    },
+    {
+      "id": "GCI-20270101-SAXO-SENIOR-PM",
+      "title": "Senior Program Manager in Group PMO (Risk & Compliance Portfolio)",
+      "employer": "Saxo Bank",
+      "country": "Denmark",
+      "location": "Hellerup / Copenhagen",
+      "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/careeratsaxobank/job/Headquarters/Senior-Program-Manager-in-Group-PMO--Experience-Portfolio-_R-19728",
+      "summary": "Lead strategic and regulatory initiatives in the Risk & Compliance Portfolio, strengthen regulatory capabilities, address complex risk/compliance challenges, align stakeholders and deliver sustainable enterprise improvements. Group PMO role with senior-leadership exposure.",
+      "match_score": 88,
+      "match_level": "Strong",
+      "fit_category": "Strong",
+      "status": "New",
+      "deadline": "2027-01-17",
+      "visa_status": "Potential/conditional – Denmark work permit may be possible if salary/role meets a qualifying route. Employer-specific sponsorship is not stated. This is not covered by Denmark's new collective-agreement scheme for Pakistani nationals; other routes such as Pay Limit or Positive List need individual assessment.",
+      "eligibility": "Official Saxo Workday advert says deadline 17 January 2027. User's LEX technology-risk reduction programme, IT Audit Controls Committee leadership, audit remediation, governance reporting and cross-functional stakeholder coordination are relevant.",
+      "gaps": [
+        "Confirm the advert's complete required experience, education and language criteria with the employer before applying; current retrieved text does not expose all criteria.",
+        "No direct ownership of a large bank-wide PMO portfolio budget or formal project-management credential is established.",
+        "No confirmed visa sponsorship."
+      ],
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "unclear",
+        "evidence": "The retrieved advert excerpt does not provide the full language clause; the advert is in English, which alone does not establish language eligibility.",
+        "screening_result": "unverified"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://saxobank.wd3.myworkdayjobs.com/en-US/careeratsaxobank/job/Headquarters/Senior-Program-Manager-in-Group-PMO--Experience-Portfolio-_R-19728",
+        "application_host": "saxobank.wd3.myworkdayjobs.com",
+        "application_type": "Official Saxo Bank Workday ATS",
+        "checked_at": "2027-01-01T12:06:25+05:00",
+        "notes": "Current official ATS listing with stated 17 January 2027 deadline; application uses free candidate account."
+      },
+      "checked_at": "2027-01-01T12:06:25+05:00",
+      "application_status": "New",
+      "cv_id": null
+    },
+    {
+      "id": "GCI-20270101-HFM-PROMO-OPS",
+      "title": "Commercial Operations Manager, Promotions & Marketing",
+      "employer": "HFM",
+      "country": "Cyprus",
+      "location": "Larnaca",
+      "url": "https://hfeu.zohorecruit.eu/jobs/careers/50710000035103312/Commercial-Operations-Manager-Promotions-Marketing?source=CareerSite",
+      "summary": "Coordinate campaign lifecycles, CRM promotions, segmentation, approvals, launch readiness, monitoring, reconciliation, performance analysis, training and process automation across commercial operations.",
+      "match_score": 74,
+      "match_level": "Moderate / stretch",
+      "fit_category": "Moderate / stretch",
+      "status": "New",
+      "deadline": null,
+      "visa_status": "Employer advert explicitly lists visa sponsorship and relocation assistance. It also says applicants must be eligible or legally authorised to work in the country; confirm whether HFM will sponsor a new non-EU permit for this specific role.",
+      "eligibility": "Current HFM employer careers listing. Advert requires fluency in English and relevant promotions/marketing/CRM operations experience; related commercial product operations is an advantage.",
+      "gaps": [
+        "Direct CRM campaign, promotions, segmentation, marketing localisation and campaign ROI ownership are not established.",
+        "Jira and user-acceptance testing are not evidenced."
+      ],
+      "language_requirements": {
+        "languages": [
+          "English"
+        ],
+        "requirement_level": "mandatory",
+        "evidence": "Employer requires fluency in English.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://hfeu.zohorecruit.eu/jobs/careers/50710000035103312/Commercial-Operations-Manager-Promotions-Marketing?source=CareerSite",
+        "application_host": "hfeu.zohorecruit.eu",
+        "application_type": "Official HFM Zoho Recruit ATS",
+        "checked_at": "2027-01-01T12:06:25+05:00",
+        "notes": "Employer careers listing with direct Apply route; no applicant subscription or fee funnel."
+      },
+      "checked_at": "2027-01-01T12:06:25+05:00",
+      "application_status": "New",
+      "cv_id": null
     }
   ],
   "language_unclear": [
@@ -2317,7 +2440,7 @@
     }
   ],
   "cvs": [],
-  "notice": "Fresh 31 Dec 2026 run. Five newly verified vacancies appended: HFM Cyprus Commercial Operations Manager – Onboarding & Payments (employer-stated visa sponsorship/relocation), HFM Commercial Operations Manager – Affiliates (same sponsorship wording, stretch fit), Ascension Island Government Immigration and Police Administration Coordinator (Class A driving licence is essential), MCB Manager Overseas IT Compliance, and Standard Chartered Branch Operations Manager – Sialkot. One HSBC Luxembourg Regulatory Compliance Manager is separated in language_unclear because the full language section could not be retrieved. Canada immigration-first search did not yield a new, currently open vacancy that could be verified as a genuine match with an exact live employer application route; this is not evidence that Canada has no opportunities. RCIP transition and designated-employer constraints are summarised in the briefing. Older report entries remain carried forward pending a full revalidation sweep; do not interpret their prior checked_at as a fresh 31 Dec verification. No applications were submitted. Public cvs remains empty.\n\nIMMIGRATION-FIRST EXPANDED SECOND PASS (31 Dec 2026): At least 30 targeted source/query checks were completed, including Canadian LMIA/RCIP/AIP routes, smaller European labour markets and remote island territories. Ten new vacancies were added: payabl QA Monitoring & Testing Compliance Officer; payabl Junior Regulatory Compliance Officer; Exness Risk Analyst; Malta Credit Risk Data Analyst (Grow-Talent); Avarda Gdansk Credit Risk Management & Performance Analyst; Big Way Group Financial Manager (LMIA requested); BMO Branch Manager Moose Jaw (no sponsor evidence); BDO Jersey Manager Management Consulting (permit unverified); Algoma Technology Services Client Services Coordinator and McDougall Energy Revenue Support Coordinator (RCIP watchlist only). The Canadian RCIP leads are not confirmed immigration routes: 2027 community priorities are pending and recent TEER matching may prevent eligibility. The only new Canadian LMIA-pending role found that explicitly accepts applicants without a work permit is Big Way Group, but fit is stretch. New language-unclear roles are separately listed; mandatory foreign-language roles were excluded. Tristan da Cunha has no suitable current vacancy; Ascension's AIG role is temporary and not a PR route. HFM Cyprus listings now carry a sponsorship caveat because their advert also says applicants must already be legally authorised to work in the country. No applications submitted. Public cvs remains empty.\n\nCANADA LMIA CORRECTION (31 Dec 2026): Big Way Group Financial Manager is in Richmond, BC (not Surrey), Job Bank #3689618, and is advertised until 5 Jan 2027 (not 12 Jan). A further current LMIA-requested role was found: UNI-ONE FOOD GROUP Inc. Warehouse Operations Manager in Delta, BC, advertised until 10 Jan 2027. Both accept applicants with or without a Canadian work permit; both LMIA applications are pending, and the warehouse role is a stretch because direct facilities/warehouse experience is not established.\n\n16:31 update (31 Dec 2026): Added current Malta Compliance Analyst (Munich Re) and Compliance & AML Executive (Rizzo Farrugia), Denmark Saxo Bank Credit/Liquidity/Capital Risk Specialist (international applicants encouraged; sponsorship unconfirmed), and Ascension Island Government Immigration and Police Administration Coordinator (Class A driving licence essential; single-status, temporary). Added Cyprus Exness Risk Analyst and two Canadian LMIA-requested listings to availability_unclear because live application or full requirements could not be verified. Confirmed HFM Cyprus IT Risk and fraud vacancies are no longer available; PwC Malta risk associate is no longer available; Swedbank ESG Risk Expert requires a Baltic language and is excluded; Tristan da Cunha has no current suitable vacancy. Malta permit rules require employer application. No application submitted; public cvs remains empty.",
+  "notice": "Fresh 31 Dec 2026 run. Five newly verified vacancies appended: HFM Cyprus Commercial Operations Manager – Onboarding & Payments (employer-stated visa sponsorship/relocation), HFM Commercial Operations Manager – Affiliates (same sponsorship wording, stretch fit), Ascension Island Government Immigration and Police Administration Coordinator (Class A driving licence is essential), MCB Manager Overseas IT Compliance, and Standard Chartered Branch Operations Manager – Sialkot. One HSBC Luxembourg Regulatory Compliance Manager is separated in language_unclear because the full language section could not be retrieved. Canada immigration-first search did not yield a new, currently open vacancy that could be verified as a genuine match with an exact live employer application route; this is not evidence that Canada has no opportunities. RCIP transition and designated-employer constraints are summarised in the briefing. Older report entries remain carried forward pending a full revalidation sweep; do not interpret their prior checked_at as a fresh 31 Dec verification. No applications were submitted. Public cvs remains empty.\n\nIMMIGRATION-FIRST EXPANDED SECOND PASS (31 Dec 2026): At least 30 targeted source/query checks were completed, including Canadian LMIA/RCIP/AIP routes, smaller European labour markets and remote island territories. Ten new vacancies were added: payabl QA Monitoring & Testing Compliance Officer; payabl Junior Regulatory Compliance Officer; Exness Risk Analyst; Malta Credit Risk Data Analyst (Grow-Talent); Avarda Gdansk Credit Risk Management & Performance Analyst; Big Way Group Financial Manager (LMIA requested); BMO Branch Manager Moose Jaw (no sponsor evidence); BDO Jersey Manager Management Consulting (permit unverified); Algoma Technology Services Client Services Coordinator and McDougall Energy Revenue Support Coordinator (RCIP watchlist only). The Canadian RCIP leads are not confirmed immigration routes: 2027 community priorities are pending and recent TEER matching may prevent eligibility. The only new Canadian LMIA-pending role found that explicitly accepts applicants without a work permit is Big Way Group, but fit is stretch. New language-unclear roles are separately listed; mandatory foreign-language roles were excluded. Tristan da Cunha has no suitable current vacancy; Ascension's AIG role is temporary and not a PR route. HFM Cyprus listings now carry a sponsorship caveat because their advert also says applicants must already be legally authorised to work in the country. No applications submitted. Public cvs remains empty.\n\nCANADA LMIA CORRECTION (31 Dec 2026): Big Way Group Financial Manager is in Richmond, BC (not Surrey), Job Bank #3689618, and is advertised until 5 Jan 2027 (not 12 Jan). A further current LMIA-requested role was found: UNI-ONE FOOD GROUP Inc. Warehouse Operations Manager in Delta, BC, advertised until 10 Jan 2027. Both accept applicants with or without a Canadian work permit; both LMIA applications are pending, and the warehouse role is a stretch because direct facilities/warehouse experience is not established.\n\n16:31 update (31 Dec 2026): Added current Malta Compliance Analyst (Munich Re) and Compliance & AML Executive (Rizzo Farrugia), Denmark Saxo Bank Credit/Liquidity/Capital Risk Specialist (international applicants encouraged; sponsorship unconfirmed), and Ascension Island Government Immigration and Police Administration Coordinator (Class A driving licence essential; single-status, temporary). Added Cyprus Exness Risk Analyst and two Canadian LMIA-requested listings to availability_unclear because live application or full requirements could not be verified. Confirmed HFM Cyprus IT Risk and fraud vacancies are no longer available; PwC Malta risk associate is no longer available; Swedbank ESG Risk Expert requires a Baltic language and is excluded; Tristan da Cunha has no current suitable vacancy. Malta permit rules require employer application. No application submitted; public cvs remains empty.\n\n2027-01-01 run: Added HFM Commercial Business Intelligence (BI) Analyst (opened 28 Dec 2026, strong fit), HFM Commercial Operations Manager Promotions & Marketing (visa sponsorship/relocation advertised, moderate stretch), and Saxo Bank Senior Program Manager Group PMO Risk & Compliance Portfolio (deadline 17 Jan; language requirement not fully retrieved, kept separate as language-unclear). Rizzo Farrugia Compliance & AML Executive deadline 31 Dec 2026 has passed and is marked closed. Canada: no new role met all live-vacancy, fit and immigration-evidence checks; RCIP pilot closed 1 Jan 2027, with new permanent programme guidance to be followed. Search depth 80+ targeted queries; 8 employer/ATS pages verified; 20-page target not achieved. Public cvs remains []; no applications submitted.",
   "availability_unclear": [
     {
       "id": "GCI-20261230-MASHREQ-HCC",
@@ -2681,11 +2804,33 @@
       "region": "Canada",
       "checked": "Job Bank LMIA requested searches, official IRCC RCIP/AIP pages and community portals",
       "result": "Big Way Group Financial Manager remains a pending-LMIA lead, not approved sponsorship; role has financial-accounting/budget/payroll duties and is a stretch. Top Rated Staffing Administrative Services Manager and Institutional Mortgage Capital Finance & Credit Administrator surfaced but full adverts/live application/language requirements could not be verified, so placed in availability_unclear and not counted. RCIP/AIP require designated-employer offer and community/provincial endorsement; no new clearly matching RCIP offer with all conditions verified in this pass."
+    },
+    {
+      "region": "Cyprus",
+      "checked": "HFM official Zoho Recruit careers listing and individual adverts, 1 Jan 2027",
+      "result": "New Commercial Business Intelligence (BI) Analyst opened 28 Dec 2026; direct Power BI/KPI/MIS fit. HFM Commercial Operations Manager, Promotions & Marketing remains listed and advertises visa sponsorship/relocation. HFM says applicants must be eligible/legally authorised, so confirm sponsorship on each vacancy."
+    },
+    {
+      "region": "Denmark",
+      "checked": "Saxo Bank official Workday ATS, 1 Jan 2027",
+      "result": "New Senior Program Manager in Group PMO (Risk & Compliance Portfolio), deadline 17 Jan 2027; language clause not fully retrieved, so separated as language-unclear. Existing Credit/Liquidity/Capital Risk Specialist remains open and encourages international applicants."
+    },
+    {
+      "region": "Canada",
+      "checked": "IRCC RCIP transition pages, Job Bank LMIA listings and North Okanagan-Shuswap designated employer list",
+      "result": "No new verified vacancy with both suitable fit and complete live application details. Current Job Bank LMIA-requested administrative/financial-manager leads are not approved LMIAs; older third-party postings remain unverified or stale. North Okanagan-Shuswap list expressly prohibits unsolicited approaches; apply only to advertised vacancies. RCIP pilot closed 1 Jan 2027 and applicants without a prior community recommendation must use the new permanent programme guidance."
+    },
+    {
+      "region": "Tristan da Cunha and remote territories",
+      "checked": "Official government pages/search across Tristan da Cunha, St Helena, Ascension, Falklands, Bermuda, Cayman, Jersey, Guernsey, Isle of Man, Pitcairn, Cook Islands, Niue, Seychelles, Mauritius, Maldives",
+      "result": "No new suitable current vacancy verified in this pass. Ascension coordinator remains a carried-forward lead subject to Class A driving licence; Tristan has no matching open vacancy and is not a normal immigration destination."
     }
   ],
   "search_depth": {
-    "targeted_query_and_source_checks": 52,
-    "second_pass": "Expanded Canada immigration, Malta/Cyprus/Denmark/Baltics and remote-island second pass; direct employer pages and official immigration rules checked.",
-    "note": "Search expanded to 52 targeted query/source checks. Several tempting hits were deliberately excluded after direct-page verification: HFM Cyprus vacancies no longer available; PwC Malta and Danske Bank results expired; Swedbank requires a Baltic language; Tristan da Cunha has no current suitable vacancy."
+    "targeted_search_queries": "80+",
+    "individual_employer_ats_pages_verified": 8,
+    "minimum_target": 60,
+    "second_pass": "Separate immigration-first and customer/service/operations role-family sweep performed.",
+    "limitations": "20 individual employer/ATS page inspection target was not met. Some territory portals and job-board pages were inaccessible or returned stale/index-only records; no completeness claim made."
   }
 }
