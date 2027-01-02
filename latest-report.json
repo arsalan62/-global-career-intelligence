@@ -1,6 +1,6 @@
 {
   "report_date": "2027-01-01",
-  "generated_at": "2027-01-01T12:06:25+05:00",
+  "generated_at": "2027-01-02T11:41:37+05:00",
   "vacancies": [
     {
       "id": "GCI-20261227-KMBL-ORA",
@@ -1924,6 +1924,157 @@
       "checked_at": "2027-01-01T12:06:25+05:00",
       "application_status": "New",
       "cv_id": null
+    },
+    {
+      "id": "GCI-20270102-KHUSHHALI-ORA",
+      "title": "Operational Risk Analyst",
+      "employer": "Khushhali Microfinance Bank",
+      "country": "Pakistan",
+      "location": "Islamabad",
+      "url": "https://jobs.accelerec.com/jobs/4a999fa8-72fa-4c80-8795-f81fef1b65c6",
+      "summary": "Operational-risk policy and procedure reviews, RCSA, risk committee reporting, loss database, KRIs, risk tools and Basel/SBP alignment.",
+      "match_score": 89,
+      "match_level": "Strong",
+      "fit_category": "Strong",
+      "status": "New",
+      "application_status": "New",
+      "checked_at": "2027-01-02T11:41:37+05:00",
+      "deadline": "2027-01-13",
+      "visa_status": "Not applicable – Pakistan role.",
+      "eligibility": "Employer-authorised Accelerec vacancy is listed as permanent and open until 13 January. The detailed advert confirms operational risk, RCSA, KRI and loss-data responsibilities.",
+      "gaps": "Analyst grade may be below current seniority; confirm expected experience level and compensation. Direct ownership of all RCSA methodology should not be overstated.",
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "unclear",
+        "evidence": "The accessible employer ATS advert does not expose a language clause.",
+        "screening_result": "unverified"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://jobs.accelerec.com/jobs/4a999fa8-72fa-4c80-8795-f81fef1b65c6",
+        "application_host": "jobs.accelerec.com",
+        "application_type": "Employer-authorised recruitment portal",
+        "checked_at": "2027-01-02T11:41:37+05:00",
+        "notes": "Exact vacancy and Apply route are present in Khushhali's Accelerec career portal; no jobseeker subscription observed."
+      },
+      "cv_id": "GCI-CV-GCI-20270102-KHUSHHALI-ORA"
+    },
+    {
+      "id": "GCI-20270102-HFM-COMM-BI",
+      "title": "Commercial Business Intelligence (BI) Analyst",
+      "employer": "HFM",
+      "country": "Cyprus",
+      "location": "Larnaca",
+      "url": "https://hfeu.zohorecruit.eu/jobs/careers/50710000035224090/Commercial-Business-Intelligence-BI-Analyst?source=CareerSite",
+      "summary": "Commercial performance analysis, Power BI dashboards, SQL, KPIs, revenue and customer lifecycle analytics, automated reporting, forecasting and early-warning alerts.",
+      "match_score": 82,
+      "match_level": "Strong / moderate",
+      "fit_category": "Strong / moderate",
+      "status": "New",
+      "application_status": "New",
+      "checked_at": "2027-01-02T11:41:37+05:00",
+      "deadline": "Not stated",
+      "visa_status": "Potential/conditional – advert explicitly lists visa sponsorship and relocation assistance, if applicable; employer selection and permit approval remain conditional.",
+      "eligibility": "Employer's live ZohoRecruit advert requires strong SQL, Power BI including DAX/Power Query, Microsoft Fabric and at least three years BI/data analytics experience. English is explicitly required.",
+      "gaps": "Microsoft Fabric Lakehouse/Warehouse/Pipelines and DAX/Power Query depth are not established in the baseline. Forex/CFD experience is only an advantage.",
+      "language_requirements": {
+        "languages": [
+          "English"
+        ],
+        "requirement_level": "mandatory",
+        "evidence": "Advert requires excellent command of English.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://hfeu.zohorecruit.eu/jobs/careers/50710000035224090/Commercial-Business-Intelligence-BI-Analyst?source=CareerSite",
+        "application_host": "hfeu.zohorecruit.eu",
+        "application_type": "Employer-authorised recruitment portal",
+        "checked_at": "2027-01-02T11:41:37+05:00",
+        "notes": "Employer-hosted ZohoRecruit vacancy; application URL is direct and no applicant subscription fee was indicated."
+      },
+      "cv_id": "GCI-CV-GCI-20270102-HFM-COMM-BI"
+    },
+    {
+      "id": "GCI-20270102-AP-MGR-INV-NORTH",
+      "title": "Manager Investments – North Region",
+      "employer": "Accelerate Prosperity, Pakistan",
+      "country": "Pakistan",
+      "location": "Islamabad / Gilgit",
+      "url": "https://pseb1.brightspyre.com/jobs/ywnb_IGsUj5BZQwqrUaaDZGpIbkq",
+      "summary": "Lead SME/startup investment portfolio, origination, financial and risk appraisal, structuring and disbursement, post-investment monitoring, portfolio reporting and team leadership across Northern Pakistan.",
+      "match_score": 76,
+      "match_level": "Moderate / stretch",
+      "fit_category": "Moderate / stretch",
+      "status": "New",
+      "application_status": "New",
+      "checked_at": "2027-01-02T11:41:37+05:00",
+      "deadline": "2027-01-11",
+      "visa_status": "Not applicable – Pakistan role.",
+      "eligibility": "Full-time vacancy on employer's BrightSpyre portal. Requires 5–7 years in investment management, credit/investment appraisal, SME finance, commercial banking, PE or VC; English and Urdu fluency required, regional languages advantageous.",
+      "gaps": "Direct investment appraisal, financial modelling, deal structuring, SME portfolio management and PE/VC exposure are not evidenced. Banking lending/disbursement and regional stakeholder management transfer.",
+      "language_requirements": {
+        "languages": [
+          "English",
+          "Urdu"
+        ],
+        "requirement_level": "mandatory",
+        "evidence": "Advert explicitly requires fluency in English and Urdu; regional languages are an advantage.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://pseb1.brightspyre.com/jobs/ywnb_IGsUj5BZQwqrUaaDZGpIbkq",
+        "application_host": "pseb1.brightspyre.com",
+        "application_type": "Employer-authorised recruitment portal",
+        "checked_at": "2027-01-02T11:41:37+05:00",
+        "notes": "Employer-branded BrightSpyre posting with Apply Now; no paid jobseeker subscription required."
+      },
+      "cv_id": "GCI-CV-GCI-20270102-AP-MGR-INV-NORTH"
+    },
+    {
+      "id": "GCI-20270102-AFH-APO",
+      "title": "Assistant Programme Officer",
+      "employer": "Action For Humanity Pakistan",
+      "country": "Pakistan",
+      "location": "Islamabad",
+      "url": "https://action_for_humanity.brightspyre.com/jobs/ywnb_IGsUj5BZQwqrUaaDZGpIbki",
+      "summary": "Programme operations and administration, donor documentation, due-diligence records, audit-ready governance files, reporting databases, proposal support and dashboards.",
+      "match_score": 72,
+      "match_level": "Moderate (seniority mismatch)",
+      "fit_category": "Moderate (seniority mismatch)",
+      "status": "New",
+      "application_status": "New",
+      "checked_at": "2027-01-02T11:41:37+05:00",
+      "deadline": "2027-01-08",
+      "visa_status": "Not applicable – Pakistan role.",
+      "eligibility": "Employer-posted BrightSpyre vacancy; contract, project-funded, PKR 75,000 lump sum. Requires 2–3 years development/humanitarian experience and foundational proposal/logframe/donor-compliance knowledge. English required.",
+      "gaps": "Role is substantially junior and lower-paid than current position; humanitarian proposal writing and logframe design are not established. Stronger fit is governance documentation, reporting and coordination.",
+      "language_requirements": {
+        "languages": [
+          "English"
+        ],
+        "requirement_level": "mandatory",
+        "evidence": "Advert requires strong written and spoken English.",
+        "screening_result": "pass"
+      },
+      "application_verification": {
+        "status": "verified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://action_for_humanity.brightspyre.com/jobs/ywnb_IGsUj5BZQwqrUaaDZGpIbki",
+        "application_host": "action_for_humanity.brightspyre.com",
+        "application_type": "Employer-authorised recruitment portal",
+        "checked_at": "2027-01-02T11:41:37+05:00",
+        "notes": "Employer-specific BrightSpyre posting includes full role description and application email; no paid application subscription."
+      },
+      "cv_id": "GCI-CV-GCI-20270102-AFH-APO"
     }
   ],
   "language_unclear": [
@@ -2241,6 +2392,42 @@
       ],
       "checked_at": "2026-12-31T11:58:48+05:00",
       "warning": "Verify language, NOC/TEER and employer's written willingness to support the 2027 RCIP before applying."
+    },
+    {
+      "id": "GCI-20270102-MASHREQ-CSO-7502-7503",
+      "title": "Customer Service Officer – CXCG-MGN Pakistan (Job IDs 7502 and 7503)",
+      "employer": "Mashreq Bank Pakistan",
+      "country": "Pakistan",
+      "location": "Pakistan (remote work listed)",
+      "url": "https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7502",
+      "summary": "Customer-service/CXCG vacancy surfaced on Mashreq's Oracle Cloud ATS. Two similar postings (7502 and 7503) are indexed. Full job description and language criteria were not readable in the retrieved employer page.",
+      "match_score": 70,
+      "match_level": "Moderate – unverified",
+      "status": "Language requirement unclear – verify before applying",
+      "checked_at": "2027-01-02T11:41:37+05:00",
+      "deadline": null,
+      "visa_status": "Pakistan remote listing; no international immigration route indicated.",
+      "eligibility": "Official Mashreq ATS search index confirms job IDs and remote Pakistan location; requirements and live application form need direct candidate-side confirmation.",
+      "gaps": [
+        "Full responsibilities, seniority and experience requirements could not be retrieved.",
+        "Language requirements could not be checked; do not treat as eligible until confirmed."
+      ],
+      "language_requirements": {
+        "languages": [],
+        "requirement_level": "unclear",
+        "evidence": "The employer ATS page exposes job ID, posting date and location but no readable full advert or language clause.",
+        "screening_result": "unverified"
+      },
+      "application_verification": {
+        "status": "unverified",
+        "paywall": false,
+        "subscription_required": false,
+        "source_url": "https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7502",
+        "application_host": "hcld.fa.em2.oraclecloud.com",
+        "application_type": "Mashreq Oracle Cloud ATS",
+        "checked_at": "2027-01-02T11:41:37+05:00",
+        "notes": "Official ATS listing is indexed; full advert could not be read. Link retained; verify language and role requirements before applying."
+      }
     }
   ],
   "language_excluded": [
@@ -2440,7 +2627,7 @@
     }
   ],
   "cvs": [],
-  "notice": "Fresh 31 Dec 2026 run. Five newly verified vacancies appended: HFM Cyprus Commercial Operations Manager – Onboarding & Payments (employer-stated visa sponsorship/relocation), HFM Commercial Operations Manager – Affiliates (same sponsorship wording, stretch fit), Ascension Island Government Immigration and Police Administration Coordinator (Class A driving licence is essential), MCB Manager Overseas IT Compliance, and Standard Chartered Branch Operations Manager – Sialkot. One HSBC Luxembourg Regulatory Compliance Manager is separated in language_unclear because the full language section could not be retrieved. Canada immigration-first search did not yield a new, currently open vacancy that could be verified as a genuine match with an exact live employer application route; this is not evidence that Canada has no opportunities. RCIP transition and designated-employer constraints are summarised in the briefing. Older report entries remain carried forward pending a full revalidation sweep; do not interpret their prior checked_at as a fresh 31 Dec verification. No applications were submitted. Public cvs remains empty.\n\nIMMIGRATION-FIRST EXPANDED SECOND PASS (31 Dec 2026): At least 30 targeted source/query checks were completed, including Canadian LMIA/RCIP/AIP routes, smaller European labour markets and remote island territories. Ten new vacancies were added: payabl QA Monitoring & Testing Compliance Officer; payabl Junior Regulatory Compliance Officer; Exness Risk Analyst; Malta Credit Risk Data Analyst (Grow-Talent); Avarda Gdansk Credit Risk Management & Performance Analyst; Big Way Group Financial Manager (LMIA requested); BMO Branch Manager Moose Jaw (no sponsor evidence); BDO Jersey Manager Management Consulting (permit unverified); Algoma Technology Services Client Services Coordinator and McDougall Energy Revenue Support Coordinator (RCIP watchlist only). The Canadian RCIP leads are not confirmed immigration routes: 2027 community priorities are pending and recent TEER matching may prevent eligibility. The only new Canadian LMIA-pending role found that explicitly accepts applicants without a work permit is Big Way Group, but fit is stretch. New language-unclear roles are separately listed; mandatory foreign-language roles were excluded. Tristan da Cunha has no suitable current vacancy; Ascension's AIG role is temporary and not a PR route. HFM Cyprus listings now carry a sponsorship caveat because their advert also says applicants must already be legally authorised to work in the country. No applications submitted. Public cvs remains empty.\n\nCANADA LMIA CORRECTION (31 Dec 2026): Big Way Group Financial Manager is in Richmond, BC (not Surrey), Job Bank #3689618, and is advertised until 5 Jan 2027 (not 12 Jan). A further current LMIA-requested role was found: UNI-ONE FOOD GROUP Inc. Warehouse Operations Manager in Delta, BC, advertised until 10 Jan 2027. Both accept applicants with or without a Canadian work permit; both LMIA applications are pending, and the warehouse role is a stretch because direct facilities/warehouse experience is not established.\n\n16:31 update (31 Dec 2026): Added current Malta Compliance Analyst (Munich Re) and Compliance & AML Executive (Rizzo Farrugia), Denmark Saxo Bank Credit/Liquidity/Capital Risk Specialist (international applicants encouraged; sponsorship unconfirmed), and Ascension Island Government Immigration and Police Administration Coordinator (Class A driving licence essential; single-status, temporary). Added Cyprus Exness Risk Analyst and two Canadian LMIA-requested listings to availability_unclear because live application or full requirements could not be verified. Confirmed HFM Cyprus IT Risk and fraud vacancies are no longer available; PwC Malta risk associate is no longer available; Swedbank ESG Risk Expert requires a Baltic language and is excluded; Tristan da Cunha has no current suitable vacancy. Malta permit rules require employer application. No application submitted; public cvs remains empty.\n\n2027-01-01 run: Added HFM Commercial Business Intelligence (BI) Analyst (opened 28 Dec 2026, strong fit), HFM Commercial Operations Manager Promotions & Marketing (visa sponsorship/relocation advertised, moderate stretch), and Saxo Bank Senior Program Manager Group PMO Risk & Compliance Portfolio (deadline 17 Jan; language requirement not fully retrieved, kept separate as language-unclear). Rizzo Farrugia Compliance & AML Executive deadline 31 Dec 2026 has passed and is marked closed. Canada: no new role met all live-vacancy, fit and immigration-evidence checks; RCIP pilot closed 1 Jan 2027, with new permanent programme guidance to be followed. Search depth 80+ targeted queries; 8 employer/ATS pages verified; 20-page target not achieved. Public cvs remains []; no applications submitted.",
+  "notice": "Fresh 31 Dec 2026 run. Five newly verified vacancies appended: HFM Cyprus Commercial Operations Manager – Onboarding & Payments (employer-stated visa sponsorship/relocation), HFM Commercial Operations Manager – Affiliates (same sponsorship wording, stretch fit), Ascension Island Government Immigration and Police Administration Coordinator (Class A driving licence is essential), MCB Manager Overseas IT Compliance, and Standard Chartered Branch Operations Manager – Sialkot. One HSBC Luxembourg Regulatory Compliance Manager is separated in language_unclear because the full language section could not be retrieved. Canada immigration-first search did not yield a new, currently open vacancy that could be verified as a genuine match with an exact live employer application route; this is not evidence that Canada has no opportunities. RCIP transition and designated-employer constraints are summarised in the briefing. Older report entries remain carried forward pending a full revalidation sweep; do not interpret their prior checked_at as a fresh 31 Dec verification. No applications were submitted. Public cvs remains empty.\n\nIMMIGRATION-FIRST EXPANDED SECOND PASS (31 Dec 2026): At least 30 targeted source/query checks were completed, including Canadian LMIA/RCIP/AIP routes, smaller European labour markets and remote island territories. Ten new vacancies were added: payabl QA Monitoring & Testing Compliance Officer; payabl Junior Regulatory Compliance Officer; Exness Risk Analyst; Malta Credit Risk Data Analyst (Grow-Talent); Avarda Gdansk Credit Risk Management & Performance Analyst; Big Way Group Financial Manager (LMIA requested); BMO Branch Manager Moose Jaw (no sponsor evidence); BDO Jersey Manager Management Consulting (permit unverified); Algoma Technology Services Client Services Coordinator and McDougall Energy Revenue Support Coordinator (RCIP watchlist only). The Canadian RCIP leads are not confirmed immigration routes: 2027 community priorities are pending and recent TEER matching may prevent eligibility. The only new Canadian LMIA-pending role found that explicitly accepts applicants without a work permit is Big Way Group, but fit is stretch. New language-unclear roles are separately listed; mandatory foreign-language roles were excluded. Tristan da Cunha has no suitable current vacancy; Ascension's AIG role is temporary and not a PR route. HFM Cyprus listings now carry a sponsorship caveat because their advert also says applicants must already be legally authorised to work in the country. No applications submitted. Public cvs remains empty.\n\nCANADA LMIA CORRECTION (31 Dec 2026): Big Way Group Financial Manager is in Richmond, BC (not Surrey), Job Bank #3689618, and is advertised until 5 Jan 2027 (not 12 Jan). A further current LMIA-requested role was found: UNI-ONE FOOD GROUP Inc. Warehouse Operations Manager in Delta, BC, advertised until 10 Jan 2027. Both accept applicants with or without a Canadian work permit; both LMIA applications are pending, and the warehouse role is a stretch because direct facilities/warehouse experience is not established.\n\n16:31 update (31 Dec 2026): Added current Malta Compliance Analyst (Munich Re) and Compliance & AML Executive (Rizzo Farrugia), Denmark Saxo Bank Credit/Liquidity/Capital Risk Specialist (international applicants encouraged; sponsorship unconfirmed), and Ascension Island Government Immigration and Police Administration Coordinator (Class A driving licence essential; single-status, temporary). Added Cyprus Exness Risk Analyst and two Canadian LMIA-requested listings to availability_unclear because live application or full requirements could not be verified. Confirmed HFM Cyprus IT Risk and fraud vacancies are no longer available; PwC Malta risk associate is no longer available; Swedbank ESG Risk Expert requires a Baltic language and is excluded; Tristan da Cunha has no current suitable vacancy. Malta permit rules require employer application. No application submitted; public cvs remains empty.\n\n2027-01-01 run: Added HFM Commercial Business Intelligence (BI) Analyst (opened 28 Dec 2026, strong fit), HFM Commercial Operations Manager Promotions & Marketing (visa sponsorship/relocation advertised, moderate stretch), and Saxo Bank Senior Program Manager Group PMO Risk & Compliance Portfolio (deadline 17 Jan; language requirement not fully retrieved, kept separate as language-unclear). Rizzo Farrugia Compliance & AML Executive deadline 31 Dec 2026 has passed and is marked closed. Canada: no new role met all live-vacancy, fit and immigration-evidence checks; RCIP pilot closed 1 Jan 2027, with new permanent programme guidance to be followed. Search depth 80+ targeted queries; 8 employer/ATS pages verified; 20-page target not achieved. Public cvs remains []; no applications submitted.\\n\\n2027-01-02 update: Four new pass-screen vacancies added: Khushhali Microfinance Bank Operational Risk Analyst (Islamabad; 13 Jan; Accelerec ATS), HFM Commercial Business Intelligence Analyst (Larnaca; English mandatory; HFM advert states visa sponsorship/relocation if applicable), Accelerate Prosperity Manager Investments – North Region (Islamabad/Gilgit; English and Urdu mandatory; 11 Jan), and Action For Humanity Assistant Programme Officer (Islamabad; English mandatory; 8 Jan; significant seniority/pay mismatch). Mashreq Customer Service Officer job IDs 7502/7503 added separately to language_unclear because the official ATS page did not expose full requirements. Canada produced no new fully verified suitable immigration-linked role. Public cvs remains empty; no applications submitted.",
   "availability_unclear": [
     {
       "id": "GCI-20261230-MASHREQ-HCC",
@@ -2831,6 +3018,39 @@
     "individual_employer_ats_pages_verified": 8,
     "minimum_target": 60,
     "second_pass": "Separate immigration-first and customer/service/operations role-family sweep performed.",
-    "limitations": "20 individual employer/ATS page inspection target was not met. Some territory portals and job-board pages were inaccessible or returned stale/index-only records; no completeness claim made."
+    "limitations": [
+      "20 individual employer ATS page target not met; nine inspected in detail.",
+      "Canada RCIP/AIP employer-vacancy matching and LMIA approval could not be completed for a new suitable vacancy.",
+      "Some global government and employer portals were inaccessible or returned no readable vacancy details.",
+      "Mashreq Customer Service Officer job pages were indexed but full requirements/language clauses were not readable; held separately as language-unclear."
+    ],
+    "run_date": "2027-01-02",
+    "distinct_queries_issued": 60,
+    "employer_and_government_sources_opened": 18,
+    "employer_ats_pages_inspected": 9,
+    "pass_1": "Broad Pakistan and international vacancy discovery across banks, NGOs, fintechs, ATS platforms and remote roles.",
+    "pass_2": "Canada immigration-first, small European labour markets, island territories, and second-pass CX/customer-service/operations sweep.",
+    "country_coverage": [
+      {
+        "region": "Pakistan",
+        "sources": "Khushhali Accelerec, Mashreq Oracle Cloud ATS, Help in Need BrightSpyre, Action For Humanity BrightSpyre, Accelerate Prosperity BrightSpyre, NBP listings, CCHPK aggregation, IFC req39949, VASL listing, JazzWorld Workable.",
+        "result": "Four new pass-screen vacancies added; one Mashreq CX role separately flagged language-unclear. IFC Investment Officer not counted because transaction structuring, credit underwriting and financial modelling are not evidenced; HIN Manager Programs not counted because 10 years humanitarian programme management is required; JazzWorld Expert BI Analyst excluded as Strategy One/MicroStrategy platform administration, Kubernetes and platform engineering are essential."
+      },
+      {
+        "region": "Canada",
+        "sources": "IRCC RCIP programme/work permit pages; Job Bank LMIA-requested searches; RCIP community listings; AIP and PNP targeted searches.",
+        "result": "No new suitable, fully verified job with a credible job-linked immigration route. Existing LMIA-requested listings remain pending, not approved."
+      },
+      {
+        "region": "Smaller Europe",
+        "sources": "HFM Cyprus ZohoRecruit; Saxo Bank Workday; targeted Ireland, Malta, Luxembourg, Denmark, Iceland, Norway, Sweden, Finland, Baltic, Poland, Portugal and Switzerland searches.",
+        "result": "HFM BI vacancy found with English mandatory and conditional visa/relocation assistance. Saxo PM role found but not counted because the complete language clause could not be verified in this pass."
+      },
+      {
+        "region": "Remote territories",
+        "sources": "Tristan da Cunha, Ascension, St Helena, Falklands, Jersey, Guernsey, Isle of Man, Bermuda, Cayman, Pitcairn and Pacific territories official vacancy/work-permit searches.",
+        "result": "No new suitable vacancy with a verified open application route; Ascension previously identified role remains carried forward subject to licence condition."
+      }
+    ]
   }
 }
